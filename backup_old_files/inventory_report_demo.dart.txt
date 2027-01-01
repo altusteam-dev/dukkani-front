@@ -1,0 +1,19 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class InventoryReportDemo {
+  static const summary = SummaryData(
+    'جلسات الجرد المعتمدة',
+    '8',
+    'خلال الفترة المختارة',
+  );
+  static const rows = [
+    RowData('جلسات الجرد المالي', value: '5'),
+    RowData('جلسات جرد المنتجات', value: '3'),
+    RowData('جلسات مالية غير مطابقة', value: '2'),
+    RowData('عجز نقد الليرة', value: '50 ل.س'),
+    RowData('فائض شام كاش', value: '50 ل.س'),
+  ];
+}

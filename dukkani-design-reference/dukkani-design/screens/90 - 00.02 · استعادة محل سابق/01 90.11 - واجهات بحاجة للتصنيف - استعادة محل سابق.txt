@@ -1,0 +1,27 @@
+F 56:26296 "90.11 | واجهات بحاجة للتصنيف / استعادة محل سابق" 1736,48 390x891 fill=#f7f6f2 clip
+ F 56:26297 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:26305 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:26307 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=n8li8f
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 26 RC N "استعادة محل سابق"
+ F 56:26311 "Scrollable form" 24,116 342x600 clip
+  F 56:26312 "Content" 0,0 342x600
+   F 56:26313 "Notice" 0,0 342x72 fill=#e8e3d8 rad14
+    T ~ 14,8 314x56 fill=#292c30 ts/Regular 13 RC N "اختر نسخة احتياطية لاستعادة منتجات وفواتير وإعدادات محلك."
+   T ~ 0,84 342x28 fill=#292c30 ts/Medium 14 RC N "الجهاز"
+   F 56:26316 "Action / نفس الجهاز" 175,118 167x46 fill=#fcd24f rad14
+    T ~ 8,0 151x46 fill=#292c30 ts/Medium 15 CC N "نفس الجهاز"
+   F 56:26318 "Action / جهاز بديل" 0,118 167x46 fill=#ffffff rad14
+    T ~ 8,0 151x46 fill=#292c30 ts/Medium 15 CC N "جهاز بديل"
+   F 56:26320 "Notice" 0,176 342x72 fill=#f7efe0 rad14
+    T ~ 14,8 314x56 fill=#8c5a12 ts/Regular 13 RC N "لنقل محل مرخص إلى جهاز بديل، أكمل نقل الترخيص عند الحاجة."
+ F 56:26322 "Action area" 0,730 390x133 fill=#f7f6f2
+ F 56:26323 "Action / اختيار ملف النسخة" 24,743 342x52 ACT[ON_CLICK>NODE:NAVIGATE=56:26356] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اختيار ملف النسخة"
+ F 56:26325 "Action / نقل الترخيص" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=56:26327] fill=#ffffff rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "نقل الترخيص"

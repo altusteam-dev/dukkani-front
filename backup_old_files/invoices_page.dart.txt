@@ -1,0 +1,243 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../core/widgets/kit.dart';
+
+/// Filter above the list of invoices.
+class InvoiceFilter {
+  const InvoiceFilter(this.label, this.icon, this.to);
+
+  final String label;
+  final AppIcons icon;
+  final String to;
+}
+
+/// Everything that differs between sales, purchases and returns.
+class InvoicesData {
+  const InvoicesData({
+    required this.summaryTitle,
+    required this.total,
+    required this.count,
+    required this.countUnit,
+    required this.day,
+    required this.dayCount,
+    required this.entries,
+  });
+
+  final String summaryTitle;
+  final String total;
+  final String count;
+  final String countUnit;
+  final String day;
+  final String dayCount;
+  final List<ActivityData> entries;
+}
+
+/// Layout shared by the three tabs of the invoices section.
+class InvoicesPage extends StatelessWidget {
+  const InvoicesPage({
+    super.key,
+    required this.tab,
+    required this.data,
+    required this.newLabel,
+    required this.newIcon,
+    required this.newTo,
+    required this.searchHint,
+    required this.filters,
+    required this.summaryIcon,
+  });
+
+  /// 0 sales, 1 purchases, 2 returns.
+  final int tab;
+  final InvoicesData data;
+  final String newLabel;
+  final AppIcons newIcon;
+  final String newTo;
+  final String searchHint;
+
+  /// The last one is highlighted.
+  final List<InvoiceFilter> filters;
+  final AppIcons summaryIcon;
+
+  @override
+  Widget build(BuildContext context) => AppScaffold(
+    tab: AppTab.invoices,
+    body: ListView(
+      padding: EdgeInsets.fromLTRB(
+        AppLayout.pageMargin,
+        0,
+        AppLayout.pageMargin,
+        AppBottomNav.height + AppBottomNav.bottomGap(context) + 24,
+      ),
+      children: [
+        TabHeader(
+          'الفـواتيـر',
+          action: SizedBox(
+            width: 136,
+            child: CompactButton(
+              newLabel,
+              icon: newIcon,
+              to: newTo,
+              wide: true,
+            ),
+          ),
+        ),
+        const Gap(12),
+        SegmentedTabs([
+          Choice('المبيعات', to: tab == 0 ? null : '/sales'),
+          Choice('المشتريات', to: tab == 1 ? null : '/purchases'),
+          Choice('المرتجعات', to: tab == 2 ? null : '/returns'),
+        ], selected: tab),
+        const Gap(12),
+        SearchField(searchHint, scanTo: '/sale/lookup', radius: 15),
+        const Gap(12),
+        Row(
+          spacing: 8,
+          children: [
+            for (final (i, filter) in filters.indexed)
+              Expanded(
+                child: FilterButton(
+                  filter.label,
+                  icon: filter.icon,
+                  to: filter.to,
+                  highlighted: i == filters.length - 1,
+                ),
+              ),
+          ],
+        ),
+        const Gap(12),
+        _InvoicesSummary(data, icon: summaryIcon),
+        const Gap(16),
+        _DayHeader(data.day, data.dayCount),
+        const Gap(6),
+        for (final entry in data.entries) ActivityRow(entry),
+      ],
+    ),
+  );
+}
+
+class _DayHeader extends StatelessWidget {
+  const _DayHeader(this.day, this.count);
+
+  final String day;
+  final String count;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = context.colors;
+    return Row(
+      children: [
+        Expanded(
+          child: Text(
+            day,
+            style: AppText.bold(16, line: 32, color: colors.textPrimary),
+          ),
+        ),
+        Text(
+          count,
+          style: AppText.regular(12, line: 32, color: colors.textHint),
+        ),
+      ],
+    );
+  }
+}
+
+class _InvoicesSummary extends StatelessWidget {
+  const _InvoicesSummary(this.data, {required this.icon});
+
+  final InvoicesData data;
+  final AppIcons icon;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = context.colors;
+    return Container(
+      constraints: const BoxConstraints(minHeight: 74),
+      padding: const EdgeInsetsDirectional.only(start: 16, end: 8),
+      decoration: BoxDecoration(
+        color: colors.card,
+        borderRadius: BorderRadius.circular(18),
+      ),
+      child: IntrinsicHeight(
+        child: Row(
+          children: [
+            IconTile(
+              icon,
+              size: 46,
+              iconSize: 22,
+              radius: 14,
+              color: colors.softTile,
+            ),
+            const SizedBox(width: 11),
+            Expanded(
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    data.summaryTitle,
+                    style: AppText.regular(
+                      12,
+                      line: 23,
+                      color: colors.textHint,
+                    ),
+                  ),
+                  Text.rich(
+                    TextSpan(
+                      text: data.total,
+                      style: AppText.bold(
+                        24,
+                        line: 33,
+                        color: colors.summaryValue,
+                      ),
+                      children: [
+                        TextSpan(
+                          text: '  ل.س',
+                          style: AppText.medium(
+                            12,
+                            line: 28,
+                            color: colors.textHint,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            VerticalDivider(
+              width: 1,
+              indent: 18,
+              endIndent: 18,
+              color: colors.divider,
+            ),
+            const SizedBox(width: 7),
+            SizedBox(
+              width: 65,
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Text(
+                    data.count,
+                    style: AppText.bold(
+                      23,
+                      line: 33,
+                      color: colors.textPrimary,
+                    ),
+                  ),
+                  Text(
+                    data.countUnit,
+                    style: AppText.regular(
+                      11,
+                      line: 23,
+                      color: colors.textHint,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

@@ -1,0 +1,81 @@
+F 44:5748 "90.41 | واجهات بحاجة للتصنيف / جديدة" 48,48 390x891 fill=#f7f6f2 clip
+ F 44:5749 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 44:5757 "Manual sale header" 24,52 342x44
+  F 44:5758 "Back" 298,0 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+   F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+  F 44:5762 "Invoice options" 0,0 44x44 ACT[ON_CLICK>NODE:OVERLAY=64:31006] fill=#ffffff rad13
+   F ~ "Icon / more" 11,11 22x22 ICON=10mt2nq
+  T ~ 52,0 234x44 fill=#292c30 ts/Black 26 RC N "فاتورة جديدة"
+ F 44:5769 "Product search" 24,112 342x52 fill=#ffffff rad16
+  F 44:5770 "Switch to barcode scanner" 7,6 43x40 ACT[ON_CLICK>NODE:NAVIGATE=43:5315] fill=#fcecc0 rad12
+   F ~ "Icon / scan" 9,8 25x25 ICON=uhycyl
+  F ~ "Icon / search" 306,16 20x20 ICON=mdntx8
+  T ~ 59,0 237x52 fill=#77766f ts/Regular 13 RC N "ابحث عن منتج أو باركود"
+ F 44:5779 "Category filter" 24,180 342x36
+  F 56:27246 "Filter / الكل" 254,0 88x36 fill=#fcd24f rad12
+   T ~ 0,0 88x36 fill=#292c30 ts/Bold 13 CC N "الكل"
+  F 56:27248 "Filter / الأغذية" 169,0 77x36 fill=#ffffff rad12
+   T ~ 0,0 77x36 fill=#292c30 ts/Bold 13 CC N "الأغذية"
+  F 56:27250 "Filter / الألبان" 84,0 77x36 fill=#ffffff rad12
+   T ~ 0,0 77x36 fill=#292c30 ts/Bold 13 CC N "الألبان"
+  F 56:27252 "Filter / المشروبات" 0,0 76x36 fill=#ffffff rad12
+   T ~ 0,0 76x36 fill=#292c30 ts/Bold 13 CC N "المشروبات"
+ T ~ 190,228 176x34 fill=#292c30 ts/Black 20 RC N "المنتجات"
+ F 44:5789 "Show added products only" 24,230 112x32 fill=#ffffff rad10
+  T ~ 0,0 112x32 fill=#77766f ts/Bold 12 CC N "المضافة (0)"
+ F 44:5791 "Scrollable product catalog" 24,270 342x456 clip scrollVERTICAL
+  F 44:5792 "Product catalog content" 0,0 342x600
+   F 44:5793 "Product / حليب كامل الدسم" 0,0 342x65 fill=#ffffff rad15
+    F 44:5794 "Add product" 8,10 44x44 ACT[ON_CLICK>NODE:NAVIGATE=44:5861] fill=#fcd24f rad13
+     F ~ "Icon / plus" 11,11 22x22 ICON=1vz49rx
+    T ~ 66,7 262x26 fill=#292c30 ts/Bold 15 RC N "حليب كامل الدسم"
+    T ~ 66,33 262x24 fill=#77766f ts/Regular 12 RC N "35 ل.س / قطعة"
+   F 44:5800 "Product / سكر أبيض 1 كغ" 0,75 342x65 fill=#ffffff rad15
+    F 44:5801 "Add product" 8,10 44x44 ACT[ON_CLICK>NODE:NAVIGATE=44:5861] fill=#fcd24f rad13
+     F ~ "Icon / plus" 11,11 22x22 ICON=1vz49rx
+    T ~ 66,7 262x26 fill=#292c30 ts/Bold 15 RC N "سكر أبيض 1 كغ"
+    T ~ 66,33 262x24 fill=#77766f ts/Regular 12 RC N "42 ل.س / قطعة"
+   F 44:5807 "Product / أرز 1 كغ" 0,150 342x65 fill=#ffffff rad15
+    F 56:27284 "Add product" 8,10 44x44 fill=#fcd24f rad13
+     F ~ "Icon / plus" 11,11 22x22 ICON=1vz49rx
+    T ~ 66,7 262x26 fill=#292c30 ts/Bold 15 RC N "أرز 1 كغ"
+    T ~ 66,33 262x24 fill=#77766f ts/Regular 12 RC N "55 ل.س / قطعة"
+   F 44:5814 "Product / شاي أسود" 0,225 342x65 fill=#ffffff rad15
+    F 56:27291 "Add product" 8,10 44x44 fill=#fcd24f rad13
+     F ~ "Icon / plus" 11,11 22x22 ICON=1vz49rx
+    T ~ 66,7 262x26 fill=#292c30 ts/Bold 15 RC N "شاي أسود"
+    T ~ 66,33 262x24 fill=#77766f ts/Regular 12 RC N "48 ل.س / قطعة"
+   F 44:5821 "Product / مياه معدنية" 0,300 342x65 fill=#ffffff rad15
+    F 56:27298 "Add product" 8,10 44x44 fill=#fcd24f rad13
+     F ~ "Icon / plus" 11,11 22x22 ICON=1vz49rx
+    T ~ 66,7 262x26 fill=#292c30 ts/Bold 15 RC N "مياه معدنية"
+    T ~ 66,33 262x24 fill=#77766f ts/Regular 12 RC N "8 ل.س / قطعة"
+   F 44:5828 "Product / زيت نباتي" 0,375 342x65 fill=#ffffff rad15
+    F 56:27305 "Add product" 8,10 44x44 fill=#fcd24f rad13
+     F ~ "Icon / plus" 11,11 22x22 ICON=1vz49rx
+    T ~ 66,7 262x26 fill=#292c30 ts/Bold 15 RC N "زيت نباتي"
+    T ~ 66,33 262x24 fill=#77766f ts/Regular 12 RC N "90 ل.س / قطعة"
+   F 44:5835 "Product / بسكويت" 0,450 342x65 fill=#ffffff rad15
+    F 56:27312 "Add product" 8,10 44x44 fill=#fcd24f rad13
+     F ~ "Icon / plus" 11,11 22x22 ICON=1vz49rx
+    T ~ 66,7 262x26 fill=#292c30 ts/Bold 15 RC N "بسكويت"
+    T ~ 66,33 262x24 fill=#77766f ts/Regular 12 RC N "12 ل.س / قطعة"
+   F 44:5842 "Product / قهوة" 0,525 342x65 fill=#ffffff rad15
+    F 56:27319 "Add product" 8,10 44x44 fill=#fcd24f rad13
+     F ~ "Icon / plus" 11,11 22x22 ICON=1vz49rx
+    T ~ 66,7 262x26 fill=#292c30 ts/Bold 15 RC N "قهوة"
+    T ~ 66,33 262x24 fill=#77766f ts/Regular 12 RC N "65 ل.س / قطعة"
+ F 44:5849 "Fixed invoice summary" 0,736 390x155 fill=#ffffff rad22/22/0/0
+  T ~ 194,11 172x24 fill=#77766f ts/Regular 13 RC N "إجمالي الفاتورة"
+  T ~ 176,35 190x20 fill=#77766f ts/Regular 12 RC N "0 قطعة · 0 أصناف"
+  T ~ 24,8 106x51 fill=#292c30 ts/Bold 29 LC N "0"
+  T ~ 136,19 38x35 fill=#292c30 ts/Regular 14 LC N "ل.س"
+  F 44:5854 "Continue to shared checkout" 24,65 342x52 fill=#e8e3d8 rad16
+   T ~ 42,0 258x52 fill=#77766f ts/Bold 17 CC N "متابعة البيع"
+   F 44:5856 "Icon / left" 16,16 20x20 ICON=jqj8zs
+ F 44:5859 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

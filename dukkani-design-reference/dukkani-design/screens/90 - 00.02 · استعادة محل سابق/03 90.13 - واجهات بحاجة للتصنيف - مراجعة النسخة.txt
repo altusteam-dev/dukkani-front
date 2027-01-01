@@ -1,0 +1,37 @@
+F 56:26356 "90.13 | واجهات بحاجة للتصنيف / مراجعة النسخة" 892,48 390x891 fill=#f7f6f2 clip
+ F 56:26357 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:26365 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:26367 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=n8li8f
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 26 RC N "مراجعة النسخة"
+ F 56:26371 "Scrollable form" 24,116 342x600 clip
+  F 56:26372 "Content" 0,0 342x600
+   F 56:26373 "Notice" 0,0 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "تم التحقق من الملف."
+   F 56:26375 "Row / اسم المحل" 0,76 342x58 fill=#ffffff rad14
+    T ~ 136,0 192x58 fill=#292c30 ts/Medium 14 RC N "اسم المحل"
+    T ~ 12,0 116x58 fill=#292c30 ts/Medium 14 LC N "محل النمر"
+   F 56:26378 "Row / تاريخ النسخة" 0,142 342x58 fill=#ffffff rad14
+    T ~ 136,0 192x58 fill=#292c30 ts/Medium 14 RC N "تاريخ النسخة"
+    T ~ 12,0 116x58 fill=#292c30 ts/Medium 14 LC N "11/12/2026"
+   F 56:26381 "Row / حجم الملف" 0,208 342x58 fill=#ffffff rad14
+    T ~ 136,0 192x58 fill=#292c30 ts/Medium 14 RC N "حجم الملف"
+    T ~ 12,0 116x58 fill=#292c30 ts/Medium 14 LC N "8.4 MB"
+   F 56:26384 "Row / توافق البيانات" 0,274 342x58 fill=#ffffff rad14
+    T ~ 136,0 192x58 fill=#292c30 ts/Medium 14 RC N "توافق البيانات"
+    T ~ 12,0 116x58 fill=#292c30 ts/Medium 14 LC N "متوافق"
+   F 56:26387 "Row / الترخيص" 0,340 342x58 fill=#ffffff rad14
+    T ~ 136,0 192x58 fill=#292c30 ts/Medium 14 RC N "الترخيص"
+    T ~ 12,0 116x58 fill=#292c30 ts/Medium 14 LC N "صالح"
+   F 56:26390 "Notice" 0,406 342x72 fill=#f7efe0 rad14
+    T ~ 14,8 314x56 fill=#8c5a12 ts/Regular 13 RC N "تستبدل الاستعادة البيانات الحالية بعد أخذ نسخة آمنة منها إن وجدت."
+ F 56:26392 "Action area" 0,730 390x133 fill=#f7f6f2
+ F 56:26393 "Action / تأكيد الاستعادة" 24,743 342x52 ACT[ON_CLICK>NODE:NAVIGATE=56:26397] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "تأكيد الاستعادة"
+ F 56:26395 "Action / اختيار ملف آخر" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=56:26296] fill=#ffffff rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اختيار ملف آخر"

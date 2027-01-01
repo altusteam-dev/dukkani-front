@@ -1,0 +1,46 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/exchange_demo.dart';
+import '../widgets/exchange_page.dart';
+
+/// اختيار فاتورة الاستبدال (06.04).
+class ExchangeInvoiceScreen extends StatefulWidget {
+  const ExchangeInvoiceScreen({super.key});
+
+  @override
+  State<ExchangeInvoiceScreen> createState() => _ExchangeInvoiceScreenState();
+}
+
+class _ExchangeInvoiceScreenState extends State<ExchangeInvoiceScreen> {
+  int _selected = 0;
+
+  @override
+  Widget build(BuildContext context) => ExchangePage(
+    step: 1,
+    action: const AppButton('متابعة', to: '/returns/exchange/items'),
+    children: [
+      const BodyText('اختر فاتورة البيع الأصلية.', line: 34),
+      const Gap(8),
+      const SearchField(
+        bordered: true,
+        'رقم الفاتورة أو باركود المنتج',
+        scanTo: '/sale/lookup',
+        accentScan: true,
+      ),
+      const Gap(14),
+      const FieldLabel('فواتير البيع', size: 19, line: 32),
+      const Gap(10),
+      for (final (i, invoice) in ExchangeDemo.invoices.indexed) ...[
+        if (i > 0) const Gap(10),
+        PickRow(
+          title: invoice.title,
+          subtitle: invoice.subtitle!,
+          value: invoice.value!,
+          selected: i == _selected,
+          onTap: () => setState(() => _selected = i),
+        ),
+      ],
+    ],
+  );
+}

@@ -1,0 +1,42 @@
+F 53:14214 "08.07 | التقارير / تقرير المصروفات" 1314,971 390x891 fill=#f7f6f2 clip
+ F 53:14215 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:14223 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تقرير المصروفات"
+ F 53:14228 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:14229 "Content" 0,0 342x670
+   F 53:14235 "Report period" 0,0 342x44 ACT[ON_CLICK>NODE:NAVIGATE=53:14620] fill=#ffffff rad13
+    F ~ "Icon / calendar" 304,12 20x20 ICON=8rgkzf
+    F ~ "Icon / down" 12,12 20x20 ICON=ytrdup
+    T ~ 48,0 245x44 fill=#292c30 ts/Medium 14 RC N "يوم العمل الحالي"
+   F 53:14244 "Summary card" 0,56 342x126 fill=#fcd24f rad20
+    F 53:14245 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "مصروفات المحل"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "2,850 ل.س"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "مصروفات تشغيلية"
+   T ~ 0,194 342x34 fill=#292c30 ts/Bold 19 RC N "تفاصيل التقرير"
+   F 53:14254 "Row / إيجار" 0,234 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "إيجار"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "1,500"
+   F 53:14257 "Row / كهرباء وأمبيرات" 0,294 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "كهرباء وأمبيرات"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "800"
+   F 53:14260 "Row / نقل" 0,354 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "نقل"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "350"
+   F 53:14263 "Row / تنظيف" 0,414 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "تنظيف"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "200"
+   F 53:14266 "Row / المصروفات الشخصية منفصلة" 0,474 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "المصروفات الشخصية منفصلة"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "650"
+ F 53:14230 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13936 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14681] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "تصدير التقرير"
+ F 53:14233 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

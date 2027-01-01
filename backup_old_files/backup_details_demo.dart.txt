@@ -1,0 +1,17 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class BackupDetailsDemo {
+  static const summary = SummaryData(
+    'نسخة محفوظة',
+    '8.4 MB',
+    '11/12/2026 · 03:00',
+  );
+  static const rows = [
+    RowData('اسم الملف', value: 'Dukkani-1211'),
+    RowData('نوع النسخ', value: 'تلقائي'),
+    RowData('حالة الملف', value: 'صالح'),
+  ];
+}

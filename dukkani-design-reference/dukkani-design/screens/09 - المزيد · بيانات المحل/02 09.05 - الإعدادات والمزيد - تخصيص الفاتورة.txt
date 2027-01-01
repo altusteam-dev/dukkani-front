@@ -1,0 +1,41 @@
+F 53:11993 "09.05 | الإعدادات والمزيد / تخصيص الفاتورة" 470,48 390x891 fill=#f7f6f2 clip
+ F 53:11994 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:12002 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تخصيص الفاتورة"
+ F 53:12007 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:12008 "Content" 0,0 342x670
+   F 53:12014 "Setting / إظهار اسم المالك" 0,0 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "إظهار اسم المالك"
+    F 53:12016 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   F 53:12018 "Setting / إظهار رقم الهاتف" 0,62 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "إظهار رقم الهاتف"
+    F 53:12020 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   F 53:12022 "Setting / إظهار العنوان" 0,124 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "إظهار العنوان"
+    F 53:12024 "Switch track" 12,14 46x26 fill=#e8e3d8 rad13
+     E ~ "Switch thumb" 3,3 20x20 fill=#ffffff
+   T ~ 0,186 342x25 fill=#292c30 ts/Medium 14 RC N "العبارة الختامية"
+   F 53:12027 "Input / العبارة الختامية" 0,216 342x86 fill=#ffffff rad13
+    T ~ 44,5 284x76 fill=#292c30 ts/Regular 15 RC N "شكراً لزيارتكم"
+   T ~ 0,314 342x34 fill=#292c30 ts/Bold 19 RC N "معاينة الفاتورة"
+   F 53:12030 "Invoice PDF preview" 35,354 272x245 fill=#ffffff rad4
+    T ~ 12,12 248x36 fill=#292c30 ts/Black 20 CC N "سوبر ماركت الحي"
+    T ~ 12,48 248x28 fill=#77766f ts/Regular 13 CC N "#1042 · فاتورة بيع"
+    R ~ "Divider" 14,84 244x1 fill=#e8e3d8
+    T ~ 80,95 178x30 fill=#292c30 ts/Medium 14 RC N "حليب × 2"
+    T ~ 14,95 65x30 fill=#292c30 ts/Medium 14 RC N "70 ل.س"
+    R ~ "Divider" 14,138 244x1 fill=#e8e3d8
+    T ~ 14,148 244x34 fill=#292c30 ts/Bold 16 RC N "الإجمالي: 70 ل.س"
+    T ~ 14,194 244x30 fill=#77766f ts/Regular 13 CC N "شكراً لزيارتكم"
+ F 53:12009 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:12010 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:11907] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "حفظ الإعدادات"
+ F 53:12012 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,11 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ImportBalancesDemo {
+  static const rows = [
+    RowData('أرز 1 كغ', subtitle: 'الرصيد الحالي', value: '20'),
+  ];
+  static const rows2 = [RowData('الكمية المستوردة', value: '25')];
+}

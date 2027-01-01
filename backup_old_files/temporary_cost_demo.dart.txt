@@ -1,0 +1,20 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class TemporaryCostDemo {
+  static const rows = [
+    RowData('سكر أبيض 1 كغ', to: '/products/details'),
+    RowData('رصيد ما قبل الشراء', value: '−2'),
+    RowData('كمية الشراء', value: '10'),
+    RowData('الرصيد الجديد', value: '8'),
+    RowData('التكلفة المؤقتة', value: '30 ل.س'),
+    RowData('التكلفة الفعلية', value: '32 ل.س'),
+  ];
+  static const summary = SummaryData(
+    'فرق تكلفة البيع السابق',
+    '4 ل.س',
+    'تسوية وحدتين',
+  );
+}

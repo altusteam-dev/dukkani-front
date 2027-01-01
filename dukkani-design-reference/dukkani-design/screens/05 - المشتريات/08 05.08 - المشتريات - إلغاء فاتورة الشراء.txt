@@ -1,0 +1,68 @@
+F 54:21879 "05.08 | المشتريات / إلغاء فاتورة الشراء" 892,971 390x891 fill=#f7f6f2 clip
+ F 54:21880 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21888 "Back" 322,52 44x44 ACT[ON_CLICK>NODE:NAVIGATE=27:1231] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 76,52 231x44 fill=#292c30 ts/Black 26 RC N "فاتورة شراء"
+ F 54:21893 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 54:21895 "Options" 24,52 44x44 ACT[ON_CLICK>NODE:NAVIGATE=52:10045] fill=#ffffff rad13
+  F ~ "Icon / more" 11,11 22x22 ICON=1ynrldu
+ F 54:21899 "Summary / #207 · 11/12/2026" 24,116 342x140 fill=#fcd24f rad18
+  T ~ 16,10 310x25 fill=#292c30 ts/Regular 14 RC N "#207 · 11/12/2026"
+  T ~ 16,40 310x50 fill=#292c30 ts/Bold 32 RC N "1750 ل.س"
+  T ~ 16,104 310x24 fill=#292c30 ts/Regular 12 RC N "توريد مشروبات"
+  F 52:9853 "Status" 14,12 100x30 fill=#ffffff rad10
+   T ~ 0,0 100x30 fill=#292c30 ts/Medium 12 CC N "جزئي"
+ T ~ 24,270 342x32 fill=#292c30 ts/Black 19 RC N "المنتجات"
+ F 54:21906 "Item / عصير برتقال" 24,310 342x72 fill=#ffffff rad14
+  T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "عصير برتقال"
+  T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "20 قطعة × 50"
+  T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "1000 ل.س"
+ F 54:21910 "Item / عصير تفاح" 24,388 342x72 fill=#ffffff rad14
+  T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "عصير تفاح"
+  T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "15 قطعة × 50"
+  T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "750 ل.س"
+ T ~ 24,474 342x32 fill=#292c30 ts/Black 19 RC N "الملخص المالي"
+ F 54:21915 "Financial details" 24,512 342x176 fill=#ffffff rad16
+  T ~ 152.2,6 175.8x34 fill=#77766f ts/Regular 13 RC N "المدفوع"
+  T ~ 14,6 138.2x34 fill=#292c30 ts/Medium 14 LC N "750 ل.س"
+  F 52:9868 "Divider" 14,46 314x1 fill=#e8e3d8
+  T ~ 152.2,47 175.8x34 fill=#77766f ts/Regular 13 RC N "المستحق"
+  T ~ 14,47 138.2x34 fill=#9e2a2b ts/Medium 14 LC N "1000 ل.س"
+  F 52:9871 "Divider" 14,87 314x1 fill=#e8e3d8
+  T ~ 152.2,88 175.8x34 fill=#77766f ts/Regular 13 RC N "وسيلة الدفع"
+  T ~ 14,88 138.2x34 fill=#292c30 ts/Medium 14 LC N "نقداً — ليرة"
+  F 52:9874 "Divider" 14,128 314x1 fill=#e8e3d8
+  T ~ 152.2,129 175.8x34 fill=#77766f ts/Regular 13 RC N "سجل التسديد"
+  T ~ 14,129 138.2x34 fill=#292c30 ts/Medium 14 LC N "750 · 11/12/2026"
+ F 54:21927 "Secondary action" 24,740 342x46 ACT[ON_CLICK>NODE:NAVIGATE=52:11061] fill=#e8e3d8 rad14
+  T ~ 8,0 326x46 fill=#292c30 ts/Medium 15 CC N "مرتجع شراء"
+ F 54:21929 "Primary action" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:10762] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "تسديد المستحق"
+ F 54:21931 "Modal backdrop" 0,44 390x847 fill=#000000@35
+ F 54:21932 "Bottom sheet" 0,421 390x470 fill=#f7f6f2 rad24/24/0/0
+  F 54:21933 "Drag handle" 174,11 42x4 fill=#e8e3d8 rad2
+  F 54:21934 "Button / close" 24,28 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 82,28 284x44 fill=#292c30 ts/Black 24 RC N "إلغاء فاتورة الشراء"
+  F 54:21939 "Scrollable content" 24,88 342x282 clip
+   F 54:21940 "Content" 0,0 342x282
+    F 54:21941 "Row / الفاتورة" 0,0 342x54 fill=#ffffff rad14
+     T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الفاتورة"
+     T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "#207"
+    F 54:21944 "Row / المبلغ المدفوع" 0,64 342x54 fill=#ffffff rad14
+     T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المبلغ المدفوع"
+     T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "750 ل.س"
+    F 54:21947 "Row / المستحق" 0,128 342x54 fill=#ffffff rad14
+     T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المستحق"
+     T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "1,000 ل.س"
+    F 54:21950 "Notice" 0,192 342x66 fill=#f9e6e6 rad14
+     T ~ 14,8 314x50 fill=#9e2a2b ts/Regular 13 RC N "تعالج التسديدات والمرتجعات المرتبطة قبل عكس أثر الشراء."
+ F 54:21952 "Action / تأكيد الإلغاء" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=27:1231] fill=#f9e6e6 rad14
+  T ~ 8,0 326x52 fill=#9e2a2b ts/Medium 15 CC N "تأكيد الإلغاء"
+ F 54:21954 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

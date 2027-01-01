@@ -1,0 +1,29 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/profit_report_demo.dart';
+
+/// الأرباح والخسائر (08.03).
+class ProfitReportScreen extends StatelessWidget {
+  const ProfitReportScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'الأرباح والخسائر',
+    action: AppButton('تصدير التقرير', to: '/reports/export'),
+    children: [
+      PeriodField('يوم العمل الحالي', to: '/reports/period'),
+      const Gap(12),
+      SummaryCard(ProfitReportDemo.summary, icon: AppIcons.settings),
+      const Gap(12),
+      SectionTitle('تفاصيل التقرير', line: 34, bold: true),
+      const Gap(6),
+      RowList(ProfitReportDemo.rows),
+      const Gap(8),
+      InfoNote(
+        'الربح تقديري. تعرض التكلفة غير المؤكدة والتسويات المرتبطة بها بشكل مستقل.',
+        minHeight: 86,
+      ),
+    ],
+  );
+}

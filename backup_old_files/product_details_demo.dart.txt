@@ -1,0 +1,20 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ProductDetailsDemo {
+  static const name = 'حليب كامل الدسم';
+  static const category = 'الألبان · 1 لتر';
+  static const barcode = '6291041500213';
+  static const stock = '24';
+  static const unit = 'قطعة';
+  static const minimum = 'الحد الأدنى: 5 قطع';
+  static const cost = '28 ل.س';
+  static const price = '35 ل.س';
+  static const details = [
+    RowData('وحدة القياس', value: unit),
+    RowData('الربح التقديري', value: '7 ل.س'),
+    RowData('الباركود', value: barcode),
+  ];
+}

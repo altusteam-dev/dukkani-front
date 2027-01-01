@@ -1,0 +1,15 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class LeastProductsDemo {
+  static const order = 'قيمة المبيعات الصافية';
+  static const rows = [
+    RowData('ملح طعام', subtitle: 'الأغذية', value: '8 ل.س'),
+    RowData('بسكويت', subtitle: 'الحلويات', value: '12 ل.س'),
+    RowData('طحين', subtitle: 'الأغذية', value: '32 ل.س'),
+    RowData('معكرونة', subtitle: 'الأغذية', value: '50 ل.س'),
+    RowData('قهوة', subtitle: 'المشروبات', value: '65 ل.س'),
+  ];
+}

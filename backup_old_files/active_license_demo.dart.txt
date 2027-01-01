@@ -1,0 +1,19 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ActiveLicenseDemo {
+  static const summary = SummaryData(
+    'حالة الترخيص',
+    'مفعّل',
+    'ترخيص دائم · شراء لمرة واحدة',
+  );
+  static const rows = [
+    RowData('المحل', value: 'سوبر ماركت الحي'),
+    RowData('رقم الترخيص', value: 'DK-001'),
+    RowData('حالة التحقق', value: 'صالح'),
+    RowData('الجهاز', value: 'مرتبط'),
+    RowData('نقل الترخيص إلى جهاز آخر', to: '/license/transfer'),
+  ];
+}

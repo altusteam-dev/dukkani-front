@@ -1,0 +1,9 @@
+/// Sample content only. Replace with real data later.
+library;
+
+abstract final class SetupShopFilledDemo {
+  static const shopName = 'محل النمر';
+  static const owner = 'قصي خضرة';
+  static const phone = '09XX XXX XXX';
+  static const address = 'حمص';
+}

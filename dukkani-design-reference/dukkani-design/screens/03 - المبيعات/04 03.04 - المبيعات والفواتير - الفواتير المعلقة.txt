@@ -1,0 +1,32 @@
+F 51:8375 "03.04 | المبيعات والفواتير / الفواتير المعلقة" 470,48 390x891 fill=#f7f6f2 clip
+ F 51:8376 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 51:8377 "Notch" 0,0 342x30
+  F 51:8378 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 51:8382 "Indicator" 265,8 6x6
+  I 51:8383 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 51:8384 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 51:8385 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 51:8388 24,52 283x44 fill=#292c30 ts/Black 26 RC N "فواتير معلّقة"
+ T 51:8389 24,112 342x34 fill=#77766f ts/Regular 14 RC N "فاتورتان بانتظار الاستئناف"
+ F 51:8390 "Scrollable list" 24,158 342x695 clip scrollVERTICAL
+  F 51:8391 "List content" 0,0 342x695
+   F 51:8392 "Suspended / D-01" 0,0 342x148 fill=#ffffff rad18
+    T 51:8393 146,8 182x30 fill=#292c30 ts/Medium 17 RC N "بيع مباشر"
+    T 51:8394 146,37 182x25 fill=#77766f ts/Regular 12 RC N "3 قطع · 10:42"
+    T 51:8395 14,8 128x42 fill=#292c30 ts/Bold 23 LC N "112 ل.س"
+    R 51:8396 "Divider" 14,72 314x1 fill=#e8e3d8
+    F 51:8397 "Resume sale" 115,88 213x44 fill=#fcd24f rad14
+     T 51:8398 8,0 197x44 fill=#292c30 ts/Medium 15 CC N "استئناف البيع"
+    F 51:8399 "Discard draft" 14,88 91x44 fill=#f7f6f2 rad14
+     T 51:8400 8,0 75x44 fill=#9e2a2b ts/Medium 15 CC N "إلغاء"
+   F 51:8401 "Suspended / D-02" 0,162 342x148 fill=#ffffff rad18
+    T 51:8402 146,8 182x30 fill=#292c30 ts/Medium 17 RC N "بيع مباشر"
+    T 51:8403 146,37 182x25 fill=#77766f ts/Regular 12 RC N "8 قطع · 09:15"
+    T 51:8404 14,8 128x42 fill=#292c30 ts/Bold 23 LC N "280 ل.س"
+    R 51:8405 "Divider" 14,72 314x1 fill=#e8e3d8
+    F 51:8406 "Resume sale" 115,88 213x44 fill=#fcd24f rad14
+     T 51:8407 8,0 197x44 fill=#292c30 ts/Medium 15 CC N "استئناف البيع"
+    F 51:8408 "Discard draft" 14,88 91x44 fill=#f7f6f2 rad14
+     T 51:8409 8,0 75x44 fill=#9e2a2b ts/Medium 15 CC N "إلغاء"
+ F 51:8410 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 51:8411 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

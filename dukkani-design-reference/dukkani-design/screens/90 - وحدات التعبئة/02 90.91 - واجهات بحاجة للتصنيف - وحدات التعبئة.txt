@@ -1,0 +1,32 @@
+F 54:20651 "90.91 | واجهات بحاجة للتصنيف / وحدات التعبئة" 892,48 390x891 fill=#f7f6f2 clip
+ F 54:20652 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20660 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "وحدات التعبئة"
+ F 54:20665 "Scrollable content" 24,116 342x670 clip
+  F 54:20666 "Content" 0,0 342x670
+   F 54:20667 "Row / الوحدة الأساسية" 0,0 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الوحدة الأساسية"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "قطعة"
+   F 54:20670 "Row / قطعة" 0,64 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "قطعة"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "معامل التحويل: 1"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "35 ل.س"
+   F 54:20674 "Row / باكيت" 0,146 342x72 ACT[ON_CLICK>NODE:NAVIGATE=54:20727] fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "باكيت"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "6 قطع"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "200 ل.س"
+   F 54:20678 "Row / كرتونة" 0,228 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "كرتونة"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "24 قطعة"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "760 ل.س"
+   F 54:20682 "Notice" 0,310 342x66 fill=#e8e3d8 rad14
+    T ~ 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "تحفظ معاملات التحويل المستخدمة في الفواتير السابقة."
+ F 54:20684 "Action / إضافة وحدة" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:20688] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "إضافة وحدة"
+ F 54:20686 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

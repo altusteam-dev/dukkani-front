@@ -1,0 +1,26 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../../invoices/invoices_page.dart';
+import '../demo/sales_demo.dart';
+
+/// المبيعات (03.01).
+class SalesScreen extends StatelessWidget {
+  const SalesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => const InvoicesPage(
+    tab: 0,
+    data: demoSales,
+    newLabel: 'مرتجع جديد',
+    newIcon: AppIcons.returns,
+    newTo: '/returns/sale/invoice',
+    searchHint: 'رقم الفاتورة، المدين أو المنتج',
+    summaryIcon: AppIcons.receipt,
+    filters: [
+      InvoiceFilter('اليوم', AppIcons.calendarLine, '/sales/filter-date'),
+      InvoiceFilter('كل الحالات', AppIcons.filter, '/sales/filter-status'),
+      InvoiceFilter('معلّقة (2)', AppIcons.clock, '/sales/held'),
+    ],
+  );
+}

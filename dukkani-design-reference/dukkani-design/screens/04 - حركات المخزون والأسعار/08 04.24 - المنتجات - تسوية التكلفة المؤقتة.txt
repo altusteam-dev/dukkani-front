@@ -1,0 +1,37 @@
+F 54:20554 "04.24 | المنتجات / تسوية التكلفة المؤقتة" 892,971 390x891 fill=#f7f6f2 clip
+ F 54:20555 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20563 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:20564 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:20567 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تسوية التكلفة المؤقتة"
+ F 54:20568 "Scrollable content" 24,116 342x741 clip
+  F 54:20569 "Content" 0,0 342x741
+   F 54:20570 "Row / سكر أبيض 1 كغ" 0,0 342x54 fill=#ffffff rad14
+    T 54:20571 38,0 290x54 fill=#292c30 ts/Medium 15 RC N "سكر أبيض 1 كغ"
+    F 54:20572 "Icon / left" 12,18 18x18 ICON=1v1buni
+   F 54:20575 "Row / رصيد ما قبل الشراء" 0,64 342x54 fill=#ffffff rad14
+    T 54:20576 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "رصيد ما قبل الشراء"
+    T 54:20577 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "−2"
+   F 54:20578 "Row / كمية الشراء" 0,128 342x54 fill=#ffffff rad14
+    T 54:20579 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "كمية الشراء"
+    T 54:20580 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "10"
+   F 54:20581 "Row / الرصيد الجديد" 0,192 342x54 fill=#ffffff rad14
+    T 54:20582 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الرصيد الجديد"
+    T 54:20583 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "8"
+   F 54:20584 "Row / التكلفة المؤقتة" 0,256 342x54 fill=#ffffff rad14
+    T 54:20585 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "التكلفة المؤقتة"
+    T 54:20586 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "30 ل.س"
+   F 54:20587 "Row / التكلفة الفعلية" 0,320 342x54 fill=#ffffff rad14
+    T 54:20588 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "التكلفة الفعلية"
+    T 54:20589 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "32 ل.س"
+   F 54:20590 "Summary" 0,384 342x126 fill=#fcd24f rad20
+    T 54:20591 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "فرق تكلفة البيع السابق"
+    T 54:20592 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "4 ل.س"
+    T 54:20593 16,85 310x31 fill=#292c30 ts/Regular 12 RC N "تسوية وحدتين"
+   F 54:20594 "Notice" 0,522 342x60 fill=#e8e3d8 rad14
+    T 54:20595 14,8 314x44 fill=#292c30 ts/Regular 13 RC N "يبقى سعر البيع والمقبوض الأصلي ثابتين."
+ F 54:20596 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:20597 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

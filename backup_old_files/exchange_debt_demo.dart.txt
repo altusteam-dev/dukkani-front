@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ExchangeDebtDemo {
+  static const balance = 8400;
+  static const rows = [
+    RowData('المدين', value: 'أبو سامر'),
+    RowData('الدين السابق', value: '8,400'),
+  ];
+}

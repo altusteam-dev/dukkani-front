@@ -1,0 +1,15 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PurchasePaymentDetailsDemo {
+  static const summary = SummaryData('المبلغ المدفوع', '250 ل.س', '');
+  static const rows = [
+    RowData('فاتورة الشراء', value: '#207'),
+    RowData('الوسيلة', value: 'شام كاش'),
+    RowData('العملة', value: 'ليرة'),
+    RowData('المستحق السابق', value: '1,250'),
+    RowData('المستحق بعد الدفع', value: '1,000'),
+  ];
+}

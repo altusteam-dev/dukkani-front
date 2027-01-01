@@ -1,0 +1,60 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/add_shop_expense_demo.dart';
+
+/// مصروف جديد (09.23).
+class AddShopExpenseScreen extends StatelessWidget {
+  const AddShopExpenseScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'مصروف جديد',
+    action: AppButton('حفظ المصروف', to: '/expenses'),
+    children: [
+      FieldLabel('نوع المصروف', line: 28),
+      const Gap(6),
+      ChoiceGroup([
+        Choice('مصروف محل'),
+        Choice('شخصي', to: '/expenses/add-personal'),
+      ]),
+      const Gap(12),
+      AppField(label: 'اسم المصروف *', value: AddShopExpenseDemo.name),
+      const Gap(12),
+      AppField.picker(
+        label: 'التصنيف',
+        value: AddShopExpenseDemo.category,
+        to: '/expenses/categories',
+        picks: true,
+      ),
+      const Gap(12),
+      AppField(
+        label: 'المبلغ *',
+        value: AddShopExpenseDemo.amount,
+        number: true,
+      ),
+      const Gap(12),
+      FieldLabel('العملة', line: 28),
+      const Gap(6),
+      ChoiceGroup([Choice('ليرة سورية'), Choice('دولار')]),
+      const Gap(12),
+      FieldLabel('وسيلة الدفع', line: 28),
+      const Gap(6),
+      ChoiceGroup([Choice('نقد'), Choice('شام كاش')]),
+      const Gap(12),
+      FieldLabel('مصدر الأموال', line: 28),
+      const Gap(6),
+      ChoiceGroup([Choice('مال المحل'), Choice('مال شخصي')]),
+      const Gap(12),
+      AppField.picker(
+        label: 'التاريخ',
+        value: AddShopExpenseDemo.date,
+        isDate: true,
+      ),
+      const Gap(12),
+      AppField(label: 'ملاحظات', hint: 'أدخل القيمة', height: 86),
+      const Gap(12),
+      InfoNote('مصروف المحل يؤثر على صافي الربح التشغيلي.', minHeight: 64),
+    ],
+  );
+}

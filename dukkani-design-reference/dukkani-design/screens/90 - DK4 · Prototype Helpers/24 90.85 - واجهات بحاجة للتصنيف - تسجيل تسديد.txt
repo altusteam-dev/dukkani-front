@@ -1,0 +1,53 @@
+F 64:33286 "90.85 | واجهات بحاجة للتصنيف / تسجيل تسديد" 470,3740 390x891 clip
+ F 64:33287 "iPhone-status-bar(upper)" 24,7 342x34 HIDDEN
+ F 64:33295 "Debtor details header" 24,52 342x48 HIDDEN
+ F 64:33305 "Debtor profile" 24,116 342x66 HIDDEN
+ F 64:33312 "Outstanding debt card" 24,194 342x98 HIDDEN
+ F 64:33322 "Debtor quick actions" 24,304 342x102 HIDDEN
+ F 64:33342 "Ledger section header" 24,422 342x38 HIDDEN
+ F 64:33350 "Scrollable account ledger" 0,470 390x389 HIDDEN
+ F 64:33422 "Android gesture area" 0,863 390x32 HIDDEN
+ F 64:33424 "Modal overlay" 0,0 390x891 ACT[ON_CLICK>CLOSE] fill=#000000@42
+ F 64:33425 "Bottom sheet / تسجيل تسديد" 0,271 390x620 fill=#f7f6f2 rad28/28/0/0 clip
+  F 64:33426 "Drag handle" 175,10 40x4 fill=#c4c1b8 rad2
+  F 64:33427 "Close sheet" 24,26 36x36 ACT[ON_CLICK>CLOSE] fill=#ffffff rad12
+   F ~ "Icon / close" 9,9 18x18 ICON=175jpwg
+  T ~ 70,20 253x48 fill=#292c30 ts/Bold 23 RC N "تسجيل تسديد"
+  F ~ "Icon / payment" 338,32 24x24 ICON=jby2uj
+  F 64:33434 "Current debtor" 24,76 342x54 fill=#ffffff rad14
+   F 29:3133 "Debtor avatar" 298,9 36x36 fill=#e8e3d8 rad11
+    F 29:3134 "Icon / user" 9,9 18x18 ICON=4gicbi
+   T ~ 125,3 161x25 fill=#292c30 ts/Bold 14 RC N "أبو سامر الحلبي"
+   T ~ 125,28 161x20 fill=#858580 ts/Regular 11 RC N "الرصيد الحالي"
+   T ~ 10,0 112x54 fill=#292c30 ts/Bold 15 LC N "8,400 ل.س"
+  F 64:33442 "Android gesture handle" 141,605 108x4 fill=#292c30 rad2
+  T ~ 24,142 342x22 fill=#292c30 ts/Medium 13 RC N "نوع التسديد"
+  F 64:33444 "Payment type" 24,166 342x44 fill=#e8e3d8 rad13
+   F 64:33445 "تسديد كامل" 4,4 165x36 rad10
+    T ~ 6,0 153x36 fill=#858580 ts/Regular 14 CC N "تسديد كامل"
+   F 64:33447 "تسديد جزئي" 173,4 165x36 fill=#ffffff rad10
+    T ~ 9,0 123x36 fill=#292c30 ts/Bold 14 CC N "تسديد جزئي"
+    F ~ "Icon / check" 139,10 16x16 ICON=4silfk
+  T ~ 24,224 342x22 fill=#292c30 ts/Medium 13 RC N "مبلغ التسديد"
+  F 64:33452 "Amount input" 24,250 342x56 fill=#ffffff stroke=#eae8e2/1I rad14
+   F 64:33453 "Currency selector" 8,8 82x40 fill=#f7f6f2 rad10
+    T ~ 24,0 50x40 fill=#292c30 ts/Medium 14 CC N "ل.س"
+    F 29:3338 "Icon / down" 8,13 14x14 ICON=r88y10
+   T ~ 104,0 222x56 fill=#292c30 ts/Bold 27 RC N "1,500"
+  T ~ 24,320 342x22 fill=#292c30 ts/Medium 13 RC N "وسيلة الدفع"
+  F 64:33459 "شام كاش" 24,346 165x48 fill=#ffffff stroke=#eae8e2/1I rad12
+   F 29:3343 "Icon / wallet" 130,14 20x20 ICON=194hdmb
+   T ~ 29,0 93x48 fill=#292c30 ts/Medium 14 CC N "شام كاش"
+  F 64:33464 "نقدي" 201,346 165x48 fill=#fbf1cf stroke=#fcd24f/1.5I rad12
+   F 29:3348 "Icon / cash" 130,14 20x20 ICON=1xmryw
+   T ~ 29,0 93x48 fill=#292c30 ts/Medium 14 CC N "نقدي"
+   F 29:3353 "Icon / check" 9,17 14x14 ICON=i5svdw
+  F 64:33472 "Operation explanation" 24,404 342x38 rad10
+   F ~ "Icon / info" 312,11 16x16 ICON=4kirm9
+   T ~ 10,0 292x38 fill=#858580 ts/Regular 11 RC N "يُحتسب التسديد بالعملة وسعر الصرف المطبّق."
+  F 64:33477 "Resulting balance" 24,458 342x60 fill=#e5efe5 rad14
+   T ~ 163,0 165x60 fill=#292c30 ts/Medium 13 RC N "الدين المتبقي"
+   T ~ 14,0 145x60 fill=#39734d ts/Bold 22 LC N "6,900 ل.س"
+  F 64:33480 "Confirm action" 24,536 342x54 ACT[ON_CLICK>NODE:NAVIGATE=29:1969] fill=#fcd24f rad16
+   F ~ "Icon / check" 298,16 22x22 ICON=1yhljma
+   T ~ 42,0 248x54 fill=#292c30 ts/Bold 16 CC N "تأكيد التسديد"

@@ -1,0 +1,70 @@
+F 56:26097 "90.07 | واجهات بحاجة للتصنيف / إعدادات البيع" 1314,971 390x891 fill=#f7f6f2 clip
+ F 56:26098 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:26106 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:26108 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=n8li8f
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 26 RC N "إعدادات البيع"
+ T ~ 24,106 342x28 fill=#77766f ts/Regular 12 RC N "الخطوة 2 من 2"
+ F 56:26113 "Step 1" 201,141 165x5 fill=#fcd24f rad2
+ F 56:26114 "Step 2" 24,141 165x5 fill=#fcd24f rad2
+ F 56:26115 "Scrollable form" 24,166 342x609 clip scrollVERTICAL
+  F 56:26116 "Content" 0,0 342x952
+   T ~ 0,0 342x28 fill=#292c30 ts/Medium 14 RC N "عملات القبض"
+   F 56:26118 "Action / الليرة فقط" 175,34 167x46 ACT[ON_CLICK>NODE:NAVIGATE=56:26030] fill=#ffffff rad14
+    T ~ 8,0 151x46 fill=#292c30 ts/Medium 15 CC N "الليرة فقط"
+   F 56:26120 "Action / الليرة والدولار" 0,34 167x46 fill=#fcd24f rad14
+    T ~ 8,0 151x46 fill=#292c30 ts/Medium 15 CC N "الليرة والدولار"
+   T ~ 0,92 342x28 fill=#292c30 ts/Medium 14 RC N "سعر الصرف"
+   F 56:26123 "Action / تلقائي" 175,126 167x46 fill=#fcd24f rad14
+    T ~ 8,0 151x46 fill=#292c30 ts/Medium 15 CC N "تلقائي"
+   F 56:26125 "Action / يدوي" 0,126 167x46 ACT[ON_CLICK>NODE:NAVIGATE=56:26171] fill=#ffffff rad14
+    T ~ 8,0 151x46 fill=#292c30 ts/Medium 15 CC N "يدوي"
+   F 56:26127 "Notice" 0,184 342x72 fill=#e8e3d8 rad14
+    T ~ 14,8 314x56 fill=#292c30 ts/Regular 13 RC N "يستخدم آخر سعر صالح عند انقطاع الاتصال، أو يطلب سعراً يدوياً عند الحاجة."
+   T ~ 0,268 342x34 fill=#292c30 ts/Black 18 RC N "إعدادات المسح"
+   F 56:26130 "Setting / المسح المتتابع" 0,310 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "المسح المتتابع"
+    F 56:26058 "Switch" 12,14 46x26 fill=#fcd24f rad13
+     F 56:26059 "Thumb" 23,3 20x20 fill=#ffffff rad10
+   F 56:26134 "Setting / صوت المسح" 0,372 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "صوت المسح"
+    F 56:26062 "Switch" 12,14 46x26 fill=#fcd24f rad13
+     F 56:26063 "Thumb" 23,3 20x20 fill=#ffffff rad10
+   F 56:26138 "Setting / الاهتزاز" 0,434 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "الاهتزاز"
+    F 56:26066 "Switch" 12,14 46x26 fill=#fcd24f rad13
+     F 56:26067 "Thumb" 23,3 20x20 fill=#ffffff rad10
+   T ~ 0,496 342x34 fill=#292c30 ts/Black 18 RC N "وسائل الدفع"
+   F 56:26143 "Setting / الدفع النقدي" 0,538 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "الدفع النقدي"
+    F 56:26071 "Switch" 12,14 46x26 fill=#fcd24f rad13
+     F 56:26072 "Thumb" 23,3 20x20 fill=#ffffff rad10
+   F 56:26147 "Setting / شام كاش" 0,600 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "شام كاش"
+    F 56:26075 "Switch" 12,14 46x26 fill=#fcd24f rad13
+     F 56:26076 "Thumb" 23,3 20x20 fill=#ffffff rad10
+   T ~ 0,662 342x34 fill=#292c30 ts/Black 18 RC N "خيارات البيع"
+   F 56:26152 "Setting / البيع بالدين" 0,704 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "البيع بالدين"
+    F 56:26080 "Switch" 12,14 46x26 fill=#fcd24f rad13
+     F 56:26081 "Thumb" 23,3 20x20 fill=#ffffff rad10
+   F 56:26156 "Setting / تعديل سعر البيع" 0,766 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "تعديل سعر البيع"
+    F 56:26084 "Switch" 12,14 46x26 fill=#fcd24f rad13
+     F 56:26085 "Thumb" 23,3 20x20 fill=#ffffff rad10
+   F 56:26160 "Setting / الخصومات" 0,828 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "الخصومات"
+    F 56:26088 "Switch" 12,14 46x26 fill=#fcd24f rad13
+     F 56:26089 "Thumb" 23,3 20x20 fill=#ffffff rad10
+   F 56:26164 "Setting / الإكرامية" 0,890 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "الإكرامية"
+    F 56:26092 "Switch" 12,14 46x26 fill=#fcd24f rad13
+     F 56:26093 "Thumb" 23,3 20x20 fill=#ffffff rad10
+ F 56:26168 "Action area" 0,787 390x76 fill=#f7f6f2
+ F 56:26169 "Action / إكمال الإعداد" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=56:26267] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "إكمال الإعداد"

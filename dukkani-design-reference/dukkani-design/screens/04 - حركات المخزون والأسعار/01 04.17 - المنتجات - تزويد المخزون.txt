@@ -1,0 +1,42 @@
+F 54:20159 "04.17 | المنتجات / تزويد المخزون" 1736,48 390x891 fill=#f7f6f2 clip
+ F 54:20160 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20168 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:20169 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:20172 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تزويد المخزون"
+ F 54:20173 "Scrollable content" 24,116 342x670 clip
+  F 54:20174 "Content" 0,0 342x670
+   F 54:20175 "Row / حليب كامل الدسم" 0,0 342x72 fill=#ffffff rad14
+    T 54:20176 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T 54:20177 118,33 210x32 fill=#77766f ts/Regular 11 RC N "المخزون الحالي"
+    T 54:20178 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "24"
+   T 54:20179 0,82 342x25 fill=#292c30 ts/Medium 14 RC N "الكمية المضافة"
+   F 54:20180 "Input / الكمية المضافة" 0,112 342x50 fill=#ffffff rad13
+    T 54:20181 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "12"
+   T 54:20182 0,174 342x25 fill=#292c30 ts/Medium 14 RC N "وحدة الشراء"
+   F 54:20183 "Input / وحدة الشراء" 0,204 342x50 fill=#ffffff rad13
+    F 102:7757 "Icon / down" 12,15 20x20 ICON=13bls95
+    T 102:7760 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "قطعة"
+   T 54:20188 0,266 342x25 fill=#292c30 ts/Medium 14 RC N "تكلفة الوحدة الجديدة"
+   F 54:20189 "Input / تكلفة الوحدة الجديدة" 0,296 342x50 fill=#ffffff rad13
+    T 54:20190 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "30"
+   T 54:20191 0,358 342x28 fill=#292c30 ts/Medium 14 RC N "سياسة سعر البيع"
+   F 54:20192 "Action / السعر السابق" 175,392 167x44 fill=#fcd24f rad14
+    T 54:20193 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "السعر السابق"
+   F 54:20194 "Action / سعر جديد" 0,392 167x44 fill=#ffffff rad14
+    T 54:20195 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "سعر جديد"
+   F 54:20196 "Row / إجمالي الشراء" 0,448 342x54 fill=#ffffff rad14
+    T 54:20197 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "إجمالي الشراء"
+    T 54:20198 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "360 ل.س"
+   F 54:20199 "Row / المخزون بعد الشراء" 0,512 342x54 fill=#ffffff rad14
+    T 54:20200 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المخزون بعد الشراء"
+    T 54:20201 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "36 قطعة"
+   F 54:20202 "Notice" 0,576 342x66 fill=#e8e3d8 rad14
+    T 54:20203 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "يسجل التزويد كشراء فعلي، ويستكمل الدفع عبر مسار فاتورة الشراء."
+ F 54:20204 "Action / متابعة الشراء" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:10709] fill=#fcd24f rad14
+  T 54:20205 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "متابعة الشراء"
+ F 54:20206 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:20207 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

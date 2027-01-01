@@ -1,0 +1,52 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/setup_shop_filled_demo.dart';
+
+/// بيانات محلك (90.05).
+class SetupShopFilledScreen extends StatelessWidget {
+  const SetupShopFilledScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'بيانات محلك',
+    titleSize: 26,
+    gap: 6,
+    action: AppButton('متابعة', to: '/setup/sale'),
+    children: [
+      BodyText('الخطوة 1 من 2', size: 12, line: 28),
+      const Gap(7),
+      StepBar(count: 2, current: 1, height: 5),
+      const Gap(20),
+      AppField(
+        bordered: true,
+        label: 'اسم المحل *',
+        value: SetupShopFilledDemo.shopName,
+        height: 52,
+      ),
+      const Gap(12),
+      AppField(
+        bordered: true,
+        label: 'اسم المالك — اختياري',
+        value: SetupShopFilledDemo.owner,
+        height: 52,
+      ),
+      const Gap(12),
+      AppField(
+        bordered: true,
+        label: 'رقم الهاتف — اختياري',
+        value: SetupShopFilledDemo.phone,
+        height: 52,
+      ),
+      const Gap(12),
+      AppField(
+        bordered: true,
+        label: 'العنوان — اختياري',
+        value: SetupShopFilledDemo.address,
+        height: 52,
+      ),
+      const Gap(12),
+      InfoNote('يمكن تعديل هذه البيانات لاحقاً.', minHeight: 64),
+    ],
+  );
+}

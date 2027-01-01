@@ -1,0 +1,23 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ReturnDetailsDemo {
+  static const summary = SummaryData(
+    '#87 · 11/12/2026',
+    '250 ل.س',
+    'مرتجع بيع · الفاتورة #1042',
+  );
+  static const status = 'معتمد';
+  static const items = [
+    RowData('حليب كامل الدسم', subtitle: '2 قطعة × 35 · سليم', value: '70 ل.س'),
+    RowData('أرز 1 كغ', subtitle: '3 قطع × 60 · سليم', value: '180 ل.س'),
+  ];
+  static const details = [
+    RowData('قيمة المرتجع', value: '250 ل.س'),
+    RowData('المبلغ المسترد', value: '250 ل.س'),
+    RowData('وسيلة الرد', value: 'نقداً — ليرة'),
+    RowData('حالة المخزون', value: 'أعيدت 5 قطع'),
+  ];
+}

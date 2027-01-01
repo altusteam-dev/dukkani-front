@@ -1,0 +1,13 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ReturnCorrectionReviewDemo {
+  static const rows = [
+    RowData('الرد السابق للبند', value: '70'),
+    RowData('الرد المصحح', value: '35'),
+    RowData('فرق التسوية', value: '35'),
+    RowData('فرق الكمية', value: '−1 قطعة'),
+  ];
+}

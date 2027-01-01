@@ -1,0 +1,14 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CorrectCashCountDemo {
+  static const rows = [RowData('الجلسة الأصلية', value: '#A-012')];
+  static const correctBalance = '9,970';
+  static const summary = SummaryData(
+    'فرق التصحيح',
+    '+20 ل.س',
+    'حركة تسوية موثقة',
+  );
+}

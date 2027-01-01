@@ -1,0 +1,48 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/debts_demo.dart';
+import '../models/debtor_data.dart';
+
+/// اختيار مدين (90.50), before a debt or a payment.
+/// Closes with the chosen [DebtorData].
+class PickDebtorScreen extends StatefulWidget {
+  const PickDebtorScreen({super.key});
+
+  @override
+  State<PickDebtorScreen> createState() => _PickDebtorScreenState();
+}
+
+class _PickDebtorScreenState extends State<PickDebtorScreen> {
+  String _query = '';
+
+  @override
+  Widget build(BuildContext context) {
+    final debtors = [
+      for (final debtor in DebtsDemo.debtors)
+        if (!debtor.archived && debtor.name.contains(_query.trim())) debtor,
+    ];
+    return AppPage(
+      title: 'اختيار مدين',
+      children: [
+        SearchField(
+          'ابحث عن اسم المدين',
+          onChanged: (text) => setState(() => _query = text),
+        ),
+        const Gap(12),
+        const AppButton('إضافة مدين جديد', height: 48, to: '/debts/add-debtor'),
+        const Gap(12),
+        if (debtors.isEmpty)
+          const BodyText('لا توجد نتائج مطابقة', center: true, line: 48),
+        for (final debtor in debtors) ...[
+          ListRow(
+            RowData(debtor.name, value: '${money(debtor.balance)} ل.س'),
+            height: 54,
+            onTap: () => Navigator.of(context).pop(debtor),
+          ),
+          const Gap(10),
+        ],
+      ],
+    );
+  }
+}

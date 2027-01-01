@@ -1,0 +1,44 @@
+F 53:15548 "10.08 | النظام والترخيص / المظهر" 892,971 390x891 fill=#f7f6f2 clip
+ F 53:15549 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15557 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "المظهر"
+ F 53:15562 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:15563 "Content" 0,0 342x670
+   T ~ 0,0 342x28 fill=#292c30 ts/Medium 14 RC N "مظهر التطبيق"
+   F 53:15570 "Option / فاتح" 232,34 110x44 fill=#fcd24f rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "فاتح"
+   F 53:15572 "Option / داكن" 116,34 110x44 ACT[ON_CLICK>NODE:NAVIGATE=59:29229] fill=#ffffff rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "داكن"
+   F 53:15574 "Option / النظام" 0,34 110x44 fill=#ffffff rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "النظام"
+   T ~ 0,90 342x34 fill=#292c30 ts/Bold 19 RC N "معاينة المظهر"
+   F 53:15577 "Light preview" 0,130 165x250 fill=#f7f6f2 stroke=#e8e3d8/1I rad16
+    T ~ 12,8 141x35 fill=#292c30 ts/Black 18 RC N "دكّاني"
+    F 53:15579 "Brand card" 12,50 141x65 fill=#fcd24f rad12
+    F 53:15580 "Preview row" 12,124 141x29 fill=#ffffff rad8
+     T ~ 8,0 125x29 fill=#292c30 ts/Regular 12 RC N "فاتورة"
+    F 53:15582 "Preview row" 12,160 141x29 fill=#ffffff rad8
+     T ~ 8,0 125x29 fill=#292c30 ts/Regular 12 RC N "فاتورة"
+    F 53:15584 "Preview row" 12,196 141x29 fill=#ffffff rad8
+     T ~ 8,0 125x29 fill=#292c30 ts/Regular 12 RC N "فاتورة"
+   F 53:15586 "Dark preview" 177,130 165x250 fill=#202224 stroke=#e8e3d8/1I rad16
+    T ~ 12,8 141x35 fill=#ffffff ts/Black 18 RC N "دكّاني"
+    F 53:15588 "Brand card" 12,50 141x65 fill=#fcd24f rad12
+    F 53:15589 "Preview row" 12,124 141x29 fill=#333638 rad8
+     T ~ 8,0 125x29 fill=#ffffff ts/Regular 12 RC N "فاتورة"
+    F 53:15591 "Preview row" 12,160 141x29 fill=#333638 rad8
+     T ~ 8,0 125x29 fill=#ffffff ts/Regular 12 RC N "فاتورة"
+    F 53:15593 "Preview row" 12,196 141x29 fill=#333638 rad8
+     T ~ 8,0 125x29 fill=#ffffff ts/Regular 12 RC N "فاتورة"
+   F 53:15595 "Information note" 0,392 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "وضع النظام يتبع إعداد المظهر في الهاتف."
+ F 53:15564 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:15565 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:15210] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "حفظ المظهر"
+ F 53:15567 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

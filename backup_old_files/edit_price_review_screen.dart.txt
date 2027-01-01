@@ -1,0 +1,23 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/edit_price_review_demo.dart';
+
+/// مراجعة تعديل السعر (04.27).
+class EditPriceReviewScreen extends StatelessWidget {
+  const EditPriceReviewScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'مراجعة تعديل السعر',
+    action: AppButton('اعتماد السعر', to: '/products/details'),
+    children: [
+      RowList(EditPriceReviewDemo.rows, height: 54, gap: 10),
+      const Gap(10),
+      InfoNote(
+        'تتحدث المسودات وفق السعر الجديد، بينما تبقى الفواتير المعتمدة بقيمها الأصلية.',
+        minHeight: 66,
+      ),
+    ],
+  );
+}

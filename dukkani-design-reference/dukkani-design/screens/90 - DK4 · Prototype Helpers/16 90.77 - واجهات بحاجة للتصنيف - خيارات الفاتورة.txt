@@ -1,0 +1,28 @@
+F 64:32339 "90.77 | واجهات بحاجة للتصنيف / خيارات الفاتورة" 1736,2817 390x891 clip
+ F 64:32340 "Shared status bar" 24,7 342x34 HIDDEN
+ F 64:32348 "Back" 322,52 44x44 HIDDEN
+ T ~ 76,52 231x44 HIDDEN
+ F 64:32353 "Shared Android gesture area" 0,863 390x32 HIDDEN
+ F 64:32355 "Options" 24,52 44x44 HIDDEN
+ F 64:32359 "Summary / #207 · 11/12/2026" 24,116 342x140 HIDDEN
+ T ~ 24,270 342x32 HIDDEN
+ F 64:32366 "Item / عصير برتقال" 24,310 342x72 HIDDEN
+ F 64:32370 "Item / عصير تفاح" 24,388 342x72 HIDDEN
+ T ~ 24,474 342x32 HIDDEN
+ F 64:32375 "Financial details" 24,512 342x176 HIDDEN
+ F 64:32387 "Secondary action" 24,740 342x46 HIDDEN
+ F 64:32389 "Primary action" 24,801 342x52 HIDDEN
+ F 64:32391 "Backdrop" 0,44 390x847 ACT[ON_CLICK>CLOSE] fill=#000000@35
+ F 64:32392 "Options sheet" 0,565 390x326 fill=#f7f6f2 rad24/24/0/0
+  F 64:32393 "Handle" 174,10 42x4 fill=#e8e3d8 rad2
+  T ~ 84,20 282x48 fill=#292c30 ts/Black 23 RC N "خيارات العملية"
+  F 64:32395 "Close" 24,22 44x44 ACT[ON_CLICK>CLOSE] fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  F 64:32399 "Option / تسديد المستحق" 24,82 342x49 ACT[ON_CLICK>NODE:NAVIGATE=52:10762] fill=#ffffff rad14
+   T ~ 8,0 326x49 fill=#292c30 ts/Medium 15 CC N "تسديد المستحق"
+  F 64:32401 "Option / عرض سجل التسديدات" 24,139 342x49 ACT[ON_CLICK>NODE:NAVIGATE=54:21956] fill=#ffffff rad14
+   T ~ 8,0 326x49 fill=#292c30 ts/Medium 15 CC N "عرض سجل التسديدات"
+  F 64:32403 "Option / مرتجع شراء" 24,196 342x49 ACT[ON_CLICK>NODE:NAVIGATE=52:11013] fill=#ffffff rad14
+   T ~ 8,0 326x49 fill=#292c30 ts/Medium 15 CC N "مرتجع شراء"
+ F 64:32405 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

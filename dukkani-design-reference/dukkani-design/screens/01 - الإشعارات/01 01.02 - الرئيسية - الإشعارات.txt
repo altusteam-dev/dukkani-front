@@ -1,0 +1,39 @@
+F 54:19842 "01.02 | الرئيسية / الإشعارات" 48,48 390x891 fill=#f7f6f2 clip
+ F 54:19843 "Shared status bar" 24,7 342x34 clip
+  I 54:19844 "Notch" 0,0 342x30
+  F 54:19845 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 54:19849 "Indicator" 265,8 6x6
+  I 54:19850 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:19851 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:19852 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:19855 24,52 283x48 fill=#292c30 ts/Black 27 RC N "الإشعارات"
+ F 54:19856 "Scrollable content" 24,116 342x741 clip
+  F 54:19857 "Content" 0,0 342x741
+   F 54:19858 "Row / منتجات نافدة" 0,0 342x72 ACT[ON_CLICK>NODE:NAVIGATE=45:6606] fill=#ffffff rad14
+    T 54:19859 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "منتجات نافدة"
+    T 54:19860 118,33 210x32 fill=#77766f ts/Regular 11 RC N "مخزون"
+    T 54:19861 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "5"
+   F 54:19862 "Row / منتجات منخفضة المخزون" 0,82 342x72 ACT[ON_CLICK>NODE:NAVIGATE=45:6409] fill=#ffffff rad14
+    T 54:19863 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "منتجات منخفضة المخزون"
+    T 54:19864 118,33 210x32 fill=#77766f ts/Regular 11 RC N "مخزون"
+    T 54:19865 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "7"
+   F 54:19866 "Row / دفعات قريبة الانتهاء" 0,164 342x72 ACT[ON_CLICK>NODE:NAVIGATE=54:20869] fill=#ffffff rad14
+    T 54:19867 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "دفعات قريبة الانتهاء"
+    T 54:19868 118,33 210x32 fill=#77766f ts/Regular 11 RC N "صلاحية"
+    T 54:19869 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "8"
+   F 54:19870 "Row / تعذر تحديث سعر الصرف" 0,246 342x72 ACT[ON_CLICK>NODE:NAVIGATE=56:26726] fill=#ffffff rad14
+    T 54:19871 38,6 290x28 fill=#292c30 ts/Medium 15 RC N "تعذر تحديث سعر الصرف"
+    T 54:19872 38,33 290x32 fill=#77766f ts/Regular 11 RC N "آخر سعر صالح محفوظ"
+    F 54:19873 "Icon / left" 12,27 18x18 ICON=1v1buni
+   F 54:19876 "Row / فشل النسخ الاحتياطي" 0,328 342x72 ACT[ON_CLICK>NODE:NAVIGATE=53:15139] fill=#ffffff rad14
+    T 54:19877 38,6 290x28 fill=#292c30 ts/Medium 15 RC N "فشل النسخ الاحتياطي"
+    T 54:19878 38,33 290x32 fill=#77766f ts/Regular 11 RC N "راجع مساحة التخزين"
+    F 54:19879 "Icon / left" 12,27 18x18 ICON=1v1buni
+   F 54:19882 "Row / الترخيص التجريبي" 0,410 342x72 ACT[ON_CLICK>NODE:NAVIGATE=53:15636] fill=#ffffff rad14
+    T 54:19883 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "الترخيص التجريبي"
+    T 54:19884 118,33 210x32 fill=#77766f ts/Regular 11 RC N "متبقية"
+    T 54:19885 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "4 أيام"
+   F 54:19886 "Action / تحديد الكل كمقروء" 0,492 342x48 fill=#ffffff rad14
+    T 54:19887 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "تحديد الكل كمقروء"
+ F 54:19888 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:19889 "Android navigation handle" 141,14 108x4 szFF fill=#292c30@86 rad2

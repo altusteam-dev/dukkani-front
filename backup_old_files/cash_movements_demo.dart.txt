@@ -1,0 +1,46 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CashMovementsDemo {
+  static const rows = [
+    RowData(
+      'بيع مباشر',
+      subtitle: '#1042 · نقد ليرة',
+      value: '+450',
+      tone: Tone.positive,
+    ),
+    RowData(
+      'فاتورة شراء',
+      subtitle: '#208 · نقد ليرة',
+      value: '−2,400',
+      tone: Tone.critical,
+    ),
+    RowData(
+      'إيداع فراطة',
+      subtitle: '10:00 ص',
+      value: '+1,000',
+      tone: Tone.positive,
+      to: '/cash/movement',
+    ),
+    RowData(
+      'تسديد دين',
+      subtitle: 'شام كاش',
+      value: '+300',
+      tone: Tone.positive,
+    ),
+    RowData(
+      'سحب شخصي',
+      subtitle: '09:15 ص',
+      value: '−200',
+      tone: Tone.critical,
+    ),
+    RowData(
+      'تحويل عملة',
+      subtitle: 'مرجع TX-12',
+      value: '\$20',
+      to: '/cash/conversions',
+    ),
+  ];
+}

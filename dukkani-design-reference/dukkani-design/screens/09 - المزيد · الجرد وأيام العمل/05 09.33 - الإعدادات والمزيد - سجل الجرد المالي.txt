@@ -1,0 +1,29 @@
+F 53:13266 "09.33 | الإعدادات والمزيد / سجل الجرد المالي" 48,48 390x891 fill=#f7f6f2 clip
+ F 53:13267 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13275 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "سجل الجرد المالي"
+ F 53:13280 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:13281 "Content" 0,0 342x741
+   F 53:13284 "Report period" 0,0 342x44 fill=#ffffff rad13
+    F ~ "Icon / calendar" 304,12 20x20 ICON=8rgkzf
+    F ~ "Icon / down" 12,12 20x20 ICON=ytrdup
+    T ~ 48,0 245x44 fill=#292c30 ts/Medium 14 RC N "يوم العمل الحالي"
+   F 53:13293 "Row / جرد #A-012" 0,56 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:13305] fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "جرد #A-012"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "11 ديسمبر · معتمد"
+    T ~ 12,0 116x66 fill=#8c5a12 ts/Medium 16 LC N "غير مطابق"
+   F 53:13297 "Row / جرد #A-011" 0,130 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "جرد #A-011"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "10 ديسمبر · معتمد"
+    T ~ 12,0 116x66 fill=#1f6b43 ts/Medium 16 LC N "مطابق"
+   F 53:13301 "Row / جرد #A-010" 0,204 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "جرد #A-010"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "9 ديسمبر · معتمد"
+    T ~ 12,0 116x66 fill=#9e2a2b ts/Medium 16 LC N "−20 ل.س"
+ F 53:13282 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

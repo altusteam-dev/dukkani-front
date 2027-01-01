@@ -1,0 +1,12 @@
+F 56:26649 "90.23 | واجهات بحاجة للتصنيف / جاري حفظ العملية" 1736,971 390x891 fill=#f7f6f2 clip
+ F 56:26650 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:26658 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:26660 "Illustration" 141,195 108x108 fill=#fcecc0 rad28
+  F ~ "Icon / refresh" 27,27 54x54 ICON=j7cfxc
+ T ~ 24,329 342x48 fill=#292c30 ts/Black 24 CC N "جاري حفظ العملية"
+ T ~ 32,383 326x94 fill=#77766f ts/Regular 14 CC N "يتم حفظ البيانات محلياً. لا تكرر الاعتماد."

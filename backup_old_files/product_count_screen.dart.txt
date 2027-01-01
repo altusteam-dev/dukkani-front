@@ -1,0 +1,38 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../../products/data/category_store.dart';
+import '../demo/product_count_demo.dart';
+
+/// جرد المنتجات (09.34).
+class ProductCountScreen extends StatelessWidget {
+  const ProductCountScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'جرد المنتجات',
+    action: AppButton('بدء الجرد', to: '/inventory/products-list'),
+    children: [
+      SectionTitle('حدد نطاق الجرد', line: 34, bold: true),
+      const Gap(6),
+      ChoiceGroup(
+        [Choice('جميع المنتجات'), Choice('تصنيف'), Choice('منتج')],
+        selected: 1,
+        columns: 3,
+      ),
+      const Gap(12),
+      AppField.picker(
+        label: 'التصنيف',
+        options: categoryStore.names,
+        value: ProductCountDemo.category,
+      ),
+      const Gap(12),
+      SummaryCard(ProductCountDemo.summary, icon: AppIcons.inventory),
+      const Gap(12),
+      InfoNote(
+        'يمكن متابعة البيع أثناء الجرد. تؤخذ الحركات اللاحقة لزمن العد في الحسبان عند المراجعة.',
+        minHeight: 86,
+      ),
+    ],
+  );
+}

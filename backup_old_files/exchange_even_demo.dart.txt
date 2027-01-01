@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ExchangeEvenDemo {
+  static const rows = [
+    RowData('قيمة المرتجع', value: '35 ل.س'),
+    RowData('قيمة البديل', value: '35 ل.س'),
+  ];
+  static const summary = SummaryData('فرق السعر', '0 ل.س', '');
+}

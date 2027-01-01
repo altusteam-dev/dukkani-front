@@ -1,0 +1,44 @@
+F 59:30200 "90.122 | واجهات بحاجة للتصنيف / Dark" 1736,971 390x891 fill=#111111 clip
+ F 59:30201 "Shared status bar" 24,7 342x34 HIDDEN
+ F 59:30209 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#1d1d1d rad13
+  F 59:30210 "Icon / back" 11,11 22x22 ICON=iktrq
+ T ~ 24,52 283x48 fill=#f5f5f5 ts/Black 27 RC N "إتمام البيع"
+ F 59:30214 "Scrollable content" 24,116 342x670 clip scrollVERTICAL
+  F 59:30215 "Content" 0,0 342x686
+   F 59:30216 "Summary" 0,0 342x126 fill=#1d1d1d rad20
+    T ~ 16,8 310x28 fill=#f5f5f5 ts/Regular 14 RC N "صافي المستحق"
+    T ~ 16,35 310x48 fill=#fcd24f ts/Bold 30 RC N "112 ل.س"
+    T ~ 16,85 310x31 fill=#b8b8b8 ts/Regular 12 RC N "فاتورة جديدة"
+   T ~ 0,138 342x28 fill=#f5f5f5 ts/Medium 14 RC N "نوع البيع"
+   F 59:30221 "Action / مدفوع" 233.3,172 108.7x44 fill=#2c2616 stroke=#fcd24f/1I rad14
+    T ~ 8,0 92.7x44 fill=#fcd24f ts/Medium 15 CC N "مدفوع"
+   F 59:30223 "Action / جزئي" 116.7,172 108.7x44 ACT[ON_CLICK>NODE:NAVIGATE=54:18846] fill=#1d1d1d rad14
+    T ~ 8,0 92.7x44 fill=#f5f5f5 ts/Medium 15 CC N "جزئي"
+   F 59:30225 "Action / دين" 0,172 108.7x44 ACT[ON_CLICK>NODE:NAVIGATE=54:18801] fill=#1d1d1d rad14
+    T ~ 8,0 92.7x44 fill=#f5f5f5 ts/Medium 15 CC N "دين"
+   T ~ 0,228 342x28 fill=#f5f5f5 ts/Medium 14 RC N "وسيلة القبض"
+   F 59:30228 "Action / نقداً" 175,262 167x44 fill=#2c2616 stroke=#fcd24f/1I rad14
+    T ~ 8,0 151x44 fill=#fcd24f ts/Medium 15 CC N "نقداً"
+   F 59:30230 "Action / شام كاش" 0,262 167x44 ACT[ON_CLICK>NODE:NAVIGATE=54:18698] fill=#1d1d1d rad14
+    T ~ 8,0 151x44 fill=#f5f5f5 ts/Medium 15 CC N "شام كاش"
+   T ~ 0,318 342x25 fill=#f5f5f5 ts/Medium 14 RC N "عملة القبض"
+   F 59:30233 "Input / عملة القبض" 0,348 342x50 fill=#1d1d1d stroke=#707070/1I rad13
+    F 59:30234 "Icon / down" 12,15 20x20 ICON=juv5kp
+    T ~ 42,4 286x42 fill=#f5f5f5 ts/Regular 15 RC N "ليرة سورية"
+   T ~ 0,410 342x25 fill=#f5f5f5 ts/Medium 14 RC N "المبلغ المستلم"
+   F 59:30239 "Input / المبلغ المستلم" 0,440 342x50 fill=#1d1d1d stroke=#707070/1I rad13
+    T ~ 14,4 314x42 fill=#f5f5f5 ts/Regular 15 RC N "120"
+   F 59:30241 "Row / الباقي للزبون" 0,502 342x54 fill=#1d1d1d rad14
+    T ~ 118,0 210x54 fill=#f5f5f5 ts/Medium 15 RC N "الباقي للزبون"
+    T ~ 12,0 102x54 fill=#a0dbb5 ts/Medium 16 LC N "8 ل.س"
+   F 59:30244 "Action / إكرامية اختيارية" 0,566 342x48 fill=#1d1d1d rad14
+    T ~ 8,0 326x48 fill=#f5f5f5 ts/Medium 15 CC N "إكرامية اختيارية"
+   F 59:30246 "Action / إضافة وسيلة قبض ثانية" 0,626 342x48 fill=#1d1d1d rad14
+    T ~ 8,0 326x48 fill=#f5f5f5 ts/Medium 15 CC N "إضافة وسيلة قبض ثانية"
+ F 59:30248 "Action / اعتماد الفاتورة" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:19806] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#171717 ts/Medium 15 CC N "اعتماد الفاتورة"
+ F 59:30250 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#f5f5f5 rad2
+ F 60:30351 "DK31 · Dark status bar" 24,7 342x34 clip
+  T ~ 0,7 31x18 fill=#f5f5f3 ts/Black 14 LT WH "9:41"
+  F 60:30288 "Frame" 273,10 69x16 ICON=5llx7s

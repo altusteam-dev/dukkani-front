@@ -1,0 +1,29 @@
+F 54:21406 "90.103 | واجهات بحاجة للتصنيف / مراجعة أرصدة الاستيراد" 1736,971 390x891 fill=#f7f6f2 clip
+ F 54:21407 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21415 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "مراجعة أرصدة الاستيراد"
+ F 54:21420 "Scrollable content" 24,116 342x670 clip
+  F 54:21421 "Content" 0,0 342x670
+   F 54:21422 "Row / أرز 1 كغ" 0,0 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "أرز 1 كغ"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "الرصيد الحالي"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "20"
+   F 54:21426 "Row / الكمية المستوردة" 0,82 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الكمية المستوردة"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "25"
+   T ~ 0,146 342x28 fill=#292c30 ts/Medium 14 RC N "معالجة الرصيد"
+   F 54:21430 "Action / الإبقاء" 175,180 167x44 fill=#fcd24f rad14
+    T ~ 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "الإبقاء"
+   F 54:21432 "Action / تسوية موثقة" 0,180 167x44 fill=#ffffff rad14
+    T ~ 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "تسوية موثقة"
+   F 54:21434 "Notice" 0,236 342x66 fill=#e8e3d8 rad14
+    T ~ 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "أي تعديل للرصيد يحتاج تأكيداً وحركة تسوية مستقلة."
+ F 54:21436 "Action / اعتماد الاختيار" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:21488] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد الاختيار"
+ F 54:21438 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

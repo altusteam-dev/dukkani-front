@@ -1,0 +1,23 @@
+F 53:13554 "09.38 | الإعدادات والمزيد / جلسات الجرد المعلقة" 48,971 390x891 fill=#f7f6f2 clip
+ F 53:13555 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13563 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "جلسات الجرد المعلقة"
+ F 53:13568 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:13569 "Content" 0,0 342x741
+   F 53:13572 "Row / جرد المشروبات" 0,0 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "جرد المشروبات"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "11 ديسمبر · 12 من 30"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "40%"
+   F 53:13576 "Action / استئناف الجرد" 0,74 342x48 ACT[ON_CLICK>NODE:NAVIGATE=53:13402] fill=#fcd24f rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "استئناف الجرد"
+   F 53:13578 "Action / إلغاء الجلسة" 0,134 342x48 ACT[ON_CLICK>NODE:NAVIGATE=53:13053] fill=#f9e6e6 rad14
+    T ~ 12,0 318x48 fill=#9e2a2b ts/Medium 15 CC N "إلغاء الجلسة"
+   F 53:13580 "Information note" 0,194 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "تعليق الجرد لا يغير أرصدة المنتجات."
+ F 53:13570 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

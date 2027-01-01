@@ -1,0 +1,35 @@
+F 52:10563 "05.15 | المشتريات / المنتجات" 48,1894 390x891 fill=#f7f6f2 clip
+ F 52:10564 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 52:10572 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x44 fill=#292c30 ts/Black 26 RC N "شراء جديد"
+ F 52:10577 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ T ~ 24,104 342x24 fill=#77766f ts/Regular 12 RC N "الخطوة 1 من 2"
+ F 52:10580 "Step 1" 198,136 168x4 fill=#fcd24f rad2
+ F 52:10581 "Step 2" 24,136 168x4 fill=#e8e3d8 rad2
+ T ~ 24,148 342x40 fill=#292c30 ts/Medium 14 RC N "أضف المنتجات التي استلمتها."
+ F 52:10583 "Search" 24,196 342x48 fill=#ffffff stroke=#e8e3d8/1I rad14
+  F 52:10388 "Icon / search" 306,14 20x20 ICON=2iz3wc
+  T ~ 56,0 240x48 fill=#77766f ts/Regular 13 RC N "ابحث عن منتج أو باركود"
+  F 52:10393 "Barcode" 6,5 42x38 fill=#fcecc0 rad11
+   F 52:10394 "Icon / scan" 10,8 22x22 ICON=1d31g9p
+ T ~ 24,258 342x32 fill=#292c30 ts/Black 19 RC N "بنود الشراء"
+ F 52:10594 "Scroll viewport" 24,298 342x440 clip scrollVERTICAL
+  F 52:10595 "Content" 0,0 342x440
+   F 52:10596 "Item / عصير برتقال" 0,0 342x72 ACT[ON_CLICK>NODE:OVERLAY=64:32497] fill=#ffffff rad14
+    T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "عصير برتقال"
+    T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "20 قطعة × 50"
+    T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "1000 ل.س"
+   F 52:10600 "Add item" 0,84 342x48 ACT[ON_CLICK>NODE:NAVIGATE=52:10409] fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "+ إضافة منتج"
+ F 52:10602 "Notice" 24,670 342x52 fill=#ffffff rad13
+  T ~ 12,2 318x48 fill=#77766f ts/Regular 12 RC N "اضغط على البند لتعديل الكمية والتكلفة."
+ T ~ 24,741 150x46 fill=#292c30 ts/Bold 25 LC N "1000 ل.س"
+ T ~ 170,741 196x46 fill=#292c30 ts/Medium 14 RC N "إجمالي الشراء · 20 قطعة"
+ F 52:10606 "Primary action" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:10709] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "متابعة الدفع"

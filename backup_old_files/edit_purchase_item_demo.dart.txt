@@ -1,0 +1,11 @@
+/// Sample content only. Replace with real data later.
+library;
+
+abstract final class EditPurchaseItemDemo {
+  static const product = 'عصير برتقال';
+  static const quantity = '20';
+  static const unit = 'قطعة';
+  static const unitCost = '50 ل.س';
+  static const currency = 'ليرة سورية';
+  static const batch = 'اختيار الدفعة أو إضافة دفعة';
+}

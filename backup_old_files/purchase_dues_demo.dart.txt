@@ -1,0 +1,46 @@
+/// Sample content only. Replace with real data later.
+library;
+
+class PurchaseDue {
+  const PurchaseDue({
+    required this.title,
+    required this.invoice,
+    required this.total,
+    required this.paid,
+    required this.remaining,
+  });
+
+  final String title;
+  final String invoice;
+  final String total;
+  final String paid;
+  final String remaining;
+}
+
+abstract final class PurchaseDuesDemo {
+  static const total = '4700 ل.س';
+  static const count = '3 فواتير شراء';
+  static const dues = [
+    PurchaseDue(
+      title: 'توريد مشروبات',
+      invoice: 'فاتورة #207',
+      total: 'إجمالي الفاتورة: 1750',
+      paid: 'المدفوع: 750',
+      remaining: '1000',
+    ),
+    PurchaseDue(
+      title: 'توريد منظفات',
+      invoice: 'فاتورة #206',
+      total: 'إجمالي الفاتورة: 3200',
+      paid: 'المدفوع: 0',
+      remaining: '3200',
+    ),
+    PurchaseDue(
+      title: 'توريد حلويات',
+      invoice: 'فاتورة #204',
+      total: 'إجمالي الفاتورة: 1250',
+      paid: 'المدفوع: 750',
+      remaining: '500',
+    ),
+  ];
+}

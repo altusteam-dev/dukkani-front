@@ -1,0 +1,60 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/add_personal_expense_demo.dart';
+
+/// مصروف جديد (09.24).
+class AddPersonalExpenseScreen extends StatelessWidget {
+  const AddPersonalExpenseScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'مصروف جديد',
+    action: AppButton('حفظ المصروف', to: '/expenses/personal'),
+    children: [
+      FieldLabel('نوع المصروف', line: 28),
+      const Gap(6),
+      ChoiceGroup([
+        Choice('مصروف محل', to: '/expenses/add'),
+        Choice('شخصي'),
+      ], selected: 1),
+      const Gap(12),
+      AppField(label: 'اسم المصروف *', value: AddPersonalExpenseDemo.name),
+      const Gap(12),
+      AppField.picker(
+        label: 'التصنيف',
+        value: AddPersonalExpenseDemo.category,
+        to: '/expenses/personal-categories',
+        picks: true,
+      ),
+      const Gap(12),
+      AppField(
+        label: 'المبلغ *',
+        value: AddPersonalExpenseDemo.amount,
+        number: true,
+      ),
+      const Gap(12),
+      FieldLabel('العملة', line: 28),
+      const Gap(6),
+      ChoiceGroup([Choice('ليرة سورية'), Choice('دولار')]),
+      const Gap(12),
+      FieldLabel('وسيلة الدفع', line: 28),
+      const Gap(6),
+      ChoiceGroup([Choice('نقد'), Choice('شام كاش')]),
+      const Gap(12),
+      FieldLabel('مصدر الأموال', line: 28),
+      const Gap(6),
+      ChoiceGroup([Choice('مال المحل'), Choice('مال شخصي')], selected: 1),
+      const Gap(12),
+      AppField.picker(
+        label: 'التاريخ',
+        value: AddPersonalExpenseDemo.date,
+        isDate: true,
+      ),
+      const Gap(12),
+      AppField(label: 'ملاحظات', hint: 'أدخل القيمة', height: 86),
+      const Gap(12),
+      InfoNote('المصروف الشخصي لا يخصم من الربح التشغيلي.', minHeight: 64),
+    ],
+  );
+}

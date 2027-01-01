@@ -1,0 +1,65 @@
+F 54:22406 "06.22 | المرتجعات / إلغاء المرتجع" 1314,3740 390x891 fill=#f7f6f2 clip
+ F 54:22407 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:22415 "Back" 322,52 44x44 ACT[ON_CLICK>NODE:NAVIGATE=27:1432] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 76,52 231x44 fill=#292c30 ts/Black 26 RC N "تفاصيل المرتجع"
+ F 54:22420 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 54:22422 "Options" 24,52 44x44 ACT[ON_CLICK>NODE:NAVIGATE=52:10128] fill=#ffffff rad13
+  F ~ "Icon / more" 11,11 22x22 ICON=1ynrldu
+ F 54:22426 "Summary / #87 · 11/12/2026" 24,116 342x140 fill=#fcd24f rad18
+  T ~ 16,10 310x25 fill=#292c30 ts/Regular 14 RC N "#87 · 11/12/2026"
+  T ~ 16,40 310x50 fill=#292c30 ts/Bold 32 RC N "250 ل.س"
+  T ~ 16,104 310x24 fill=#292c30 ts/Regular 12 RC N "مرتجع بيع · الفاتورة #1042"
+  F 52:9931 "Status" 14,12 100x30 fill=#ffffff rad10
+   T ~ 0,0 100x30 fill=#292c30 ts/Medium 12 CC N "معتمد"
+ T ~ 24,270 342x32 fill=#292c30 ts/Black 19 RC N "المنتجات"
+ F 54:22433 "Item / حليب كامل الدسم" 24,310 342x72 fill=#ffffff rad14
+  T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+  T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "2 قطعة × 35 · سليم"
+  T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "70 ل.س"
+ F 54:22437 "Item / أرز 1 كغ" 24,388 342x72 fill=#ffffff rad14
+  T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "أرز 1 كغ"
+  T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "3 قطع × 60 · سليم"
+  T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "180 ل.س"
+ T ~ 24,474 342x32 fill=#292c30 ts/Black 19 RC N "التسوية"
+ F 54:22442 "Financial details" 24,512 342x176 fill=#ffffff rad16
+  T ~ 152.2,6 175.8x34 fill=#77766f ts/Regular 13 RC N "قيمة المرتجع"
+  T ~ 14,6 138.2x34 fill=#292c30 ts/Medium 14 LC N "250 ل.س"
+  F 52:9946 "Divider" 14,46 314x1 fill=#e8e3d8
+  T ~ 152.2,47 175.8x34 fill=#77766f ts/Regular 13 RC N "المبلغ المسترد"
+  T ~ 14,47 138.2x34 fill=#292c30 ts/Medium 14 LC N "250 ل.س"
+  F 52:9949 "Divider" 14,87 314x1 fill=#e8e3d8
+  T ~ 152.2,88 175.8x34 fill=#77766f ts/Regular 13 RC N "وسيلة الرد"
+  T ~ 14,88 138.2x34 fill=#292c30 ts/Medium 14 LC N "نقداً — ليرة"
+  F 52:9952 "Divider" 14,128 314x1 fill=#e8e3d8
+  T ~ 152.2,129 175.8x34 fill=#77766f ts/Regular 13 RC N "حالة المخزون"
+  T ~ 14,129 138.2x34 fill=#292c30 ts/Medium 14 LC N "أعيدت 5 قطع"
+ F 54:22454 "Secondary action" 24,740 342x46 fill=#e8e3d8 rad14
+  T ~ 8,0 326x46 fill=#292c30 ts/Medium 15 CC N "تعديل المرتجع"
+ F 54:22456 "Primary action" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:9722] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "عرض الفاتورة الأصلية"
+ F 54:22458 "Modal backdrop" 0,44 390x847 fill=#000000@35
+ F 54:22459 "Bottom sheet" 0,471 390x420 fill=#f7f6f2 rad24/24/0/0
+  F 54:22460 "Drag handle" 174,11 42x4 fill=#e8e3d8 rad2
+  F 54:22461 "Button / close" 24,28 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 82,28 284x44 fill=#292c30 ts/Black 24 RC N "إلغاء المرتجع"
+  F 54:22466 "Scrollable content" 24,88 342x232 clip
+   F 54:22467 "Content" 0,0 342x232
+    F 54:22468 "Row / المرتجع" 0,0 342x54 fill=#ffffff rad14
+     T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المرتجع"
+     T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "#87"
+    F 54:22471 "Row / قيمة المرتجع" 0,64 342x54 fill=#ffffff rad14
+     T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "قيمة المرتجع"
+     T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "250 ل.س"
+    F 54:22474 "Notice" 0,128 342x66 fill=#f9e6e6 rad14
+     T ~ 14,8 314x50 fill=#9e2a2b ts/Regular 13 RC N "يعكس الإلغاء أثر الرد والمخزون والتسوية بعد التحقق من العمليات المرتبطة."
+ F 54:22476 "Action / تأكيد الإلغاء" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=27:1432] fill=#f9e6e6 rad14
+  T ~ 8,0 326x52 fill=#9e2a2b ts/Medium 15 CC N "تأكيد الإلغاء"
+ F 54:22478 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

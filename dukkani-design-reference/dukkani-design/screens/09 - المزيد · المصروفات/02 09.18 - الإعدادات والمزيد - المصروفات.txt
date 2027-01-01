@@ -1,0 +1,47 @@
+F 53:12555 "09.18 | الإعدادات والمزيد / المصروفات" 1314,48 390x891 fill=#f7f6f2 clip
+ F 53:12556 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:12564 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "المصروفات"
+ F 53:12569 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:12570 "Content" 0,0 342x670
+   F 53:12576 "Option / مصروفات المحل" 174,0 168x44 ACT[ON_CLICK>NODE:NAVIGATE=53:12488] fill=#ffffff rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "مصروفات المحل"
+   F 53:12578 "Option / شخصية" 0,0 168x44 fill=#fcd24f rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "شخصية"
+   F 53:12580 "Report period" 0,56 342x44 fill=#ffffff rad13
+    F ~ "Icon / calendar" 304,12 20x20 ICON=8rgkzf
+    F ~ "Icon / down" 12,12 20x20 ICON=ytrdup
+    T ~ 48,0 245x44 fill=#292c30 ts/Medium 14 RC N "يوم العمل الحالي"
+   F 53:12589 "Summary card" 0,112 342x126 fill=#fcd24f rad20
+    F 53:12590 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "إجمالي المصروفات الشخصية"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "650 ل.س"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "3 مصروفات"
+   F 53:12598 "Search field" 0,250 342x48 fill=#ffffff rad14
+    F ~ "Icon / search" 306,14 20x20 ICON=mdntx8
+    T ~ 14,0 280x48 fill=#77766f ts/Regular 13 RC N "ابحث عن مصروف"
+   F 53:12604 "Action / تصفية المصروفات" 0,310 342x48 ACT[ON_CLICK>NODE:NAVIGATE=53:12855] fill=#ffffff rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "تصفية المصروفات"
+   F 53:12606 "Row / مشتريات المنزل" 0,370 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "مشتريات المنزل"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "المنزل · مال شخصي"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "300"
+   F 53:12610 "Row / مواصلات" 0,444 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "مواصلات"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "المواصلات · مال المحل"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "150"
+   F 53:12614 "Row / طعام" 0,518 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "طعام"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "الطعام · مال شخصي"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "200"
+ F 53:12571 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:12572 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:12683] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "مصروف جديد"
+ F 53:12574 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,46 @@
+F 51:9268 "06.04 | المرتجعات / اختيار الفاتورة" 470,48 390x891 fill=#f7f6f2 clip
+ F 51:9269 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 51:9277 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x44 fill=#292c30 ts/Black 26 RC N "استبدال منتج"
+ T ~ 24,108 342x28 fill=#77766f ts/Regular 12 RC N "الخطوة 1 من 3"
+ R ~ "Progress / 1" 256,144 110x5 fill=#fcd24f rad2
+ R ~ "Progress / 2" 140,144 110x5 fill=#e8e3d8 rad2
+ R ~ "Progress / 3" 24,144 110x5 fill=#e8e3d8 rad2
+ T ~ 24,160 342x34 fill=#77766f ts/Regular 13 RC N "اختر فاتورة البيع الأصلية."
+ F 51:9287 "Search" 24,202 342x48 fill=#ffffff stroke=#e8e3d8/1I rad14
+  F 51:9288 "Icon / search" 306,14 20x20 ICON=mdntx8
+  T ~ 58,0 238x48 fill=#77766f ts/Regular 13 RC N "رقم الفاتورة أو باركود المنتج"
+  F 51:9293 "Barcode search" 6,5 42x38 fill=#fcecc0 rad11
+   F 51:9294 "Icon / scan" 10,8 22x22 ICON=1gatkc9
+ T ~ 24,264 342x32 fill=#292c30 ts/Medium 19 RC N "فواتير البيع"
+ F 51:9299 "Scrollable list" 24,306 342x474 clip scrollVERTICAL
+  F 51:9300 "List content" 0,0 342x474
+   F 51:9301 "Select invoice / #1042 · بيع مباشر" 0,0 342x78 fill=#ffffff stroke=#fcd24f/1.5I rad15
+    T ~ 112,8 216x28 fill=#292c30 ts/Medium 15 RC N "#1042 · بيع مباشر"
+    T ~ 112,36 216x28 fill=#77766f ts/Regular 12 RC N "10:45 ص"
+    T ~ 14,12 94x52 fill=#292c30 ts/Bold 18 LC N "450 ل.س"
+   F 51:9305 "Select invoice / #1041 · أبو سامر الحلبي" 0,88 342x78 fill=#ffffff rad15
+    T ~ 112,8 216x28 fill=#292c30 ts/Medium 15 RC N "#1041 · أبو سامر الحلبي"
+    T ~ 112,36 216x28 fill=#77766f ts/Regular 12 RC N "10:12 ص"
+    T ~ 14,12 94x52 fill=#292c30 ts/Bold 18 LC N "1285 ل.س"
+   F 51:9309 "Select invoice / #1040 · خالد المنجد" 0,176 342x78 fill=#ffffff rad15
+    T ~ 112,8 216x28 fill=#292c30 ts/Medium 15 RC N "#1040 · خالد المنجد"
+    T ~ 112,36 216x28 fill=#77766f ts/Regular 12 RC N "09:30 ص"
+    T ~ 14,12 94x52 fill=#292c30 ts/Bold 18 LC N "820 ل.س"
+   F 51:9313 "Select invoice / #1039 · بيع مباشر" 0,264 342x78 fill=#ffffff rad15
+    T ~ 112,8 216x28 fill=#292c30 ts/Medium 15 RC N "#1039 · بيع مباشر"
+    T ~ 112,36 216x28 fill=#77766f ts/Regular 12 RC N "09:15 ص"
+    T ~ 14,12 94x52 fill=#292c30 ts/Bold 18 LC N "350 ل.س"
+   F 51:9317 "Select invoice / #1038 · بيع مباشر" 0,352 342x78 fill=#ffffff rad15
+    T ~ 112,8 216x28 fill=#292c30 ts/Medium 15 RC N "#1038 · بيع مباشر"
+    T ~ 112,36 216x28 fill=#77766f ts/Regular 12 RC N "08:40 ص"
+    T ~ 14,12 94x52 fill=#292c30 ts/Bold 18 LC N "625 ل.س"
+ F 51:9321 "Continue to return items" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=51:9325] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "متابعة"
+ F 51:9323 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

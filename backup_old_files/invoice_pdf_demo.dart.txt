@@ -1,0 +1,17 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class InvoicePdfDemo {
+  static const summary = SummaryData('محل النمر', 'فاتورة #1042', '11/12/2026');
+  static const rows = [
+    RowData('حليب كامل الدسم', subtitle: '6 × 35', value: '210'),
+    RowData('أرز 1 كغ', subtitle: '4 × 60', value: '240'),
+  ];
+  static const rows2 = [
+    RowData('الإجمالي', value: '450 ل.س'),
+    RowData('المدفوع', value: '450 ل.س'),
+    RowData('الدين', value: '0 ل.س'),
+  ];
+}

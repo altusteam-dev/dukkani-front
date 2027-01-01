@@ -1,0 +1,31 @@
+F 54:22157 "06.16 | المرتجعات / رد فرق الاستبدال" 1736,2817 390x891 fill=#f7f6f2 clip
+ F 54:22158 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:22166 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "رد فرق الاستبدال"
+ F 54:22171 "Scrollable content" 24,116 342x670 clip
+  F 54:22172 "Content" 0,0 342x670
+   F 54:22173 "Row / قيمة المرتجع" 0,0 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "قيمة المرتجع"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "35 ل.س"
+   F 54:22176 "Row / قيمة البديل" 0,64 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "قيمة البديل"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "30 ل.س"
+   F 54:22179 "Summary" 0,128 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "المبلغ المسترد للزبون"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "5 ل.س"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N ""
+   T ~ 0,266 342x25 fill=#292c30 ts/Medium 14 RC N "وسيلة الرد"
+   F 54:22184 "Input / وسيلة الرد" 0,296 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 12,15 20x20 ICON=13bls95
+    T ~ 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "نقداً — ليرة"
+   F 54:22189 "Notice" 0,358 342x60 fill=#e8e3d8 rad14
+    T ~ 14,8 314x44 fill=#292c30 ts/Regular 13 RC N "يحفظ الاستبدال كمرتجع مرتبط ببيع جديد."
+ F 54:22191 "Action / اعتماد الاستبدال" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=27:1432] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد الاستبدال"
+ F 54:22193 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

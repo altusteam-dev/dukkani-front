@@ -1,0 +1,45 @@
+F 53:13402 "09.35 | الإعدادات والمزيد / عد المنتجات" 1314,971 390x891 fill=#f7f6f2 clip
+ F 53:13403 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13411 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "عد المنتجات"
+ F 53:13416 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:13417 "Content" 0,0 342x670
+   F 53:13423 "Summary card" 0,0 342x126 fill=#fcd24f rad20
+    F 53:13424 "Module icon" 14,18 42x42 fill=#f8ebc4 rad13
+     F ~ "Icon / inventory" 10,10 22x22 ICON=19y0f8t
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "تقدم جلسة الجرد"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "12 / 30"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "المشروبات"
+   F 53:13432 "Search field" 0,138 342x48 fill=#ffffff rad14
+    F ~ "Icon / search" 306,14 20x20 ICON=mdntx8
+    T ~ 14,0 280x48 fill=#77766f ts/Regular 13 RC N "اسم المنتج أو الباركود"
+   F 53:13438 "Action / مسح الباركود" 0,198 342x48 fill=#ffffff rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "مسح الباركود"
+   F 53:13440 "Row / مياه معدنية" 0,258 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:13458] fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "مياه معدنية"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "المسجل 48 · المعدود 45"
+    T ~ 12,0 116x66 fill=#9e2a2b ts/Medium 16 LC N "−3"
+   F 53:13444 "Row / عصير برتقال" 0,332 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "عصير برتقال"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "المسجل 20 · المعدود 20"
+    T ~ 12,0 116x66 fill=#1f6b43 ts/Medium 16 LC N "0"
+   F 53:13448 "Row / عصير تفاح" 0,406 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "عصير تفاح"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "المسجل 15 · المعدود 16"
+    T ~ 12,0 116x66 fill=#8c5a12 ts/Medium 16 LC N "+1"
+   F 53:13452 "Row / شاي أسود" 0,480 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "شاي أسود"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "لم يتم العد"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "—"
+   F 53:13456 "Action / تعليق الجلسة" 0,554 342x48 ACT[ON_CLICK>NODE:NAVIGATE=53:13554] fill=#ffffff rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "تعليق الجلسة"
+ F 53:13418 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13419 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:13505] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "مراجعة الجرد"
+ F 53:13421 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

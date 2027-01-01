@@ -1,0 +1,31 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/personal_expenses_demo.dart';
+
+/// المصروفات (09.18).
+class PersonalExpensesScreen extends StatelessWidget {
+  const PersonalExpensesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'المصروفات',
+    action: AppButton('مصروف جديد', to: '/expenses/add-personal'),
+    children: [
+      ChoiceGroup([
+        Choice('مصروفات المحل', to: '/expenses'),
+        Choice('شخصية'),
+      ], selected: 1),
+      const Gap(12),
+      PeriodField('يوم العمل الحالي', to: '/reports/period'),
+      const Gap(12),
+      SummaryCard(PersonalExpensesDemo.summary, icon: AppIcons.settings),
+      const Gap(12),
+      SearchField('ابحث عن مصروف'),
+      const Gap(12),
+      AppButton.card('تصفية المصروفات', to: '/expenses/filter'),
+      const Gap(12),
+      RowList(PersonalExpensesDemo.rows, height: 66),
+    ],
+  );
+}

@@ -1,0 +1,53 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/returns_date_filter_demo.dart';
+
+/// فلتر التاريخ (06.02).
+class ReturnsDateFilterSheet extends StatelessWidget {
+  const ReturnsDateFilterSheet({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppSheet(
+    minHeight: 521,
+    title: 'الفترة الزمنية',
+    titleSize: 25,
+    gap: 8,
+    action: AppButton('عرض النتائج', to: '/returns'),
+    children: [
+      ChoiceGroup(
+        [
+          Choice('اليوم'),
+          Choice('أمس'),
+          Choice('آخر 7 أيام'),
+          Choice('هذا الشهر'),
+          Choice('كل التواريخ'),
+          Choice('فترة مخصصة'),
+        ],
+        selected: 5,
+        gap: 12,
+      ),
+      const Gap(10),
+      Halves(
+        AppField.picker(
+          label: 'من تاريخ',
+          value: ReturnsDateFilterDemo.from,
+          height: 48,
+          dense: true,
+          isDate: true,
+        ),
+        AppField.picker(
+          label: 'إلى تاريخ',
+          value: ReturnsDateFilterDemo.to,
+          height: 48,
+          dense: true,
+          isDate: true,
+        ),
+        gap: 12,
+      ),
+      const Gap(15),
+      BodyText('اختر الفترة التي تريد عرض فواتيرها.', size: 12, line: 38),
+      const Gap(36),
+    ],
+  );
+}

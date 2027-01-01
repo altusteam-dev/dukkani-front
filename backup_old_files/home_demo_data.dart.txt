@@ -1,0 +1,34 @@
+import '../models/home_data.dart';
+
+/// Demo content copied from the design. Replace with real data later.
+const homeDemoData = HomeData(
+  greeting: 'مـرحـبًـا  ، رائد الجلاب',
+  shopName: 'محل الـنمر',
+  dateLabel: 'الأربعاء، 9 ديسمبر',
+  hasUnreadNotifications: true,
+  usdRate: '152.50',
+  usdRateUpdatedAt: '10:40',
+  latestInvoices: [
+    InvoiceSummary(
+      number: '1042',
+      customer: 'بيع مباشر',
+      time: '10:45 ص',
+      amount: '450',
+      status: PaymentStatus.paid,
+    ),
+    InvoiceSummary(
+      number: '1041',
+      customer: 'أبو سامر الحلبي',
+      time: '10:12 ص',
+      amount: '1,285',
+      status: PaymentStatus.partial,
+    ),
+    InvoiceSummary(
+      number: '1040',
+      customer: 'خالد المنجد',
+      time: '09:30 ص',
+      amount: '820',
+      status: PaymentStatus.debt,
+    ),
+  ],
+);

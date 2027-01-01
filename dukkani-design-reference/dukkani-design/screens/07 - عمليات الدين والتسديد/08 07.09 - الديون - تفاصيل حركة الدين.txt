@@ -1,0 +1,36 @@
+F 54:22730 "07.09 | الديون / تفاصيل حركة الدين" 892,971 390x891 fill=#f7f6f2 clip
+ F 54:22731 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:22739 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تفاصيل حركة الدين"
+ F 54:22744 "Scrollable content" 24,116 342x741 clip
+  F 54:22745 "Content" 0,0 342x741
+   F 54:22746 "Summary" 0,0 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "تسديد نقدي"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "1,500 ل.س"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N "الحركة #D-018"
+   F 54:22750 "Row / المدين" 0,138 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المدين"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "أبو سامر"
+   F 54:22753 "Row / الرصيد السابق" 0,202 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الرصيد السابق"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "8,400"
+   F 54:22756 "Row / الرصيد بعد العملية" 0,266 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الرصيد بعد العملية"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "6,900"
+   F 54:22759 "Row / وسيلة القبض" 0,330 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "وسيلة القبض"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "نقداً"
+   F 54:22762 "Row / العملة" 0,394 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "العملة"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "ليرة سورية"
+   F 54:22765 "Action / تصحيح التسديد" 0,458 342x48 ACT[ON_CLICK>NODE:NAVIGATE=54:22806] fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "تصحيح التسديد"
+   F 54:22767 "Action / عكس الحركة" 0,518 342x48 ACT[ON_CLICK>NODE:NAVIGATE=54:22844] fill=#f9e6e6 rad14
+    T ~ 8,0 326x48 fill=#9e2a2b ts/Medium 15 CC N "عكس الحركة"
+ F 54:22769 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

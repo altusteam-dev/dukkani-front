@@ -1,0 +1,16 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PurchaseReturnInvoiceDemo {
+  static const items = [
+    RowData('#208 · توريد أغذية', subtitle: 'مدفوع · 10:45', value: '2400 ل.س'),
+    RowData(
+      '#207 · توريد مشروبات',
+      subtitle: 'جزئي · 10:12',
+      value: '1750 ل.س',
+    ),
+    RowData('#206 · توريد منظفات', subtitle: 'آجل · 09:30', value: '3200 ل.س'),
+  ];
+}

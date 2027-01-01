@@ -1,0 +1,25 @@
+F 54:20910 "04.12 | المنتجات / تعديل التصنيف" 48,48 390x891 fill=#f7f6f2 clip
+ F 54:20911 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20919 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:20920 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:20923 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تعديل التصنيف"
+ F 54:20924 "Scrollable content" 24,116 342x670 clip
+  F 54:20925 "Content" 0,0 342x670
+   T 54:20926 0,0 342x25 fill=#292c30 ts/Medium 14 RC N "اسم التصنيف"
+   F 54:20927 "Input / اسم التصنيف" 0,30 342x50 fill=#ffffff rad13
+    T 54:20928 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "مستلزمات المطبخ"
+   T 54:20929 0,92 342x25 fill=#292c30 ts/Medium 14 RC N "الأيقونة"
+   F 54:20930 "Input / الأيقونة" 0,122 342x50 fill=#ffffff rad13
+    F 54:20931 "Icon / down" 12,15 20x20 ICON=13bls95
+    T 54:20934 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "أيقونة تصنيف"
+   F 54:20935 "Row / عدد المنتجات" 0,184 342x54 fill=#ffffff rad14
+    T 54:20936 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "عدد المنتجات"
+    T 54:20937 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "12"
+ F 54:20938 "Action / حفظ التعديل" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=47:7183] fill=#fcd24f rad14
+  T 54:20939 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "حفظ التعديل"
+ F 54:20940 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:20941 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

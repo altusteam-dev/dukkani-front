@@ -1,0 +1,42 @@
+F 53:13305 "09.45 | الإعدادات والمزيد / تفاصيل الجرد المالي" 1314,2817 390x891 fill=#f7f6f2 clip
+ F 53:13306 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13314 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تفاصيل الجرد المالي"
+ F 53:13319 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:13320 "Content" 0,0 342x670
+   F 53:13326 "Summary card" 0,0 342x126 fill=#fcd24f rad20
+    F 53:13327 "Module icon" 14,18 42x42 fill=#f8ebc4 rad13
+     F ~ "Icon / inventory" 10,10 22x22 ICON=19y0f8t
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "الجلسة #A-012"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "0 ل.س"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "معتمد · 11 ديسمبر"
+   F 53:13335 "Row / نقد الليرة" 0,138 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "نقد الليرة"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "10,000 ← 9,950"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "−50"
+   F 53:13339 "Row / نقد الدولار" 0,212 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "نقد الدولار"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "$40 ← $40"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "$0"
+   F 53:13343 "Row / شام كاش" 0,286 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "شام كاش"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "1,300 ← 1,350"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "+50"
+   F 53:13347 "Row / سعر التقييم" 0,360 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "سعر التقييم"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "152.50"
+   F 53:13350 "Information note" 0,420 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "حالة المطابقة: غير مطابق."
+   F 53:13352 "Row / حركات التسوية المرتبطة" 0,496 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "حركات التسوية المرتبطة"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+ F 53:13321 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13322 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:13770] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "تصحيح الجرد"
+ F 53:13324 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

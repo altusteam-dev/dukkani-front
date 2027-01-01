@@ -1,0 +1,24 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class SaleInvoiceDemo {
+  static const summary = SummaryData(
+    '#1042 · 11/12/2026',
+    '450 ل.س',
+    'بيع مباشر',
+  );
+  static const status = 'مدفوع';
+  static const items = [
+    RowData('حليب كامل الدسم', subtitle: '6 قطع × 35', value: '210 ل.س'),
+    RowData('أرز 1 كغ', subtitle: '4 قطع × 60', value: '240 ل.س'),
+  ];
+  static const details = [
+    RowData('المجموع قبل الخصم', value: '450 ل.س'),
+    RowData('الخصم', value: '0 ل.س'),
+    RowData('المقبوض الأصلي', value: '450 ل.س'),
+    RowData('الدين', value: '0 ل.س'),
+    RowData('مرتجع مرتبط', value: '250 ل.س'),
+  ];
+}

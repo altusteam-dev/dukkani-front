@@ -1,0 +1,53 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+/// Content of a return step: one chosen product and one other.
+class ReturnItemsData {
+  const ReturnItemsData({
+    required this.invoice,
+    required this.name,
+    required this.detail,
+    required this.quantity,
+    required this.available,
+    required this.other,
+    required this.total,
+  });
+
+  final RowData invoice;
+  final String name;
+  final String detail;
+  final int quantity;
+  final int available;
+  final RowData other;
+  final String total;
+}
+
+const demoSaleReturnItems = ReturnItemsData(
+  invoice: RowData('فاتورة #1042', subtitle: 'بيع مباشر', value: '450 ل.س'),
+  name: 'حليب كامل الدسم',
+  detail: 'قابل للإرجاع: 4 قطع · 35 ل.س',
+  quantity: 1,
+  available: 4,
+  other: RowData(
+    'أرز 1 كغ',
+    subtitle: 'قطعة واحدة قابلة للإرجاع',
+    value: '60 ل.س',
+  ),
+  total: '35 ل.س',
+);
+
+const demoPurchaseReturnItems = ReturnItemsData(
+  invoice: RowData('فاتورة #207', subtitle: 'توريد مشروبات', value: '1750 ل.س'),
+  name: 'عصير برتقال',
+  detail: 'قابل للإرجاع: 20 قطعة · 50 ل.س',
+  quantity: 2,
+  available: 20,
+  other: RowData(
+    'عصير تفاح',
+    subtitle: '15 قطعة قابلة للإرجاع',
+    value: '50 ل.س',
+  ),
+  total: '100 ل.س',
+);

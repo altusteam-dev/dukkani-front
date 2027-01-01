@@ -1,0 +1,32 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/import_workbook_demo.dart';
+
+/// اختيار ورقة البيانات (90.99).
+class ImportWorkbookScreen extends StatelessWidget {
+  const ImportWorkbookScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'اختيار ورقة البيانات',
+    action: AppButton('ربط الأعمدة', to: '/import/columns'),
+    children: [
+      RowList(ImportWorkbookDemo.rows, height: 54),
+      const Gap(10),
+      AppField.picker(
+        label: 'ورقة البيانات',
+        options: FieldOptions.sheets,
+        value: ImportWorkbookDemo.sheet,
+      ),
+      const Gap(12),
+      AppField(
+        label: 'صف عناوين الأعمدة',
+        value: ImportWorkbookDemo.headerRow,
+        number: true,
+      ),
+      const Gap(12),
+      RowList(ImportWorkbookDemo.rows2, height: 54),
+    ],
+  );
+}

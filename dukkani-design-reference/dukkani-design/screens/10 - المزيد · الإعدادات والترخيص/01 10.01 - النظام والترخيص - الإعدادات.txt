@@ -1,0 +1,59 @@
+F 53:15210 "10.01 | النظام والترخيص / الإعدادات" 1736,48 390x891 fill=#f7f6f2 clip
+ F 53:15211 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15219 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "الإعدادات"
+ F 53:15224 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:15225 "Content" 0,0 342x894
+   T ~ 0,0 342x34 fill=#292c30 ts/Bold 19 RC N "البيع والمخزون"
+   F 53:15229 "Row / إعدادات البيع" 0,40 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:15296] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "إعدادات البيع"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "الخصم والأسعار والديون"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:15235 "Row / إعدادات الباركود" 0,114 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:15349] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "إعدادات الباركود"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "المسح والصوت والاهتزاز"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:15241 "Row / العملات وسعر الصرف" 0,188 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:15390] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "العملات وسعر الصرف"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "القبض والتحديث"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:15247 "Row / المخزون والصلاحية" 0,262 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:15470] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "المخزون والصلاحية"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "النواقص والدفعات"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:15253 "Row / الدوام والجرد" 0,336 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:15506] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "الدوام والجرد"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "دورة العمل وإعدادات الجرد"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   T ~ 0,410 342x34 fill=#292c30 ts/Bold 19 RC N "التطبيق"
+   F 53:15260 "Row / المظهر" 0,450 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:15548] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "المظهر"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "فاتح"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:15266 "Row / الإشعارات" 0,524 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:15597] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "الإشعارات"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "النواقص وفشل النسخ"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:15272 "Row / النسخ الاحتياطي" 0,598 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:14761] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "النسخ الاحتياطي"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "النسخ والاستعادة"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:15278 "Row / الترخيص والتفعيل" 0,672 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:15636] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "الترخيص والتفعيل"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "حالة الترخيص"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:15284 "Row / تحديث التطبيق" 0,746 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:15876] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "تحديث التطبيق"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "الإصدار الحالي"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:15290 "Row / حول دكاني والدعم" 0,820 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:15915] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "حول دكاني والدعم"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "حقوق التطوير"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+ F 53:15226 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

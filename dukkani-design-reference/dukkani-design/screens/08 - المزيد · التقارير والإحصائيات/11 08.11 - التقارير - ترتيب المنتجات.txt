@@ -1,0 +1,50 @@
+F 53:14435 "08.11 | التقارير / ترتيب المنتجات" 1736,1894 390x891 fill=#f7f6f2 clip
+ F 53:14436 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:14444 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "ترتيب المنتجات"
+ F 53:14449 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:14450 "Content" 0,0 342x670
+   F 53:14456 "Report period" 0,0 342x44 ACT[ON_CLICK>NODE:NAVIGATE=53:14620] fill=#ffffff rad13
+    F ~ "Icon / calendar" 304,12 20x20 ICON=8rgkzf
+    F ~ "Icon / down" 12,12 20x20 ICON=ytrdup
+    T ~ 48,0 245x44 fill=#292c30 ts/Medium 14 RC N "يوم العمل الحالي"
+   F 53:14465 "Option / الأكثر مبيعاً" 174,56 168x44 fill=#fcd24f rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "الأكثر مبيعاً"
+   F 53:14467 "Option / الأقل مبيعاً" 0,56 168x44 ACT[ON_CLICK>NODE:NAVIGATE=53:14497] fill=#ffffff rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "الأقل مبيعاً"
+   T ~ 0,112 342x25 fill=#292c30 ts/Medium 14 RC N "أساس الترتيب"
+   F 53:14470 "Input / أساس الترتيب" 0,142 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 14,15 20x20 ICON=13bls95
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "قيمة المبيعات الصافية"
+   F 53:14475 "Row / حليب كامل الدسم" 0,204 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "الألبان"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "1,750 ل.س"
+   F 53:14479 "Row / مياه معدنية" 0,278 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "مياه معدنية"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "المشروبات"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "1,440 ل.س"
+   F 53:14483 "Row / أرز 1 كغ" 0,352 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "أرز 1 كغ"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "الأغذية"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "1,100 ل.س"
+   F 53:14487 "Row / سكر أبيض" 0,426 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "سكر أبيض"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "الأغذية"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "840 ل.س"
+   F 53:14491 "Row / زيت نباتي" 0,500 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "زيت نباتي"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "الأغذية"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "720 ل.س"
+   F 53:14495 "Information note" 0,574 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "تراعى المرتجعات والتصحيحات. المقارنة بالكمية تتطلب وحدات متوافقة."
+ F 53:14451 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13936 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14681] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "تصدير التقرير"
+ F 53:14454 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

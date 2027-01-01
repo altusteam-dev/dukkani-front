@@ -1,0 +1,20 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class StockMovementsDemo {
+  static const rows = [RowData('حليب كامل الدسم', value: '24 قطعة')];
+  static const period = 'هذا الشهر';
+  static const rows2 = [
+    RowData(
+      'فاتورة شراء #207',
+      subtitle: '11 ديسمبر',
+      value: '+30',
+      to: '/stock/movement',
+    ),
+    RowData('فاتورة بيع #1042', subtitle: '11 ديسمبر', value: '−6'),
+    RowData('مرتجع بيع #87', subtitle: '11 ديسمبر', value: '+2'),
+    RowData('تسجيل تالف', subtitle: '11 ديسمبر', value: '−2'),
+  ];
+}

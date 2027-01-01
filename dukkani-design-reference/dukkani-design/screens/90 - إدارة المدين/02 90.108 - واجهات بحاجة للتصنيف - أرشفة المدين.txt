@@ -1,0 +1,20 @@
+F 54:22911 "90.108 | واجهات بحاجة للتصنيف / أرشفة المدين" 1314,48 390x891 fill=#f7f6f2 clip
+ F 54:22912 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:22920 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "أرشفة المدين"
+ F 54:22925 "Scrollable content" 24,116 342x670 clip
+  F 54:22926 "Content" 0,0 342x670
+   F 54:22927 "Row / أبو سامر الحلبي" 0,0 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "أبو سامر الحلبي"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "0 ل.س"
+   F 54:22930 "Notice" 0,64 342x66 fill=#f7efe0 rad14
+    T ~ 14,8 314x50 fill=#8c5a12 ts/Regular 13 RC N "تحتفظ الأرشفة بجميع الحركات المالية والفواتير، دون حذف السجل."
+ F 54:22932 "Action / تأكيد الأرشفة" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:22936] fill=#f9e6e6 rad14
+  T ~ 8,0 326x52 fill=#9e2a2b ts/Medium 15 CC N "تأكيد الأرشفة"
+ F 54:22934 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

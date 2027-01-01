@@ -1,0 +1,34 @@
+F 53:15721 "10.12 | النظام والترخيص / الترخيص والتفعيل" 1314,1894 390x891 fill=#f7f6f2 clip
+ F 53:15722 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15730 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "الترخيص والتفعيل"
+ F 53:15735 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:15736 "Content" 0,0 342x741
+   F 53:15739 "Summary card" 0,0 342x126 fill=#e3f2ea rad20
+    F 53:15740 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#1f6b43 ts/Regular 14 RC N "حالة الترخيص"
+    T ~ 74,36 252x48 fill=#1f6b43 ts/Bold 30 RC N "مفعّل"
+    T ~ 14,90 312x25 fill=#1f6b43 ts/Regular 12 RC N "ترخيص دائم · شراء لمرة واحدة"
+   F 53:15748 "Row / المحل" 0,138 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "المحل"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 12 LC N "سوبر ماركت الحي"
+   F 53:15751 "Row / رقم الترخيص" 0,198 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "رقم الترخيص"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "DK-001"
+   F 53:15754 "Row / حالة التحقق" 0,258 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "حالة التحقق"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "صالح"
+   F 53:15757 "Row / الجهاز" 0,318 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الجهاز"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "مرتبط"
+   F 53:15760 "Row / نقل الترخيص إلى جهاز آخر" 0,378 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:15843] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "نقل الترخيص إلى جهاز آخر"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+ F 53:15737 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

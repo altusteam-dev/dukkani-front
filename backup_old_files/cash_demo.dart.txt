@@ -1,0 +1,17 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CashDemo {
+  static const summary = SummaryData(
+    'إجمالي الأرصدة بالمعادل',
+    '17,400 ل.س',
+    'سعر التقييم: 152.50 ل.س / \$1',
+  );
+  static const rows = [
+    RowData('نقد الليرة السورية', value: '10,000 ل.س'),
+    RowData('نقد الدولار', value: '\$40'),
+    RowData('شام كاش', value: '1,300 ل.س'),
+  ];
+}

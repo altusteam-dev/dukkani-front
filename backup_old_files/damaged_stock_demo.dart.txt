@@ -1,0 +1,17 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class DamagedStockDemo {
+  static const rows = [RowData('حليب كامل الدسم', value: '24 قطعة')];
+  static const quantity = '2';
+  static const batch = 'B-014';
+  static const reason = 'تلف العبوة';
+  static const rows2 = [RowData('آخر تكلفة شراء', value: '28 ل.س')];
+  static const summary = SummaryData(
+    'الخسارة',
+    '56 ل.س',
+    'المخزون بعد العملية: 22',
+  );
+}

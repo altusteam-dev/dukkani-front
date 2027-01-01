@@ -1,0 +1,21 @@
+F 54:19502 "90.56 | واجهات بحاجة للتصنيف / لا يمكن إكمال البيع" 48,1894 390x891 fill=#f7f6f2 clip
+ F 54:19503 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:19511 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "لا يمكن إكمال البيع"
+ F 54:19516 "Scrollable content" 24,116 342x670 clip
+  F 54:19517 "Content" 0,0 342x670
+   F 54:19518 "Summary" 0,0 342x126 fill=#f9e6e6 rad20
+    T ~ 16,8 310x28 fill=#9e2a2b ts/Regular 14 RC N "الكمية غير متوفرة"
+    T ~ 16,35 310x48 fill=#9e2a2b ts/Bold 30 RC N "0 قطعة"
+    T ~ 16,85 310x31 fill=#9e2a2b ts/Regular 12 RC N "وضع منع المخزون السالب"
+   F 54:19522 "Notice" 0,138 342x66 fill=#f7efe0 rad14
+    T ~ 14,8 314x50 fill=#8c5a12 ts/Regular 13 RC N "خفّض كمية البيع أو سجل عملية شراء قبل اعتماد الفاتورة."
+ F 54:19524 "Action / تعديل الكميات" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:18351] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "تعديل الكميات"
+ F 54:19526 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

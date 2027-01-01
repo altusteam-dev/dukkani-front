@@ -1,0 +1,18 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PurchaseReturnSettleDemo {
+  static const summary = SummaryData(
+    'قيمة المرتجع',
+    '100 ل.س',
+    'فاتورة شراء #207',
+  );
+  static const details = [
+    RowData('المستحق قبل المرتجع', value: '1000 ل.س'),
+    RowData('تخفيض المستحق', value: '100 ل.س'),
+    RowData('المستحق بعد المرتجع', value: '900 ل.س', tone: Tone.critical),
+    RowData('المبلغ المسترد نقداً', value: '0 ل.س'),
+  ];
+}

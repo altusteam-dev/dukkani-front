@@ -1,0 +1,70 @@
+F 52:10458 "05.14 | المشتريات / إضافة بند" 470,1894 390x891 fill=#f7f6f2 clip
+ F 52:10474 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 52:10482 "Back" 322,52 44x44 fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x44 fill=#292c30 ts/Black 26 RC N "اختيار منتج"
+ F 52:10487 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 52:10489 "Search" 24,116 342x48 fill=#ffffff stroke=#e8e3d8/1I rad14
+  F 52:10388 "Icon / search" 306,14 20x20 ICON=2iz3wc
+  T ~ 56,0 240x48 fill=#77766f ts/Regular 13 RC N "ابحث عن منتج أو باركود"
+  F 52:10393 "Barcode" 6,5 42x38 fill=#fcecc0 rad11
+   F 52:10394 "Icon / scan" 10,8 22x22 ICON=1d31g9p
+ T ~ 24,180 342x32 fill=#292c30 ts/Black 19 RC N "نتائج البحث"
+ F 52:10500 "Scroll viewport" 24,222 342x620 clip scrollVERTICAL
+  F 52:10501 "Content" 0,0 342x620
+   F 52:10502 "Item / عصير برتقال" 0,0 342x72 fill=#ffffff rad14
+    T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "عصير برتقال"
+    T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "المشروبات · آخر تكلفة شراء"
+    T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "50 ل.س"
+   F 52:10506 "Item / عصير تفاح" 0,80 342x72 fill=#ffffff rad14
+    T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "عصير تفاح"
+    T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "المشروبات · آخر تكلفة شراء"
+    T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "50 ل.س"
+   F 52:10510 "Item / مياه معدنية" 0,160 342x72 fill=#ffffff rad14
+    T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "مياه معدنية"
+    T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "المشروبات · آخر تكلفة شراء"
+    T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "6 ل.س"
+   F 52:10514 "Item / حليب كامل الدسم" 0,240 342x72 fill=#ffffff rad14
+    T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "الألبان · آخر تكلفة شراء"
+    T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "28 ل.س"
+   F 52:10518 "Item / أرز 1 كغ" 0,320 342x72 fill=#ffffff rad14
+    T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "أرز 1 كغ"
+    T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "الأغذية · آخر تكلفة شراء"
+    T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "48 ل.س"
+ F 52:10522 "Backdrop" 0,44 390x847 fill=#000000@35
+ F 52:10523 "Line editor" 0,367 390x524 fill=#f7f6f2 rad24/24/0/0
+  F 52:10524 "Close" 24,24 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 84,20 282x52 fill=#292c30 ts/Black 23 RC N "إضافة بند"
+  T ~ 24,82 342x23 fill=#292c30 ts/Medium 13 RC N "المنتج"
+  F 52:10530 "المنتج / Field" 24,109 342x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 34,0 296x48 fill=#292c30 ts/Medium 14 RC N "عصير برتقال"
+   F 52:10532 "Icon / down" 10,14 20x20 ICON=13bls95
+  T ~ 201,168 165x23 fill=#292c30 ts/Medium 13 RC N "الكمية"
+  F 52:10536 "الكمية / Field" 201,195 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 12,0 141x48 fill=#292c30 ts/Medium 14 RC N "20"
+  T ~ 24,168 165x23 fill=#292c30 ts/Medium 13 RC N "وحدة الشراء"
+  F 52:10539 "وحدة الشراء / Field" 24,195 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 34,0 119x48 fill=#292c30 ts/Medium 14 RC N "قطعة"
+   F ~ "Icon / down" 10,14 20x20 ICON=13bls95
+  T ~ 201,254 165x23 fill=#292c30 ts/Medium 13 RC N "تكلفة الوحدة"
+  F 52:10545 "تكلفة الوحدة / Field" 201,281 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 12,0 141x48 fill=#292c30 ts/Medium 14 RC N "50 ل.س"
+  T ~ 24,254 165x23 fill=#292c30 ts/Medium 13 RC N "عملة التكلفة"
+  F 52:10548 "عملة التكلفة / Field" 24,281 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 34,0 119x48 fill=#292c30 ts/Medium 14 RC N "ليرة سورية"
+   F ~ "Icon / down" 10,14 20x20 ICON=13bls95
+  T ~ 24,340 342x23 fill=#292c30 ts/Medium 13 RC N "الدفعة / الصلاحية (عند التتبع)"
+  F 52:10554 "الدفعة / الصلاحية (عند التتبع) / Field" 24,367 342x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 34,0 296x48 fill=#292c30 ts/Medium 14 RC N "اختيار الدفعة أو إضافة دفعة"
+   F ~ "Icon / down" 10,14 20x20 ICON=13bls95
+  F 52:10559 "Save line" 24,434 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:10563] fill=#fcd24f rad14
+   T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "حفظ البند · 1,000 ل.س"
+ F 52:10561 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

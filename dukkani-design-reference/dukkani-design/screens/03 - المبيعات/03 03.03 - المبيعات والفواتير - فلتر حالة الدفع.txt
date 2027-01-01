@@ -1,0 +1,141 @@
+F 51:8181 "03.03 | المبيعات والفواتير / فلتر حالة الدفع" 892,48 390x891 fill=#f7f6f2 clip
+ F 51:8182 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 51:8183 "Notch" 0,0 342x30
+  F 51:8184 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 51:8188 "Indicator" 265,8 6x6
+  I 51:8189 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 51:8190 "Invoices header" 24,52 342x54
+  T 51:8191 166,0 176x54 fill=#292c30 ts/Black 32 RC N "الفـواتيـر"
+  F 51:8192 "مرتجع جديد" 0,7 136x42 fill=#fcd24f rad14
+   F 51:8193 "Icon / return" 105,11 20x20 ICON=fkoy16
+   T 51:8195 8,0 90x42 fill=#292c30 ts/Medium 14 CC N "مرتجع جديد"
+ F 51:8196 "Invoice type tabs" 24,118 342x44 fill=#e8e3d8 rad15
+  F 51:8197 "المرتجعات" 4,4 110x36 rad12
+   T 51:8198 0,0 110x36 fill=#858580 ts/Medium 14 CC N "المرتجعات"
+  F 51:8199 "المشتريات" 116,4 110x36 rad12
+   T 51:8200 0,0 110x36 fill=#858580 ts/Medium 14 CC N "المشتريات"
+  F 51:8201 "المبيعات" 228,4 110x36 fill=#ffffff rad12
+   T 51:8202 0,0 110x36 fill=#292c30 ts/Bold 14 CC N "المبيعات"
+ F 51:8203 "Invoice search" 24,174 342x48 fill=#ffffff rad15
+  F 51:8204 "Icon / search" 307,14 20x20 ICON=b1dwgx
+  T 51:8207 58,0 239x48 fill=#858580 ts/Regular 13 RC N "رقم الفاتورة، المدين أو المنتج"
+  F 51:8208 "البحث بباركود المنتج" 6,5 42x38 fill=#f7f6f2 rad11
+   F 51:8209 "Icon / scan" 10,8 22x22 ICON=nz8ow1
+ F 51:8212 "Invoice filters" 24,234 342x38
+  F 51:8213 "Suspended invoices" 0,0 103x38 fill=#f8ebc4 rad12
+   F 51:8214 "Icon / clock" 76,11 16x16 ICON=1jigsy4
+   T 51:8217 8,0 61x38 fill=#292c30 ts/Medium 12 CC N "معلّقة (2)"
+  F 51:8218 "Payment status filter" 111,0 121x38 fill=#ffffff rad12
+   F 51:8219 "Icon / filter" 94,11 16x16 ICON=1whr17b
+   T 51:8223 8,0 79x38 fill=#292c30 ts/Medium 12 CC N "كل الحالات"
+  F 51:8224 "Date filter" 240,0 102x38 fill=#ffffff rad12
+   F 51:8225 "Icon / calendar" 75,11 16x16 ICON=eedhcj
+   T 51:8228 8,0 60x38 fill=#292c30 ts/Medium 12 CC N "اليوم"
+ F 51:8229 "Sales summary" 24,284 342x74 fill=#ffffff rad18
+  F 51:8230 "Summary icon tile" 280,14 46x46 fill=#fdf1cc rad14
+   F 51:8231 "Icon / receipt" 12,12 22x22 ICON=17tgu5z
+  T 51:8234 139,9 130x23 fill=#858580 ts/Regular 12 RC N "صافي مبيعات اليوم"
+  T 51:8235 119,31 150x34 fill=#292c30 ts/Bold 24 RC N "85.5"
+  T 51:8236 87,35 29x28 fill=#858580 ts/Medium 12 RC N "ل.س"
+  F 51:8237 "Vertical divider" 80,18 1x38 fill=#eae8e2
+  T 51:8238 8,9 65x34 fill=#292c30 ts/Bold 23 CC N "18"
+  T 51:8239 8,41 65x23 fill=#858580 ts/Regular 11 CC N "فاتورة"
+ F 51:8240 "Scrollable invoices" 0,374 390x419 clip scrollVERTICAL
+  F 51:8241 "Invoice history content" 24,0 342x610
+   T 51:8242 130,0 212x32 fill=#292c30 ts/Bold 16 RC N "اليـوم"
+   T 51:8243 0,0 120x32 fill=#858580 ts/Regular 12 LC N "18 فاتورة"
+   F 51:8244 "Invoice #1042" 0,38 342x72
+    F 51:8245 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 51:8246 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 51:8249 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "بيع مباشر"
+    T 51:8250 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1042  ·  10:45 ص"
+    T 51:8251 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "450 ل.س"
+    F 51:8252 "Payment status" 0,39 61x22 fill=#e5efe5 rad7
+     T 51:8253 0,0 61x22 fill=#39734d ts/Medium 11 CC N "مدفوع"
+    R 51:8254 "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8255 "Invoice #1041" 0,110 342x72
+    F 51:8256 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 51:8257 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 51:8260 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "أبو سامر الحلبي"
+    T 51:8261 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1041  ·  10:12 ص"
+    T 51:8262 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "1,285 ل.س"
+    F 51:8263 "Payment status" 0,39 44x22 fill=#fbf1cf rad7
+     T 51:8264 0,0 44x22 fill=#93701c ts/Medium 11 CC N "جزئي"
+    R 51:8265 "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8266 "Invoice #1040" 0,182 342x72
+    F 51:8267 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 51:8268 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 51:8271 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "خالد المنجد"
+    T 51:8272 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1040  ·  09:30 ص"
+    T 51:8273 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "820 ل.س"
+    F 51:8274 "Payment status" 0,39 44x22 fill=#f8e7e5 rad7
+     T 51:8275 0,0 44x22 fill=#a94d49 ts/Medium 11 CC N "دين"
+    R 51:8276 "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8277 "Invoice #1039" 0,254 342x72
+    F 51:8278 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 51:8279 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 51:8282 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "بيع مباشر"
+    T 51:8283 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1039  ·  09:15 ص"
+    T 51:8284 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "350 ل.س"
+    F 51:8285 "Payment status" 0,39 61x22 fill=#e5efe5 rad7
+     T 51:8286 0,0 61x22 fill=#39734d ts/Medium 11 CC N "مدفوع"
+    R 51:8287 "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8288 "Invoice #1038" 0,326 342x72
+    F 51:8289 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 51:8290 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 51:8293 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "بيع مباشر"
+    T 51:8294 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1038  ·  08:40 ص"
+    T 51:8295 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "625 ل.س"
+    F 51:8296 "Payment status" 0,39 61x22 fill=#e5efe5 rad7
+     T 51:8297 0,0 61x22 fill=#39734d ts/Medium 11 CC N "مدفوع"
+    R 51:8298 "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8299 "Invoice #1037" 0,398 342x72
+    F 51:8300 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 51:8301 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 51:8304 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "محمد العلي"
+    T 51:8305 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1037  ·  08:10 ص"
+    T 51:8306 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "950 ل.س"
+    F 51:8307 "Payment status" 0,39 44x22 fill=#fbf1cf rad7
+     T 51:8308 0,0 44x22 fill=#93701c ts/Medium 11 CC N "جزئي"
+    R 51:8309 "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8310 "Invoice #1036" 0,470 342x72
+    F 51:8311 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 51:8312 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 51:8315 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "بيع مباشر"
+    T 51:8316 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1036  ·  07:55 ص"
+    T 51:8317 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "200 ل.س"
+    F 51:8318 "Payment status" 0,39 61x22 fill=#e5efe5 rad7
+     T 51:8319 0,0 61x22 fill=#39734d ts/Medium 11 CC N "مدفوع"
+    R 51:8320 "Divider" 0,71 342x1 fill=#eae8e2
+ F 51:8321 "Bottom navigation area" 0,801 390x64 col gap0 pad0/0/0/0 MIN/CENTER
+  F 51:8322 "Floating bottom navigation" 24,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER szFF fill=#ffffff stroke=#ffffff/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+   F 51:8323 "المزيد" 9,4 62x48 ICON=k5rggu
+   F 51:8328 "الديون" 75,4 62x48 ICON=aoiatg
+   F 51:8333 "الفواتير · Active" 141,4 62x48 ICON=tp2js3
+   F 51:8338 "المنتجات" 207,4 62x48 ICON=1bv8h03
+   F 51:8343 "الرئيسية" 273,4 62x48 ICON=12qt0w8
+ F 51:8348 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 51:8349 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 51:8350 "Modal backdrop" 0,44 390x847 fill=#000000@35
+ F 51:8351 "Bottom sheet" 0,446 390x445 fill=#f7f6f2 rad24/24/0/0
+  R 51:8352 "Drag handle" 174,11 42x4 fill=#c5c1b5 rad2
+  F 51:8353 "Close filter" 24,28 44x44 fill=#ffffff rad13
+   F 51:8354 "Icon / close" 11,11 22x22 ICON=e361vh
+  T 51:8357 84,23 282x54 fill=#292c30 ts/Black 25 RC N "حالة الدفع"
+  F 51:8358 "Apply filter" 24,355 342x52 ACT[ON_CLICK>NODE:NAVIGATE=26:928] fill=#fcd24f rad14
+   T 51:8359 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "عرض النتائج"
+  F 51:8362 "Option / كل الحالات" 24,80 342x54 fill=#ffffff rad13
+   T 51:8363 62,0 266x54 fill=#292c30 ts/Medium 15 RC N "كل الحالات"
+   E 51:8364 "Radio outline" 15,17 20x20 stroke=#fcd24f/1.5I
+   E 51:8365 "Selected radio" 19,21 12x12 fill=#fcd24f
+  F 51:8366 "Option / مدفوع" 24,144 342x54 fill=#ffffff rad13
+   T 51:8367 62,0 266x54 fill=#1f6b43 ts/Medium 15 RC N "مدفوع"
+   E 51:8368 "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+  F 51:8369 "Option / جزئي" 24,208 342x54 fill=#ffffff rad13
+   T 51:8370 62,0 266x54 fill=#8c5a12 ts/Medium 15 RC N "جزئي"
+   E 51:8371 "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+  F 51:8372 "Option / دين" 24,272 342x54 fill=#ffffff rad13
+   T 51:8373 62,0 266x54 fill=#9e2a2b ts/Medium 15 RC N "دين"
+   E 51:8374 "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+ F 51:8360 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 51:8361 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,3 @@
+C 59:29193 "Dukkani / Summary Card" 48,1590 342x126 fill=#fcd24f rad20
+ T ~ 16,8 310x30 fill=#292c30 ts/Regular 14 RC N "صافي المستحق"
+ T ~ 16,40 310x52 fill=#292c30 ts/Bold 32 RC N "112 ل.س"

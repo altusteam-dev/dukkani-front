@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class RestoredDemo {
+  static const summary = SummaryData(
+    'استعادة البيانات',
+    'نجحت العملية',
+    'تم التحقق من البيانات المستعادة',
+  );
+}

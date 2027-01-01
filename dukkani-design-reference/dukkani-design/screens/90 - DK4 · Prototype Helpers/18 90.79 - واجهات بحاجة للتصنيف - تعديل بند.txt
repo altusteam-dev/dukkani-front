@@ -1,0 +1,47 @@
+F 64:32497 "90.79 | واجهات بحاجة للتصنيف / تعديل بند" 892,2817 390x891 clip
+ F 64:32498 "Shared status bar" 24,7 342x34 HIDDEN
+ F 64:32506 "Back" 322,52 44x44 HIDDEN
+ T ~ 24,52 283x44 HIDDEN
+ F 64:32511 "Shared Android gesture area" 0,863 390x32 HIDDEN
+ T ~ 24,104 342x24 HIDDEN
+ F 64:32514 "Step 1" 198,136 168x4 HIDDEN
+ F 64:32515 "Step 2" 24,136 168x4 HIDDEN
+ T ~ 24,148 342x40 HIDDEN
+ F 64:32517 "Search" 24,196 342x48 HIDDEN
+ T ~ 24,258 342x32 HIDDEN
+ F 64:32528 "Scroll viewport" 24,298 342x440 HIDDEN
+ F 64:32536 "Notice" 24,670 342x52 HIDDEN
+ T ~ 24,741 150x46 HIDDEN
+ T ~ 170,741 196x46 HIDDEN
+ F 64:32540 "Primary action" 24,801 342x52 HIDDEN
+ F 64:32542 "Backdrop" 0,44 390x847 ACT[ON_CLICK>CLOSE] fill=#000000@35
+ F 64:32543 "Line editor" 0,367 390x524 fill=#f7f6f2 rad24/24/0/0
+  F 64:32544 "Close" 24,24 44x44 ACT[ON_CLICK>CLOSE] fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 84,20 282x52 fill=#292c30 ts/Black 23 RC N "تعديل بند"
+  T ~ 24,82 342x23 fill=#292c30 ts/Medium 13 RC N "المنتج"
+  F 64:32550 "المنتج / Field" 24,109 342x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 34,0 296x48 fill=#292c30 ts/Medium 14 RC N "عصير برتقال"
+   F 52:10532 "Icon / down" 10,14 20x20 ICON=13bls95
+  T ~ 201,168 165x23 fill=#292c30 ts/Medium 13 RC N "الكمية"
+  F 64:32556 "الكمية / Field" 201,195 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 12,0 141x48 fill=#292c30 ts/Medium 14 RC N "20"
+  T ~ 24,168 165x23 fill=#292c30 ts/Medium 13 RC N "وحدة الشراء"
+  F 64:32559 "وحدة الشراء / Field" 24,195 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 34,0 119x48 fill=#292c30 ts/Medium 14 RC N "قطعة"
+   F ~ "Icon / down" 10,14 20x20 ICON=13bls95
+  T ~ 201,254 165x23 fill=#292c30 ts/Medium 13 RC N "تكلفة الوحدة"
+  F 64:32565 "تكلفة الوحدة / Field" 201,281 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 12,0 141x48 fill=#292c30 ts/Medium 14 RC N "50 ل.س"
+  T ~ 24,254 165x23 fill=#292c30 ts/Medium 13 RC N "عملة التكلفة"
+  F 64:32568 "عملة التكلفة / Field" 24,281 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 34,0 119x48 fill=#292c30 ts/Medium 14 RC N "ليرة سورية"
+   F ~ "Icon / down" 10,14 20x20 ICON=13bls95
+  T ~ 24,340 342x23 fill=#292c30 ts/Medium 13 RC N "الدفعة / الصلاحية (عند التتبع)"
+  F 64:32574 "الدفعة / الصلاحية (عند التتبع) / Field" 24,367 342x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+   T ~ 34,0 296x48 fill=#292c30 ts/Medium 14 RC N "اختيار الدفعة أو إضافة دفعة"
+   F ~ "Icon / down" 10,14 20x20 ICON=13bls95
+  F 64:32579 "Save line" 24,434 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:10563] fill=#fcd24f rad14
+   T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "حفظ البند · 1,000 ل.س"
+ F 64:32581 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

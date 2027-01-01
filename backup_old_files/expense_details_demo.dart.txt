@@ -1,0 +1,19 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ExpenseDetailsDemo {
+  static const summary = SummaryData(
+    'أجور النقل',
+    '350 ل.س',
+    'مصروف محل · #E-008',
+  );
+  static const rows = [
+    RowData('التصنيف', value: 'نقل'),
+    RowData('التاريخ', value: '11/12/2026'),
+    RowData('وسيلة الدفع', value: 'نقد'),
+    RowData('مصدر الأموال', value: 'مال المحل'),
+    RowData('الأثر التشغيلي', value: '−350 ل.س'),
+  ];
+}

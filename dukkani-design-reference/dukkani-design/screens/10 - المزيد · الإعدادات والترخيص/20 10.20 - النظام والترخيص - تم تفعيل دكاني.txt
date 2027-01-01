@@ -1,0 +1,27 @@
+F 54:23214 "10.20 | النظام والترخيص / تم تفعيل دكاني" 48,2817 390x891 fill=#f7f6f2 clip
+ F 54:23215 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:23223 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تم تفعيل دكاني"
+ F 54:23228 "Scrollable content" 24,116 342x670 clip
+  F 54:23229 "Content" 0,0 342x670
+   F 54:23230 "Success icon" 126,24 90x90 fill=#e3f2ea rad45
+    F ~ "Icon / check" 23,23 44x44 ICON=136evyf
+   T ~ 0,130 342x46 fill=#292c30 ts/Black 23 CC N "تم تفعيل التطبيق"
+   T ~ 0,176 342x30 fill=#77766f ts/Regular 13 CC N "الترخيص صالح لهذا الجهاز"
+   F 54:23236 "Row / نوع الترخيص" 0,220 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "نوع الترخيص"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "دائم"
+   F 54:23239 "Row / حالة التحقق" 0,284 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "حالة التحقق"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "صالح"
+   F 54:23242 "Notice" 0,348 342x60 fill=#e8e3d8 rad14
+    T ~ 14,8 314x44 fill=#292c30 ts/Regular 13 RC N "أصبحت جميع العمليات التجارية متاحة."
+ F 54:23244 "Action / متابعة الاستخدام" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:15721] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "متابعة الاستخدام"
+ F 54:23246 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,86 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+import '../../invoices/invoice_section.dart';
+
+const demoReturns = InvoicesData(
+  summaryTitle: 'قيمة المرتجعات',
+  total: '1,980',
+  count: '7',
+  countUnit: 'عمليات',
+  day: 'اليـوم',
+  dayCount: '7 عمليات',
+  entries: [
+    ActivityData(
+      raised: true,
+      icon: AppIcons.returns,
+      title: 'مرتجع مواد غذائية',
+      subtitle: '#87 · بيع #1042 · 10:40 ص',
+      value: '250 ل.س',
+      badge: 'مرتجع بيع',
+      badgeTone: Tone.neutral,
+      to: '/returns/details',
+    ),
+    ActivityData(
+      raised: true,
+      icon: AppIcons.returns,
+      title: 'مرتجع مشروبات',
+      subtitle: '#86 · شراء #207 · 10:15 ص',
+      value: '800 ل.س',
+      badge: 'مرتجع شراء',
+      badgeTone: Tone.neutral,
+      to: '/returns/details',
+    ),
+    ActivityData(
+      raised: true,
+      icon: AppIcons.exchange,
+      title: 'استبدال منتج',
+      subtitle: '#85 · بيع #1040 · 09:50 ص',
+      value: '120 ل.س',
+      badge: 'استبدال',
+      badgeTone: Tone.positive,
+      to: '/returns/details',
+    ),
+    ActivityData(
+      raised: true,
+      icon: AppIcons.returns,
+      title: 'مرتجع حلويات',
+      subtitle: '#84 · دون فاتورة · 09:30 ص',
+      value: '100 ل.س',
+      badge: 'مرتجع مستقل',
+      badgeTone: Tone.caution,
+      to: '/returns/details',
+    ),
+    ActivityData(
+      raised: true,
+      icon: AppIcons.returns,
+      title: 'مرتجع ألبان تالفة',
+      subtitle: '#83 · بيع #1039 · 09:10 ص',
+      value: '180 ل.س',
+      badge: 'مرتجع بيع',
+      badgeTone: Tone.neutral,
+      to: '/returns/details',
+    ),
+    ActivityData(
+      raised: true,
+      icon: AppIcons.returns,
+      title: 'مرتجع منظفات',
+      subtitle: '#82 · شراء #206 · 08:40 ص',
+      value: '450 ل.س',
+      badge: 'مرتجع شراء',
+      badgeTone: Tone.neutral,
+      to: '/returns/details',
+    ),
+    ActivityData(
+      raised: true,
+      icon: AppIcons.returns,
+      title: 'مرتجع مواد غذائية',
+      subtitle: '#81 · بيع #1037 · 08:15 ص',
+      value: '80 ل.س',
+      badge: 'مرتجع بيع',
+      badgeTone: Tone.neutral,
+      to: '/returns/details',
+    ),
+  ],
+);

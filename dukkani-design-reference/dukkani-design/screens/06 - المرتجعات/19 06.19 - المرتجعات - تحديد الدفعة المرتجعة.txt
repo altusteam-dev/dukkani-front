@@ -1,0 +1,31 @@
+F 54:22268 "06.19 | المرتجعات / تحديد الدفعة المرتجعة" 470,2817 390x891 fill=#f7f6f2 clip
+ F 54:22269 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:22277 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تحديد الدفعة المرتجعة"
+ F 54:22282 "Scrollable content" 24,116 342x670 clip
+  F 54:22283 "Content" 0,0 342x670
+   F 54:22284 "Row / حليب كامل الدسم" 0,0 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "2 قطعة"
+   F 54:22287 "Row / دفعة B-014" 0,64 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "دفعة B-014"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "الصلاحية 20 ديسمبر"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "1"
+   F 54:22291 "Row / دفعة B-015" 0,146 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "دفعة B-015"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "الصلاحية 31 ديسمبر"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "1"
+   T ~ 0,228 342x25 fill=#292c30 ts/Medium 14 RC N "الكمية المعادة إلى B-014"
+   F 54:22296 "Input / الكمية المعادة إلى B-014" 0,258 342x50 fill=#ffffff rad13
+    T ~ 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "1"
+   F 54:22298 "Notice" 0,320 342x66 fill=#e8e3d8 rad14
+    T ~ 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "يعاد السليم إلى الدفعة الأصلية إذا كانت معروفة."
+ F 54:22300 "Action / حفظ الاختيار" 24,801 342x52 ACT[ON_CLICK>BACK] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "حفظ الاختيار"
+ F 54:22302 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

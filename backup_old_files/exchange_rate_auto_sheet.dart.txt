@@ -1,0 +1,22 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/exchange_rate_demo.dart';
+import '../widgets/exchange_rate_sheet.dart';
+
+/// سعر الصرف التلقائي (09.01).
+class ExchangeRateAutoSheet extends StatelessWidget {
+  const ExchangeRateAutoSheet({super.key});
+
+  @override
+  Widget build(BuildContext context) => const ExchangeRateSheet(
+    updated: ExchangeRateDemo.autoUpdated,
+    manual: false,
+    children: [
+      AppButton.card('تحديث السعر الآن', icon: AppIcons.refresh, height: 52),
+      Gap(8),
+      BodyText('يُحدّث كل ساعة عند توفر الإنترنت.', size: 12, line: 21),
+      BodyText('عند الانقطاع يُستخدم آخر سعر صالح.', size: 12, line: 21),
+    ],
+  );
+}

@@ -1,0 +1,16 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class WorkDayDemo {
+  static const summary = SummaryData('10 ديسمبر', 'يوم مغلق', '08:00 — 00:00');
+  static const rows = [
+    RowData('إجمالي المبيعات', value: '8,500 ل.س'),
+    RowData('المشتريات', value: '2,100 ل.س'),
+    RowData('الرصيد الافتتاحي', value: '6,000 ل.س'),
+    RowData('الرصيد الختامي', value: '10,000 ل.س'),
+    RowData('الجرد المالي المرتبط', to: '/inventory/cash-details'),
+    RowData('سجل التصحيحات', to: '/inventory/cash-correct'),
+  ];
+}

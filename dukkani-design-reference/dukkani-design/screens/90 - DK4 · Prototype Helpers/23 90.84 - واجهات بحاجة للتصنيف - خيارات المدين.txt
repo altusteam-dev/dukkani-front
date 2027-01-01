@@ -1,0 +1,25 @@
+F 64:33130 "90.84 | واجهات بحاجة للتصنيف / خيارات المدين" 892,3740 390x891 clip
+ F 64:33131 "iPhone-status-bar(upper)" 24,7 342x34 HIDDEN
+ F 64:33139 "Debtor details header" 24,52 342x48 HIDDEN
+ F 64:33149 "Debtor profile" 24,116 342x66 HIDDEN
+ F 64:33156 "Outstanding debt card" 24,194 342x98 HIDDEN
+ F 64:33166 "Debtor quick actions" 24,304 342x102 HIDDEN
+ F 64:33186 "Ledger section header" 24,422 342x38 HIDDEN
+ F 64:33194 "Scrollable account ledger" 0,470 390x389 HIDDEN
+ F 64:33266 "Android gesture area" 0,863 390x32 HIDDEN
+ F 64:33268 "Modal backdrop" 0,44 390x847 ACT[ON_CLICK>CLOSE] fill=#000000@35
+ F 64:33269 "Bottom sheet" 0,541 390x350 fill=#f7f6f2 rad24/24/0/0
+  F 64:33270 "Drag handle" 174,11 42x4 fill=#e8e3d8 rad2
+  F 64:33271 "Button / close" 24,28 44x44 ACT[ON_CLICK>CLOSE] fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 82,28 284x44 fill=#292c30 ts/Black 24 RC N "خيارات المدين"
+  F 64:33276 "Scrollable content" 24,88 342x220 clip
+   F 64:33277 "Content" 0,0 342x220
+    F 54:22665 "Action / تعديل بيانات المدين" 0,0 342x48 ACT[ON_CLICK>NODE:NAVIGATE=29:2470] fill=#ffffff rad14
+     T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "تعديل بيانات المدين"
+    F 54:22667 "Action / كشف الحساب" 0,60 342x48 ACT[ON_CLICK>NODE:NAVIGATE=29:2705] fill=#ffffff rad14
+     T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "كشف الحساب"
+    F 54:22669 "Action / أرشفة المدين" 0,120 342x48 ACT[ON_CLICK>NODE:NAVIGATE=54:22911] fill=#f9e6e6 rad14
+     T ~ 8,0 326x48 fill=#9e2a2b ts/Medium 15 CC N "أرشفة المدين"
+ F 64:33284 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

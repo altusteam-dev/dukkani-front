@@ -1,0 +1,37 @@
+F 53:15506 "10.07 | النظام والترخيص / الدوام والجرد" 1314,971 390x891 fill=#f7f6f2 clip
+ F 53:15507 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15515 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "الدوام والجرد"
+ F 53:15520 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:15521 "Content" 0,0 342x670
+   T ~ 0,0 342x25 fill=#292c30 ts/Medium 14 RC N "بداية الدوام"
+   F 53:15528 "Input / بداية الدوام" 0,30 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "08:00"
+   T ~ 0,92 342x25 fill=#292c30 ts/Medium 14 RC N "نهاية الدوام"
+   F 53:15531 "Input / نهاية الدوام" 0,122 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "22:00"
+   F 53:15533 "Row / نهاية دورة يوم العمل" 0,184 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "نهاية دورة يوم العمل"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "بعد ساعتين من نهاية الدوام"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "00:00"
+   T ~ 0,258 342x34 fill=#292c30 ts/Bold 19 RC N "إعدادات الجرد"
+   F 53:15538 "Setting / تفعيل جرد الصندوق" 0,298 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "تفعيل جرد الصندوق"
+    F 53:15540 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   F 53:15542 "Setting / تفعيل جرد المنتجات" 0,360 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "تفعيل جرد المنتجات"
+    F 53:15544 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   F 53:15546 "Information note" 0,422 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "تعطيل الجرد لا يوقف المبيعات أو الحركات المالية والمخزنية."
+ F 53:15522 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:15313 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:15210] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "حفظ الإعدادات"
+ F 53:15525 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,17 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class LicenseDemo {
+  static const summary = SummaryData(
+    'الفترة التجريبية',
+    '4 أيام متبقية',
+    'مدة التجربة الكلية: 7 أيام',
+  );
+  static const rows = [
+    RowData('نوع الترخيص', value: 'تجريبي'),
+    RowData('مدة الترخيص الدائم', value: 'دائم'),
+    RowData('طريقة الشراء', value: 'مرة واحدة'),
+  ];
+}

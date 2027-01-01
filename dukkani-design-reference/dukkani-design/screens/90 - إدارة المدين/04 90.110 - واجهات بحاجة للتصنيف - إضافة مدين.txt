@@ -1,0 +1,50 @@
+F 29:2273 "90.110 | واجهات بحاجة للتصنيف / إضافة مدين" 470,48 390x891 fill=#f7f6f2 clip
+ F 29:2274 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 29:2411 "Form header" 24,52 342x48
+  F 29:2412 "Back button" 298,2 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad14
+   F ~ "Icon / back" 12,12 20x20 ICON=3gx2g2
+  T ~ 58,0 226x48 fill=#292c30 ts/Bold 23 CC N "إضافة مدين"
+ F 29:2416 "Debtor illustration" 161,116 68x68 fill=#fdf1cc rad34
+  F 29:2417 "Icon / userPlus" 16,16 36x36 ICON=1k2r53d
+ F 29:2421 "Debtor form" 24,202 342x510
+  F 29:2422 "Debtor full name" 0,0 342x78
+   T ~ 14,0 314x23 fill=#292c30 ts/Medium 13 RC N "الاسم الكامل"
+   T ~ 330,0 12x23 fill=#a94d49 ts/Bold 14 RC N "*"
+   F 29:2425 "Input surface" 0,27 342x50 fill=#ffffff stroke=#eae8e2/1I rad14
+    F 29:2426 "Icon / user" 307,15 20x20 ICON=snh313
+    T ~ 14,0 281x50 fill=#858580 ts/Regular 15 RC N "أدخل اسم المدين"
+  F 29:2430 "Debtor phone" 0,91 342x78
+   T ~ 0,0 342x23 fill=#292c30 ts/Medium 13 RC N "رقم الهاتف"
+   F 29:2432 "Input surface" 0,27 342x50 fill=#ffffff stroke=#eae8e2/1I rad14
+    F 29:2433 "Icon / phone" 307,15 20x20 ICON=ioh8zd
+    T ~ 14,0 281x50 fill=#858580 ts/Regular 15 LC N "09XX XXX XXX"
+  F 29:2436 "Debtor address" 0,182 342x78
+   T ~ 0,0 342x23 fill=#292c30 ts/Medium 13 RC N "العنوان"
+   F 29:2438 "Input surface" 0,27 342x50 fill=#ffffff stroke=#eae8e2/1I rad14
+    F 29:2439 "Icon / location" 307,15 20x20 ICON=exirl
+    T ~ 14,0 281x50 fill=#858580 ts/Regular 15 RC N "أدخل العنوان"
+  F 29:2443 "Opening balance field" 0,273 342x112
+   T ~ 0,0 342x23 fill=#292c30 ts/Medium 13 RC N "الرصيد الافتتاحي"
+   F 29:2445 "Balance input" 0,27 342x50 fill=#ffffff stroke=#eae8e2/1I rad14
+    F 29:2446 "Icon / wallet" 307,15 20x20 ICON=zjqf2w
+    T ~ 68,0 226x50 fill=#292c30 ts/Medium 17 RC N "0.00"
+    T ~ 14,0 38x50 fill=#858580 ts/Medium 13 CC N "ل.س"
+    F 29:2452 "Currency divider" 56,13 1x24 fill=#eae8e2
+   F 29:2453 "Icon / info" 326,87 14x14 ICON=1r9ri2l
+   T ~ 0,80 317x28 fill=#858580 ts/Regular 11 RC N "الديون السابقة غير المسجلة في التطبيق"
+  F 29:2457 "Debtor notes" 0,395 342x116
+   T ~ 0,0 342x23 fill=#292c30 ts/Medium 13 RC N "الملاحظات"
+   F 29:2459 "Multiline input" 0,27 342x86 fill=#ffffff stroke=#eae8e2/1I rad14
+    F 29:2460 "Icon / note" 307,15 20x20 ICON=9ql1el
+    T ~ 14,12 281x62 fill=#858580 ts/Regular 14 RT N "أضف ملاحظاتك هنا..."
+ F 29:2464 "Fixed form footer" 0,766 390x97 fill=#f7f6f2
+  F 29:2465 "Save button" 24,12 342x54 ACT[ON_CLICK>NODE:NAVIGATE=27:1661] fill=#fcd24f rad16
+   F ~ "Icon / check" 292,16 22x22 ICON=1yhljma
+   T ~ 45,0 252x54 fill=#292c30 ts/Bold 16 CC N "حفظ المدين"
+  T ~ 24,70 342x20 fill=#858580 ts/Regular 11 CC N "* الاسم الكامل حقل إلزامي"
+ F 29:2409 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

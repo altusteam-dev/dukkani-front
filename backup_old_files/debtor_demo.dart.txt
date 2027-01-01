@@ -1,0 +1,85 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class DebtorDemo {
+  static const name = 'أبو سامر الحلبي';
+  static const since = 'مدين منذ 7 ديسمبر';
+  static const balance = '8,400';
+  static const phone = '099 000 0000';
+  static const address = 'حي الميدان';
+  static const notes = 'يفضل التسديد نهاية الأسبوع';
+
+  static const ledger = [
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'فاتورة بيع #1050',
+      subtitle: '10 ديسمبر · 10:12',
+      value: '\u2066+3,100\u2069 ل.س',
+      valueTone: Tone.critical,
+      caption: 'الرصيد: 8,400',
+      to: '/sales/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.returns,
+      title: 'مرتجع بيع',
+      subtitle: '10 ديسمبر · 09:45',
+      value: '\u2066−300\u2069 ل.س',
+      valueTone: Tone.positive,
+      caption: 'الرصيد: 5,300',
+      to: '/returns/details',
+    ),
+    ActivityData(
+      icon: AppIcons.waiver,
+      title: 'إعفاء جزئي',
+      subtitle: '9 ديسمبر · 17:20',
+      value: '\u2066−200\u2069 ل.س',
+      valueTone: Tone.positive,
+      caption: 'الرصيد: 5,600',
+      to: '/debts/movement',
+    ),
+    ActivityData(
+      icon: AppIcons.payment,
+      title: 'تسديد نقدي',
+      subtitle: '9 ديسمبر · 14:15',
+      value: '\u2066−1,000\u2069 ل.س',
+      valueTone: Tone.positive,
+      caption: 'الرصيد: 5,800',
+      to: '/debts/movement',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'فاتورة بيع #1028',
+      subtitle: '9 ديسمبر · 11:10',
+      value: '\u2066+2,600\u2069 ل.س',
+      valueTone: Tone.critical,
+      caption: 'الرصيد: 6,800',
+      to: '/sales/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.debtLine,
+      title: 'دين يدوي',
+      subtitle: '8 ديسمبر · 12:30',
+      value: '\u2066+1200\u2069 ل.س',
+      valueTone: Tone.critical,
+      caption: 'الرصيد: 4200',
+      to: '/debts/movement',
+    ),
+    ActivityData(
+      icon: AppIcons.wallet,
+      title: 'رصيد افتتاحي',
+      subtitle: '7 ديسمبر · 09:00',
+      value: '\u2066+3000\u2069 ل.س',
+      caption: 'الرصيد: 3000',
+      to: '/debts/movement',
+    ),
+  ];
+
+  static const newDebt = '500';
+  static const afterDebt = '8,900 ل.س';
+  static const payment = '1,500';
+  static const afterPayment = '6,900 ل.س';
+  static const waiver = '400';
+  static const afterWaiver = '8,000 ل.س';
+}

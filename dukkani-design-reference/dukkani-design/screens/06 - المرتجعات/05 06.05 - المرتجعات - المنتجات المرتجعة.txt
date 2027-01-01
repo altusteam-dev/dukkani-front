@@ -1,0 +1,48 @@
+F 51:9325 "06.05 | المرتجعات / المنتجات المرتجعة" 48,48 390x891 fill=#f7f6f2 clip
+ F 51:9326 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 51:9334 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x44 fill=#292c30 ts/Black 26 RC N "استبدال منتج"
+ T ~ 24,108 342x28 fill=#77766f ts/Regular 12 RC N "الخطوة 2 من 3"
+ R ~ "Progress / 1" 256,144 110x5 fill=#fcd24f rad2
+ R ~ "Progress / 2" 140,144 110x5 fill=#fcd24f rad2
+ R ~ "Progress / 3" 24,144 110x5 fill=#e8e3d8 rad2
+ T ~ 24,160 342x34 fill=#77766f ts/Regular 13 RC N "حدّد المنتجات التي سيتم استبدالها."
+ F 51:9344 "Original invoice reference" 24,202 342x58 fill=#ffffff rad14
+  F 51:9345 "Icon / receipt" 304,18 22x22 ICON=u88qr
+  T ~ 14,0 278x58 fill=#292c30 ts/Medium 15 RC N "فاتورة البيع #1042"
+ T ~ 24,272 342x34 fill=#292c30 ts/Medium 18 RC N "منتجات الفاتورة"
+ F 51:9351 "Selected returned product" 24,314 342x170 fill=#ffffff stroke=#fcd24f/1.5I rad16
+  F 51:9352 "Selected checkbox" 302,14 26x26 fill=#fcd24f rad7
+   F 51:9353 "Icon / check" 3,3 20x20 ICON=yl5yk8
+  T ~ 14,6 276x30 fill=#292c30 ts/Medium 16 RC N "حليب كامل الدسم"
+  T ~ 14,35 276x24 fill=#77766f ts/Regular 13 RC N "35 ل.س / قطعة"
+  T ~ 144,67 184x42 fill=#292c30 ts/Regular 12 RC N "الكمية القابلة للإرجاع: 2"
+  F 51:9359 "Increase returned quantity" 12,68 44x44 fill=#fcecc0 rad13
+   F 51:9360 "Icon / plus" 11,11 22x22 ICON=1vz49rx
+  T ~ 56,68 42x44 fill=#292c30 ts/Bold 18 CC N "1"
+  F 51:9364 "Decrease returned quantity" 98,68 44x44 fill=#e8e3d8 rad13
+   F 51:9365 "Icon / minus" 11,11 22x22 ICON=1uyvgu0
+  T ~ 190,122 138x36 fill=#292c30 ts/Medium 13 RC N "حالة المنتج"
+  F 51:9369 "Condition damaged" 12,122 80x36 fill=#f7f6f2 rad14
+   T ~ 8,0 64x36 fill=#292c30 ts/Medium 15 CC N "تالف"
+  F 51:9371 "Condition usable" 100,122 80x36 fill=#e3f2ea rad14
+   T ~ 8,0 64x36 fill=#1f6b43 ts/Medium 15 CC N "سليم"
+ F 51:9373 "Unselected item / سكر أبيض 1 كغ" 24,496 342x78 fill=#ffffff rad15
+  T ~ 112,8 216x28 fill=#292c30 ts/Medium 15 RC N "سكر أبيض 1 كغ"
+  T ~ 112,36 216x28 fill=#77766f ts/Regular 12 RC N "3 قطع قابلة للإرجاع"
+  T ~ 14,12 94x52 fill=#292c30 ts/Bold 18 LC N "42 ل.س"
+ F 51:9377 "Unselected item / أرز 1 كغ" 24,584 342x78 fill=#ffffff rad15
+  T ~ 112,8 216x28 fill=#292c30 ts/Medium 15 RC N "أرز 1 كغ"
+  T ~ 112,36 216x28 fill=#77766f ts/Regular 12 RC N "4 قطع قابلة للإرجاع"
+  T ~ 14,12 94x52 fill=#292c30 ts/Bold 18 LC N "55 ل.س"
+ T ~ 155,731 211x52 fill=#292c30 ts/Regular 14 RC N "قيمة المنتجات المرتجعة"
+ T ~ 24,731 125x52 fill=#292c30 ts/Bold 25 LC N "35 ل.س"
+ F 51:9383 "Continue to replacement" 24,801 342x52 fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اختيار المنتج البديل"
+ F 51:9385 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

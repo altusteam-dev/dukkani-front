@@ -1,0 +1,15 @@
+import 'package:flutter/foundation.dart';
+
+import '../demo/debts_demo.dart';
+import '../models/debtor_data.dart';
+
+/// Debtor whose page or sheet is open. Lists set it before opening one. Kept
+/// in memory until the database exists.
+final selectedDebtor = ValueNotifier<DebtorData>(DebtsDemo.debtors.first);
+
+/// Movement of the debtor whose page is open, with the balance it left.
+final selectedMovement = ValueNotifier<(LedgerEntry, int)>(
+  DebtsDemo.debtors.first.movements.firstWhere(
+    (item) => item.$1.kind == LedgerKind.payment,
+  ),
+);

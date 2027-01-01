@@ -1,0 +1,20 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CashMovementDemo {
+  static const summary = SummaryData(
+    'إيداع أموال',
+    '+1,000 ل.س',
+    'الحركة #C-015 · 11/12/2026',
+  );
+  static const rows = [
+    RowData('نوع الحركة', value: 'إيداع'),
+    RowData('الوسيلة', value: 'نقد'),
+    RowData('العملة', value: 'ليرة سورية'),
+    RowData('السبب', value: 'فراطة'),
+    RowData('الرصيد قبل الحركة', value: '9,000'),
+    RowData('الرصيد بعد الحركة', value: '10,000'),
+  ];
+}

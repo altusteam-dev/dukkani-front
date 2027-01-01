@@ -1,0 +1,62 @@
+F 46:6998 "ARCHIVE / 04.13 | المنتجات / إضافة منتج بالباركود" 48,48 390x891 fill=#f7f6f2 clip
+ F 46:6999 "Status bar background" 0,0 390x44 fill=#f7f6f2
+  F 46:7000 "Shared status bar" 24,7 342x34 clip
+   I 27:1233 "Notch" 0,0 342x30
+   F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+   I 27:1238 "Indicator" 265,8 6x6
+   I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 46:7008 "Page header" 24,52 342x44
+  F 46:7009 "Back" 298,0 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+   F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+  T ~ 0,0 283x44 fill=#292c30 ts/Black 27 RC N "إضافة منتج"
+ F 46:7014 "Scrollable add product form" 24,112 342x675 clip scrollVERTICAL
+  F 46:7015 "Product form content" 0,0 342x958
+   F 46:7016 "Barcode not registered" 0,0 342x60 fill=#f7efe0 rad14
+    F 46:7017 "Icon / warning" 306,19 22x22 ICON=14kbiu6
+    T ~ 12,4 280x28 fill=#8c5a12 ts/Bold 15 RC N "الباركود غير مسجّل"
+    T ~ 12,30 280x24 fill=#8c5a12 ts/Regular 11 RC N "يمكنك إضافة المنتج باستخدام هذا الباركود."
+   T ~ 0,76 342x24 fill=#292c30 ts/Bold 13 RC N "اسم المنتج *"
+   F 46:7023 "Product name / Input" 0,104 342x48 fill=#ffffff rad13
+    T ~ 14,0 314x48 fill=#77766f ts/Regular 14 RC N "أدخل اسم المنتج"
+   T ~ 0,164 342x24 fill=#292c30 ts/Bold 13 RC N "الباركود"
+   F 46:7026 "Barcode / Input" 0,192 342x48 fill=#ffffff stroke=#fcd24f/1.2I rad13
+    T ~ 14,0 314x48 fill=#292c30 ts/Bold 14 LC N "6291041500220"
+   T ~ 0,252 342x24 fill=#292c30 ts/Bold 13 RC N "التصنيف"
+   F 46:7029 "Category / Input" 0,280 342x48 fill=#ffffff rad13
+    T ~ 38,0 290x48 fill=#77766f ts/Regular 14 RC N "اختر التصنيف"
+    F 46:7031 "Icon / down" 12,15 18x18 ICON=yo1pox
+   T ~ 0,340 342x24 fill=#292c30 ts/Bold 13 RC N "وحدة القياس *"
+   F 46:7035 "Base unit / Input" 0,368 342x48 fill=#ffffff rad13
+    T ~ 38,0 290x48 fill=#292c30 ts/Bold 14 RC N "قطعة"
+    F ~ "Icon / down" 12,15 18x18 ICON=yo1pox
+   T ~ 177,428 165x24 fill=#292c30 ts/Bold 13 RC N "سعر البيع *"
+   F 46:7041 "Sale price / Input" 177,456 165x48 fill=#ffffff rad13
+    T ~ 14,0 137x48 fill=#77766f ts/Regular 14 RC N "0.00 ل.س"
+   T ~ 0,428 165x24 fill=#292c30 ts/Bold 13 RC N "تكلفة الشراء *"
+   F 46:7044 "Purchase cost / Input" 0,456 165x48 fill=#ffffff rad13
+    T ~ 14,0 137x48 fill=#77766f ts/Regular 14 RC N "0.00 ل.س"
+   T ~ 0,516 342x24 fill=#292c30 ts/Bold 13 RC N "عملة السعر"
+   F 46:7047 "Price currency / Input" 0,544 342x48 fill=#ffffff rad13
+    T ~ 38,0 290x48 fill=#292c30 ts/Bold 14 RC N "الليرة السورية"
+    F ~ "Icon / down" 12,15 18x18 ICON=yo1pox
+   T ~ 177,604 165x24 fill=#292c30 ts/Bold 13 RC N "الكمية الأولية"
+   F 46:7053 "Initial stock / Input" 177,632 165x48 fill=#ffffff rad13
+    T ~ 14,0 137x48 fill=#292c30 ts/Bold 14 RC N "0"
+   T ~ 0,604 165x24 fill=#292c30 ts/Bold 13 RC N "الحد الأدنى"
+   F 46:7056 "Minimum stock / Input" 0,632 165x48 fill=#ffffff rad13
+    T ~ 14,0 137x48 fill=#77766f ts/Regular 14 RC N "اختياري"
+   F 46:7058 "Optional product image" 0,696 342x64 fill=#ffffff rad14
+    F 46:7059 "Icon / image" 302,20 24x24 ICON=156bd83
+    T ~ 14,5 276x30 fill=#292c30 ts/Bold 14 RC N "إضافة صورة للمنتج"
+    T ~ 14,34 276x23 fill=#77766f ts/Regular 12 RC N "اختياري"
+   F 46:7066 "Configure packaging units" 0,776 342x48 fill=#ffffff rad14
+    T ~ 30,0 282x48 fill=#292c30 ts/Bold 15 CC N "إضافة وحدات تعبئة"
+    F 46:7068 "Icon / plus" 308,14 20x20 ICON=1hquby5
+   T ~ 0,840 342x24 fill=#292c30 ts/Bold 13 RC N "تاريخ الصلاحية — حسب إعداد الدفعات"
+   F 46:7072 "Expiry date / Input" 0,868 342x48 fill=#ffffff rad13
+    T ~ 14,0 314x48 fill=#77766f ts/Regular 14 RC N "اختر التاريخ"
+ F 46:7074 "Fixed save footer" 0,787 390x104 fill=#f7f6f2
+  F 46:7075 "Save product" 24,14 342x52 ACT[ON_CLICK>NODE:NAVIGATE=46:6921] fill=#fcd24f rad14
+   T ~ 8,0 326x52 fill=#292c30 ts/Bold 15 CC N "حفظ المنتج"
+ F 46:7077 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

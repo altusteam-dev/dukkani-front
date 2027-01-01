@@ -1,0 +1,26 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../../invoices/invoices_page.dart';
+import '../demo/purchases_demo.dart';
+
+/// المشتريات (05.01).
+class PurchasesScreen extends StatelessWidget {
+  const PurchasesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => const InvoicesPage(
+    tab: 1,
+    data: demoPurchases,
+    newLabel: 'شراء جديد',
+    newIcon: AppIcons.receiptPlus,
+    newTo: '/purchases/new',
+    searchHint: 'رقم فاتورة الشراء أو المنتج',
+    summaryIcon: AppIcons.receipt,
+    filters: [
+      InvoiceFilter('اليوم', AppIcons.calendarLine, '/purchases/filter-date'),
+      InvoiceFilter('كل الحالات', AppIcons.filter, '/purchases/filter-status'),
+      InvoiceFilter('المستحقات', AppIcons.clock, '/purchases/dues'),
+    ],
+  );
+}

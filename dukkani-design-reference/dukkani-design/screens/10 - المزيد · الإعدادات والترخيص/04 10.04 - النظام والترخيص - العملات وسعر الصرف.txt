@@ -1,0 +1,39 @@
+F 53:15390 "10.04 | النظام والترخيص / العملات وسعر الصرف" 470,48 390x891 fill=#f7f6f2 clip
+ F 53:15391 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15399 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "العملات وسعر الصرف"
+ F 53:15404 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:15405 "Content" 0,0 342x670
+   T ~ 0,0 342x34 fill=#292c30 ts/Bold 19 RC N "وضع الاستلام"
+   F 53:15412 "Option / الليرة فقط" 174,40 168x44 fill=#ffffff rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "الليرة فقط"
+   F 53:15414 "Option / الليرة والدولار" 0,40 168x44 fill=#fcd24f rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "الليرة والدولار"
+   F 53:15416 "Summary card" 0,96 342x126 fill=#fcd24f rad20
+    F 53:15417 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "سعر الدولار المعتمد"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "152.50 ل.س"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "Liraty · آخر تحديث 10:40"
+   T ~ 0,234 342x28 fill=#292c30 ts/Medium 14 RC N "طريقة تحديد السعر"
+   F 53:15426 "Option / تلقائي" 174,268 168x44 fill=#fcd24f rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "تلقائي"
+   F 53:15428 "Option / يدوي" 0,268 168x44 fill=#ffffff rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "يدوي"
+   F 53:15430 "Action / تحديث السعر الآن" 0,324 342x48 fill=#ffffff rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "تحديث السعر الآن"
+   F 53:15432 "Information note" 0,384 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "عند انقطاع الاتصال يستخدم آخر سعر صالح. لا يغير السعر الجديد الفواتير المعتمدة."
+   F 53:15434 "Row / إعدادات سعر الصرف اليدوي" 0,482 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:15439] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "إعدادات سعر الصرف اليدوي"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+ F 53:15406 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:15313 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:15210] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "حفظ الإعدادات"
+ F 53:15409 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,36 @@
+F 64:32791 "90.81 | واجهات بحاجة للتصنيف / فلتر نوع المرتجع" 48,2817 390x891 clip
+ F 64:32792 "iPhone-status-bar(upper)" 24,7 342x34 HIDDEN
+ F 64:32800 "Invoices header" 24,52 342x54 HIDDEN
+ F 64:32806 "Invoice type tabs" 24,118 342x44 HIDDEN
+ F 64:32813 "Returns search" 24,174 342x48 HIDDEN
+ F 64:32822 "Invoice filters" 24,234 342x38 HIDDEN
+ F 64:32839 "Returns summary" 24,284 342x74 HIDDEN
+ F 64:32850 "Scrollable returns" 0,374 390x419 HIDDEN
+ F 64:32931 "Bottom navigation area" 0,801 390x64 HIDDEN
+ F 64:32958 "Android gesture area" 0,863 390x32 HIDDEN
+ F 64:32960 "Modal backdrop" 0,44 390x847 ACT[ON_CLICK>CLOSE] fill=#000000@35
+ F 64:32961 "Bottom sheet" 0,382 390x509 fill=#f7f6f2 rad24/24/0/0
+  R ~ "Drag handle" 174,11 42x4 fill=#c5c1b5 rad2
+  F 64:32963 "Close filter" 24,28 44x44 fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 84,23 282x54 fill=#292c30 ts/Black 25 RC N "نوع المرتجع"
+  F 64:32968 "Apply filter" 24,419 342x52 ACT[ON_CLICK>NODE:NAVIGATE=27:1432] fill=#fcd24f rad14
+   T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "عرض النتائج"
+  F 64:32970 "Option / كل الأنواع" 24,80 342x54 fill=#ffffff rad13
+   T ~ 62,0 266x54 fill=#292c30 ts/Medium 15 RC N "كل الأنواع"
+   E ~ "Radio outline" 15,17 20x20 stroke=#fcd24f/1.5I
+   E ~ "Selected radio" 19,21 12x12 fill=#fcd24f
+  F 64:32974 "Option / مرتجع بيع" 24,144 342x54 fill=#ffffff rad13
+   T ~ 62,0 266x54 fill=#292c30 ts/Medium 15 RC N "مرتجع بيع"
+   E ~ "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+  F 64:32977 "Option / مرتجع شراء" 24,208 342x54 fill=#ffffff rad13
+   T ~ 62,0 266x54 fill=#292c30 ts/Medium 15 RC N "مرتجع شراء"
+   E ~ "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+  F 64:32980 "Option / مرتجع مستقل" 24,272 342x54 fill=#ffffff rad13
+   T ~ 62,0 266x54 fill=#8c5a12 ts/Medium 15 RC N "مرتجع مستقل"
+   E ~ "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+  F 64:32983 "Option / استبدال" 24,336 342x54 fill=#ffffff rad13
+   T ~ 62,0 266x54 fill=#1f6b43 ts/Medium 15 RC N "استبدال"
+   E ~ "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+ F 64:32986 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,26 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/exchange_even_demo.dart';
+
+/// استبدال دون فرق (06.17).
+class ExchangeEvenScreen extends StatelessWidget {
+  const ExchangeEvenScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'استبدال دون فرق',
+    action: FinishFlowButton(
+      'اعتماد الاستبدال',
+      to: '/returns/done',
+      leaving: '/returns',
+    ),
+    children: [
+      RowList(ExchangeEvenDemo.rows, height: 54, gap: 10),
+      const Gap(10),
+      SummaryCard(ExchangeEvenDemo.summary),
+      const Gap(12),
+      InfoNote('يحفظ الاستبدال كمرتجع مرتبط ببيع جديد.', minHeight: 60),
+    ],
+  );
+}

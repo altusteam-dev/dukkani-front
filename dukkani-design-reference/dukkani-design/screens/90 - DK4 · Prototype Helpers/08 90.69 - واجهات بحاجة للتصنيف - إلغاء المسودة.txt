@@ -1,0 +1,26 @@
+F 64:31147 "90.69 | واجهات بحاجة للتصنيف / إلغاء المسودة" 892,971 390x891 clip
+ F 64:31148 "Shared status bar" 24,7 342x34 HIDDEN
+ F 64:31156 "Manual sale header" 24,52 342x44 HIDDEN
+ F 64:31168 "Product search" 24,112 342x52 HIDDEN
+ F 64:31178 "Category filter" 24,180 342x36 HIDDEN
+ T ~ 190,228 176x34 HIDDEN
+ F 64:31188 "Show added products only" 24,230 112x32 HIDDEN
+ F 64:31190 "Scrollable product catalog" 24,270 342x456 HIDDEN
+ F 64:31258 "Fixed invoice summary" 0,736 390x155 HIDDEN
+ F 64:31268 "Shared Android gesture area" 0,863 390x32 HIDDEN
+ F 64:31270 "Modal backdrop" 0,44 390x847 ACT[ON_CLICK>CLOSE] fill=#000000@35
+ F 64:31271 "Bottom sheet" 0,541 390x350 fill=#f7f6f2 rad24/24/0/0
+  F 64:31272 "Drag handle" 174,11 42x4 fill=#e8e3d8 rad2
+  F 64:31273 "Button / close" 24,28 44x44 ACT[ON_CLICK>CLOSE] fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 82,28 284x44 fill=#292c30 ts/Black 24 RC N "إلغاء المسودة"
+  F 64:31278 "Scrollable content" 24,88 342x162 clip
+   F 64:31279 "Content" 0,0 342x162
+    F 54:19309 "Notice" 0,0 342x66 fill=#f9e6e6 rad14
+     T ~ 14,8 314x50 fill=#9e2a2b ts/Regular 13 RC N "سيتم حذف مسودة البيع دون تسجيل أي حركة مالية أو مخزنية."
+    F 54:19311 "Action / العودة إلى الفاتورة" 0,78 342x48 ACT[ON_CLICK>NODE:NAVIGATE=44:5861] fill=#ffffff rad14
+     T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "العودة إلى الفاتورة"
+ F 64:31284 "Action / تأكيد الإلغاء" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=40:4917] fill=#f9e6e6 rad14
+  T ~ 8,0 326x52 fill=#9e2a2b ts/Medium 15 CC N "تأكيد الإلغاء"
+ F 64:31286 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

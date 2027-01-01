@@ -1,0 +1,18 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ProductBatchesDemo {
+  static const rows = [RowData('حليب كامل الدسم', value: '24 قطعة')];
+  static const rows2 = [
+    RowData(
+      'دفعة B-014',
+      subtitle: 'الصلاحية: 20/12/2026',
+      value: '8',
+      to: '/stock/batches/details',
+    ),
+    RowData('دفعة B-015', subtitle: 'الصلاحية: 31/12/2026', value: '12'),
+    RowData('دفعة بلا تاريخ', subtitle: 'الصلاحية غير معروفة', value: '4'),
+  ];
+}

@@ -1,0 +1,23 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PurchasePaymentsDemo {
+  static const rows = [RowData('الفاتورة', value: '#207')];
+  static const summary = SummaryData(
+    'المستحق الحالي',
+    '1,000 ل.س',
+    'الإجمالي: 1,750 ل.س',
+  );
+  static const rows2 = [
+    RowData('الدفعة الأولى', subtitle: '11 ديسمبر · نقد', value: '500 ل.س'),
+    RowData(
+      'تسديد لاحق',
+      subtitle: '11 ديسمبر · شام كاش',
+      value: '250 ل.س',
+      to: '/purchases/payment-details',
+    ),
+  ];
+  static const rows3 = [RowData('إجمالي المدفوع', value: '750 ل.س')];
+}

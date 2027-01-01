@@ -1,0 +1,18 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PurchasesReportDemo {
+  static const summary = SummaryData(
+    'صافي المشتريات',
+    '10,500 ل.س',
+    '7 فواتير شراء',
+  );
+  static const rows = [
+    RowData('إجمالي المشتريات', value: '11,000'),
+    RowData('مرتجعات الشراء', value: '500'),
+    RowData('المدفوع', value: '5,800'),
+    RowData('المستحق', value: '4,700'),
+  ];
+}

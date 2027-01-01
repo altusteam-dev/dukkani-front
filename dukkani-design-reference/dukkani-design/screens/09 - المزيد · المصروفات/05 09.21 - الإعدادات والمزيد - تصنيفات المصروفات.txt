@@ -1,0 +1,50 @@
+F 53:12912 "09.21 | الإعدادات والمزيد / تصنيفات المصروفات" 48,48 390x891 fill=#f7f6f2 clip
+ F 53:12913 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:12921 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تصنيفات المصروفات"
+ F 53:12926 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:12927 "Content" 0,0 342x670
+   F 53:12933 "Option / المحل" 174,0 168x44 fill=#fcd24f rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "المحل"
+   F 53:12935 "Option / شخصية" 0,0 168x44 ACT[ON_CLICK>NODE:NAVIGATE=54:23072] fill=#ffffff rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "شخصية"
+   F 53:12937 "Row / ضرائب مدفوعة" 0,56 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "ضرائب مدفوعة"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:12942 "Row / إيجار" 0,116 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "إيجار"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:12947 "Row / كهرباء وأمبيرات" 0,176 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "كهرباء وأمبيرات"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:12952 "Row / رواتب" 0,236 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "رواتب"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:12957 "Row / نقل" 0,296 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "نقل"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:12962 "Row / صيانة" 0,356 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "صيانة"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:12967 "Row / اتصالات" 0,416 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "اتصالات"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:12972 "Row / تنظيف" 0,476 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "تنظيف"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:12977 "Row / أكياس وتغليف" 0,536 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "أكياس وتغليف"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:12982 "Row / أخرى" 0,596 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "أخرى"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+ F 53:12928 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:12929 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:12987] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "تصنيف جديد"
+ F 53:12931 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

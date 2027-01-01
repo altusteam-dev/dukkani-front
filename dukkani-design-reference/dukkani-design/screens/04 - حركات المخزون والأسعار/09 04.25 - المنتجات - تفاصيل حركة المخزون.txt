@@ -1,0 +1,34 @@
+F 54:20337 "04.25 | المنتجات / تفاصيل حركة المخزون" 470,971 390x891 fill=#f7f6f2 clip
+ F 54:20338 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20346 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:20347 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:20350 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تفاصيل حركة المخزون"
+ F 54:20351 "Scrollable content" 24,116 342x741 clip
+  F 54:20352 "Content" 0,0 342x741
+   F 54:20353 "Summary" 0,0 342x126 fill=#fcd24f rad20
+    T 54:20354 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "فاتورة شراء #207"
+    T 54:20355 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "+30 قطعة"
+    T 54:20356 16,85 310x31 fill=#292c30 ts/Regular 12 RC N ""
+   F 54:20357 "Row / المنتج" 0,138 342x54 fill=#ffffff rad14
+    T 54:20358 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المنتج"
+    T 54:20359 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "حليب"
+   F 54:20360 "Row / الكمية قبل الحركة" 0,202 342x54 fill=#ffffff rad14
+    T 54:20361 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الكمية قبل الحركة"
+    T 54:20362 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "0"
+   F 54:20363 "Row / الكمية بعد الحركة" 0,266 342x54 fill=#ffffff rad14
+    T 54:20364 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الكمية بعد الحركة"
+    T 54:20365 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "30"
+   F 54:20366 "Row / تكلفة الوحدة" 0,330 342x54 fill=#ffffff rad14
+    T 54:20367 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "تكلفة الوحدة"
+    T 54:20368 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "28 ل.س"
+   F 54:20369 "Row / التاريخ" 0,394 342x54 fill=#ffffff rad14
+    T 54:20370 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "التاريخ"
+    T 54:20371 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "11/12/2026"
+   F 54:20372 "Action / عرض الفاتورة المرتبطة" 0,458 342x48 ACT[ON_CLICK>NODE:NAVIGATE=52:9803] fill=#ffffff rad14
+    T 54:20373 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "عرض الفاتورة المرتبطة"
+ F 54:20374 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:20375 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

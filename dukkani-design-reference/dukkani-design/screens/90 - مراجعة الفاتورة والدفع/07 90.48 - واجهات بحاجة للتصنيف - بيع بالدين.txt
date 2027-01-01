@@ -1,0 +1,40 @@
+F 54:18801 "90.48 | واجهات بحاجة للتصنيف / بيع بالدين" 1314,971 390x891 fill=#f7f6f2 clip
+ F 54:18802 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:18810 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "بيع بالدين"
+ F 54:18815 "Scrollable content" 24,116 342x670 clip
+  F 54:18816 "Content" 0,0 342x670
+   F 54:18817 "Summary" 0,0 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "صافي المستحق"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "112 ل.س"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N "فاتورة جديدة"
+   T ~ 0,138 342x28 fill=#292c30 ts/Medium 14 RC N "نوع البيع"
+   F 54:18822 "Action / مدفوع" 233.3,172 108.7x44 ACT[ON_CLICK>NODE:NAVIGATE=54:18595] fill=#ffffff rad14
+    T ~ 8,0 92.7x44 fill=#292c30 ts/Medium 15 CC N "مدفوع"
+   F 54:18824 "Action / جزئي" 116.7,172 108.7x44 ACT[ON_CLICK>NODE:NAVIGATE=54:18846] fill=#ffffff rad14
+    T ~ 8,0 92.7x44 fill=#292c30 ts/Medium 15 CC N "جزئي"
+   F 54:18826 "Action / دين" 0,172 108.7x44 fill=#fcd24f rad14
+    T ~ 8,0 92.7x44 fill=#292c30 ts/Medium 15 CC N "دين"
+   T ~ 0,228 342x34 fill=#292c30 ts/Black 19 RC N "المدين"
+   F 54:18829 "Row / أبو سامر الحلبي" 0,268 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "أبو سامر الحلبي"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "الرصيد السابق"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "8,400 ل.س"
+   F 54:18833 "Action / تغيير المدين" 0,350 342x48 ACT[ON_CLICK>NODE:NAVIGATE=54:18903] fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "تغيير المدين"
+   F 54:18835 "Row / الدين الجديد" 0,410 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الدين الجديد"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "112 ل.س"
+   F 54:18838 "Summary" 0,474 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "رصيد المدين بعد البيع"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "8,512 ل.س"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N ""
+ F 54:18842 "Action / اعتماد الفاتورة" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=64:30528] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد الفاتورة"
+ F 54:18844 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

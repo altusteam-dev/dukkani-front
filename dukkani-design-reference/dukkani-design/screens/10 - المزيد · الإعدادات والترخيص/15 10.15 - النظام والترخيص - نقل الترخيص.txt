@@ -1,0 +1,26 @@
+F 53:15843 "10.15 | النظام والترخيص / نقل الترخيص" 48,1894 390x891 fill=#f7f6f2 clip
+ F 53:15844 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15852 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "نقل الترخيص"
+ F 53:15857 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:15858 "Content" 0,0 342x670
+   F 53:15864 "Information note" 0,0 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "عند تبديل الهاتف أو تعطله، يتولى فريق دكاني التحقق من الملكية وإصدار ترخيص بديل للمحل دون شراء جديد."
+   T ~ 0,98 342x25 fill=#292c30 ts/Medium 14 RC N "رمز طلب الجهاز الجديد"
+   F 53:15867 "Input / رمز طلب الجهاز الجديد" 0,128 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "DK-DEMO-74B9-C02A"
+   F 53:15869 "Row / إنشاء نسخة احتياطية" 0,190 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14818] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "إنشاء نسخة احتياطية"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:15874 "Information note" 0,250 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "تستعاد بيانات المحل على الجهاز البديل بصورة مستقلة عن ملف الترخيص."
+ F 53:15859 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:15860 "Primary action" 24,13 342x52 fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "نسخ رمز الطلب"
+ F 53:15862 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

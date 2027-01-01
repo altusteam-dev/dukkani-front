@@ -1,0 +1,37 @@
+F 54:18351 "90.42 | واجهات بحاجة للتصنيف / مراجعة الفاتورة" 1736,48 390x891 fill=#f7f6f2 clip
+ F 54:18352 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:18360 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "مراجعة الفاتورة"
+ F 54:18365 "Scrollable content" 24,116 342x670 clip
+  F 54:18366 "Content" 0,0 342x670
+   F 54:18367 "Row / حليب كامل الدسم" 0,0 342x72 ACT[ON_CLICK>NODE:OVERLAY=64:30839] fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "2 × 35 ل.س"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "70 ل.س"
+   F 54:18371 "Row / سكر أبيض 1 كغ" 0,82 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "سكر أبيض 1 كغ"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "1 × 42 ل.س"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "42 ل.س"
+   F 54:18375 "Action / إضافة منتجات أخرى" 0,164 342x48 ACT[ON_CLICK>NODE:NAVIGATE=44:5861] fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "إضافة منتجات أخرى"
+   F 54:18377 "Action / إضافة خصم" 0,224 342x48 ACT[ON_CLICK>NODE:NAVIGATE=54:18560] fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "إضافة خصم"
+   F 54:18379 "Row / المجموع قبل الخصم" 0,284 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المجموع قبل الخصم"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "112 ل.س"
+   F 54:18382 "Row / الخصم" 0,348 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الخصم"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "0 ل.س"
+   F 54:18385 "Summary" 0,412 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "صافي المستحق"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "112 ل.س"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N "3 قطع · صنفان"
+ F 54:18389 "Action / متابعة للدفع" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:18595] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "متابعة للدفع"
+ F 54:18391 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,56 @@
+F 46:6771 "02.05 | مسح الباركود / البحث بالباركود" 470,48 390x891 fill=#303332 clip
+ F 46:6772 "Camera / Product lookup" 0,0 390x891 fill=#343736 clip
+  R 46:6773 "Shelf 0" 0,275 390x8 fill=#171918
+  R 46:6774 "Product preview" 12,130 78x145 fill=#777569@28 rad8
+  R 46:6775 "Product label" 22,168 58x65 fill=#d5d0bf@13 rad4
+  R 46:6776 "Product preview" 106,130 78x145 fill=#676d62@28 rad8
+  R 46:6777 "Product label" 116,168 58x65 fill=#d5d0bf@13 rad4
+  R 46:6778 "Product preview" 200,130 78x145 fill=#81765b@28 rad8
+  R 46:6779 "Product label" 210,168 58x65 fill=#d5d0bf@13 rad4
+  R 46:6780 "Product preview" 294,130 78x145 fill=#5f676a@28 rad8
+  R 46:6781 "Product label" 304,168 58x65 fill=#d5d0bf@13 rad4
+  R 46:6782 "Shelf 1" 0,455 390x8 fill=#171918
+  R 46:6783 "Product preview" 12,310 78x145 fill=#676d62@28 rad8
+  R 46:6784 "Product label" 22,348 58x65 fill=#d5d0bf@13 rad4
+  R 46:6785 "Product preview" 106,310 78x145 fill=#81765b@28 rad8
+  R 46:6786 "Product label" 116,348 58x65 fill=#d5d0bf@13 rad4
+  R 46:6787 "Product preview" 200,310 78x145 fill=#5f676a@28 rad8
+  R 46:6788 "Product label" 210,348 58x65 fill=#d5d0bf@13 rad4
+  R 46:6789 "Product preview" 294,310 78x145 fill=#777569@28 rad8
+  R 46:6790 "Product label" 304,348 58x65 fill=#d5d0bf@13 rad4
+  R 46:6791 "Shelf 2" 0,635 390x8 fill=#171918
+  R 46:6792 "Product preview" 12,490 78x145 fill=#81765b@28 rad8
+  R 46:6793 "Product label" 22,528 58x65 fill=#d5d0bf@13 rad4
+  R 46:6794 "Product preview" 106,490 78x145 fill=#5f676a@28 rad8
+  R 46:6795 "Product label" 116,528 58x65 fill=#d5d0bf@13 rad4
+  R 46:6796 "Product preview" 200,490 78x145 fill=#777569@28 rad8
+  R 46:6797 "Product label" 210,528 58x65 fill=#d5d0bf@13 rad4
+  R 46:6798 "Product preview" 294,490 78x145 fill=#676d62@28 rad8
+  R 46:6799 "Product label" 304,528 58x65 fill=#d5d0bf@13 rad4
+  R 46:6800 "Camera dimming overlay" 0,0 390x891 fill=#000000@20
+ F 46:6801 "Product scanner header" 24,52 342x44
+  F 46:6802 "Flashlight / Off" 0,0 88x44 fill=#292c30 rad14
+   F 46:6803 "flash" 11,11 22x22 ICON=ztnjmb
+   T 46:6806 35,0 43x44 fill=#ffffff ts/Regular 12 CC N "فلاش"
+  F 46:6807 "Back to products" 298,0 44x44 fill=#292c30 rad14
+   F 46:6808 "back" 11,11 22x22 ACT[ON_CLICK>BACK] ICON=18jyon
+  T 46:6811 96,0 194x44 fill=#ffffff ts/Black 17 CC N "البحث بالباركود"
+ F 46:6812 "Barcode viewfinder" 48,320 294x167
+  F 46:6813 "Scan frame corners" 0,0 294x167 clip
+   G 46:6814 "Group" 2,2 290x163
+    V 46:6815 "Vector" 0,0 35x35 ICON=1ngxedy
+    V 46:6816 "Vector" 255,0 35x35 ICON=1w4adb6
+    V 46:6817 "Vector" 0,128 35x35 ICON=1pixr5u
+    V 46:6818 "Vector" 255,128 35x35 ICON=1svtu2e
+  R 46:6819 "Scanning laser" 12,83 270x2 fill=#fcd24f rad1
+ T 46:6820 24,497 342x40 fill=#ffffff ts/Regular 14 CC N "وجّه الكاميرا نحو باركود المنتج"
+ F 46:6821 "Open manual barcode entry" 24,801 342x52 fill=#f7f6f2 rad14
+  T 46:6822 30,0 282x52 fill=#292c30 ts/Bold 15 CC N "إدخال الباركود يدوياً"
+  F 46:6823 "Icon / keyboard" 308,16 20x20 ICON=v7us3e
+ F 46:6827 "Status bar background" 0,0 390x44 fill=#f7f6f2
+  F 46:6828 "Shared status bar" 24,7 342x34 clip
+   I 46:6829 "Notch" 0,0 342x30
+   F 46:6830 "Status Icons" 273,11 69x14 ICON=18vc56q
+   I 46:6834 "Indicator" 265,8 6x6
+   I 46:6835 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ R 46:6836 "Android gesture handle" 141,877 108x4 fill=#ffffff rad2

@@ -1,0 +1,23 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../demo/return_items_demo.dart';
+import '../widgets/return_item_card.dart';
+import '../widgets/return_items_page.dart';
+
+/// تحديد البنود (06.11).
+class PurchaseReturnItemsScreen extends StatelessWidget {
+  const PurchaseReturnItemsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => ReturnItemsPage(
+    demoPurchaseReturnItems,
+    nextTo: '/returns/purchase/settle',
+    card: ReturnItemCard(
+      name: demoPurchaseReturnItems.name,
+      detail: demoPurchaseReturnItems.detail,
+      quantity: demoPurchaseReturnItems.quantity,
+      quantityLabel: 'الكمية المرتجعة',
+      note: 'تُخصم الكمية من المخزون عند الاعتماد.',
+    ),
+  );
+}

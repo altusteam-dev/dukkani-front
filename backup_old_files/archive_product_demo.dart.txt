@@ -1,0 +1,11 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ArchiveProductDemo {
+  static const rows = [
+    RowData('سكر أبيض 1 كغ', value: '0 قطعة'),
+    RowData('العمليات المرتبطة', value: 'موجودة'),
+  ];
+}

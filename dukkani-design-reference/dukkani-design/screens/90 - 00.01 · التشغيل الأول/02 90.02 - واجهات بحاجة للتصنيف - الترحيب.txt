@@ -1,0 +1,23 @@
+F 56:25893 "90.02 | واجهات بحاجة للتصنيف / الترحيب" 1314,48 390x891 fill=#f7f6f2 clip
+ F 56:25894 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:25902 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ T ~ 24,62 342x60.8 fill=#292c30 ts/Bold 38 CC N "دكّـانيـ"
+ F 56:25905 "Welcome" 24,150 342x245 fill=#fcd24f rad24
+  F 56:25906 "Icon / store" 94,42 154x154 clip
+   V ~ "Vector" 19.3,19.3 115.5x121.9 stroke=#292c30/10.9C
+ T ~ 24,415 342x58 fill=#292c30 ts/Black 30 RC N "أهلاً بك في دكاني"
+ T ~ 24,480 342x68 fill=#77766f ts/Regular 16 RC N "مبيعاتك ومنتجاتك وحسابات محلك بمكان واحد."
+ F 56:25910 "Local storage information" 24,565 342x106 fill=#e8e3d8 rad18
+  T ~ 14,8 314x40 fill=#292c30 ts/Black 19 RC N "بياناتك محفوظة على جهازك"
+  T ~ 14,51 314x42 fill=#292c30 ts/Regular 13 RC N "دون حساب أو اتصال دائم بالإنترنت."
+ F 56:25913 "Action area" 0,730 390x133 fill=#f7f6f2
+ F 56:25914 "Action / إنشاء محل جديد" 24,743 342x52 ACT[ON_CLICK>NODE:NAVIGATE=56:25918] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "إنشاء محل جديد"
+ F 56:25916 "Action / استعادة نسخة سابقة" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=56:26296] fill=#ffffff rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "استعادة نسخة سابقة"
+ T ~ 24,680 342x44 ACT[ON_CLICK>NODE:NAVIGATE=64:30714] fill=#292c30 ts/Medium 14 CC N "لديك ترخيص؟ فعّل التطبيق"

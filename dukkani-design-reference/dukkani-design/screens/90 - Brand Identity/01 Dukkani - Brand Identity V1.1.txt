@@ -1,0 +1,178 @@
+F 38:4739 "Dukkani / Brand Identity V1.1" 48,48 1440x2720 fill=#f7f6f2
+ T ~ 48,36 222x20 fill=#292c30 ts/Bold 16 LT WH "DUKKANI  /  BRAND SYSTEM"
+ T ~ 48,66 488x53 fill=#292c30 ts/Bold 42 LT WH "Visual identity reference"
+ T ~ 48,123 436x23 fill=#292c30 ts/Regular 18 LT WH "Wordmark system  •  POS & retail management  •  v1.1"
+ F 38:4743 "Primary brand signature" 48,168 1344x240 fill=#fcd24f rad20
+  C 38:4744 "Logo / Primary / Arabic" 500.5,27.5 343x185
+   T ~ 0,0 343x185 fill=#292c30 ts/Bold 148 LT WH "دكّـانيـ"
+ T ~ 48,445 17x19 fill=#292c30 ts/Bold 15 LT WH "01"
+ T ~ 93,440 159x34 fill=#292c30 ts/Bold 27 LT WH "Logo system"
+ T ~ 1209,448 183x19 fill=#292c30 ts/Regular 15 LT WH "Arabic / English / Bilingual"
+ F 38:4749 "Arabic / Primary" 48,486 321x232 fill=#ffffff rad16
+  T ~ 20,16 120x19 fill=#292c30 ts/Bold 15 LT WH "Arabic / Primary"
+  C 38:4751 "Logo / Arabic / Primary" 28,62.5 265x143
+   T ~ 0,0 265x143 fill=#292c30 ts/Bold 114.2 LT WH "دكّـانيـ"
+ F 38:4753 "English" 389,486 321x232 fill=#ffffff rad16
+  T ~ 20,16 53x19 fill=#292c30 ts/Bold 15 LT WH "English"
+  C 38:4755 "Logo / English" 28,92 265x84
+   T ~ 0,0 265x84 fill=#292c30 ts/Bold 66.9 LT WH "Dukkani"
+ F 38:4757 "Horizontal / Bilingual" 730,486 321x232 fill=#ffffff rad16
+  T ~ 20,16 153x19 fill=#292c30 ts/Bold 15 LT WH "Horizontal / Bilingual"
+  C 38:4759 "Logo / Horizontal / Bilingual" 27.9,102 265.3x64
+   T ~ 146.3,0 119x64 fill=#292c30 ts/Bold 51.2 LT WH "دكّـانيـ"
+   T ~ 0,11 134x42 fill=#292c30 ts/Bold 33.8 LT WH "Dukkani"
+ F 38:4762 "Vertical / Bilingual" 1071,486 321x232 fill=#ffffff rad16
+  T ~ 20,16 134x19 fill=#292c30 ts/Bold 15 LT WH "Vertical / Bilingual"
+  C 38:4764 "Logo / Vertical / Bilingual" 72.5,61.2 176x145.7
+   T ~ 10.5,0 155x84 fill=#292c30 ts/Bold 67 LT WH "دكّـانيـ"
+   T ~ 0,90.7 176x55 fill=#292c30 ts/Bold 44.2 LT WH "Dukkani"
+ T ~ 48,761 20x19 fill=#292c30 ts/Bold 15 LT WH "02"
+ T ~ 93,756 165x34 fill=#292c30 ts/Bold 27 LT WH "Color palette"
+ T ~ 1319,764 73x19 fill=#292c30 ts/Regular 15 LT WH "HEX / RGB"
+ F 38:4770 "Primary yellow" 48,802 207.3x148 fill=#ffffff rad12
+  R ~ "Rectangle" 0,0 207.3x78 fill=#fcd24f stroke=#dcd9d2/1I rad12
+  T ~ 12,86 108x19 fill=#292c30 ts/Bold 15 LT WH "Primary yellow"
+  T ~ 12,108 61x18 fill=#292c30 ts/Regular 14 LT WH "#FCD24F"
+  T ~ 12,128 78x15 fill=#292c30 ts/Regular 12 LT WH "252 / 210 / 79"
+ F 38:4775 "Charcoal" 275.3,802 207.3x148 fill=#ffffff rad12
+  R ~ "Rectangle" 0,0 207.3x78 fill=#292c30 stroke=#dcd9d2/1I rad12
+  T ~ 12,86 63x19 fill=#292c30 ts/Bold 15 LT WH "Charcoal"
+  T ~ 12,108 62x18 fill=#292c30 ts/Regular 14 LT WH "#292C30"
+  T ~ 12,128 64x15 fill=#292c30 ts/Regular 12 LT WH "41 / 44 / 48"
+ F 38:4780 "Off white" 502.7,802 207.3x148 fill=#ffffff rad12
+  R ~ "Rectangle" 0,0 207.3x78 fill=#f7f6f2 stroke=#dcd9d2/1I rad12
+  T ~ 12,86 66x19 fill=#292c30 ts/Bold 15 LT WH "Off white"
+  T ~ 12,108 59x18 fill=#292c30 ts/Regular 14 LT WH "#F7F6F2"
+  T ~ 12,128 87x15 fill=#292c30 ts/Regular 12 LT WH "247 / 246 / 242"
+ F 38:4785 "Warm beige" 730,802 207.3x148 fill=#ffffff rad12
+  R ~ "Rectangle" 0,0 207.3x78 fill=#e8e3d8 stroke=#dcd9d2/1I rad12
+  T ~ 12,86 86x19 fill=#292c30 ts/Bold 15 LT WH "Warm beige"
+  T ~ 12,108 63x18 fill=#292c30 ts/Regular 14 LT WH "#E8E3D8"
+  T ~ 12,128 84x15 fill=#292c30 ts/Regular 12 LT WH "232 / 227 / 216"
+ F 38:4790 "Muted gold" 957.3,802 207.3x148 fill=#ffffff rad12
+  R ~ "Rectangle" 0,0 207.3x78 fill=#d9b65d stroke=#dcd9d2/1I rad12
+  T ~ 12,86 80x19 fill=#292c30 ts/Bold 15 LT WH "Muted gold"
+  T ~ 12,108 65x18 fill=#292c30 ts/Regular 14 LT WH "#D9B65D"
+  T ~ 12,128 75x15 fill=#292c30 ts/Regular 12 LT WH "217 / 182 / 93"
+ F 38:4795 "Pure white" 1184.7,802 207.3x148 fill=#ffffff rad12
+  R ~ "Rectangle" 0,0 207.3x78 fill=#ffffff stroke=#dcd9d2/1I rad12
+  T ~ 12,86 78x19 fill=#292c30 ts/Bold 15 LT WH "Pure white"
+  T ~ 12,108 60x18 fill=#292c30 ts/Regular 14 LT WH "#FFFFFF"
+  T ~ 12,128 87x15 fill=#292c30 ts/Regular 12 LT WH "255 / 255 / 255"
+ T ~ 48,989 20x19 fill=#292c30 ts/Bold 15 LT WH "03"
+ T ~ 93,984 197x34 fill=#292c30 ts/Bold 27 LT WH "Logo colorways"
+ T ~ 1146,992 246x19 fill=#292c30 ts/Regular 15 LT WH "Primary / Secondary / Monochrome"
+ F 38:4803 "Primary" 48,1030 321x162 fill=#fcd24f rad16
+  T ~ 20,16 58x19 fill=#292c30 ts/Bold 15 LT WH "Primary"
+  C 38:4805 "Logo / Color / Primary" 68,46 185x100
+   T ~ 0,0 185x100 fill=#292c30 ts/Bold 80 LT WH "دكّـانيـ"
+ F 38:4807 "Reverse dark" 389,1030 321x162 fill=#292c30 rad16
+  T ~ 20,16 94x19 fill=#fcd24f ts/Bold 15 LT WH "Reverse dark"
+  C 38:4809 "Logo / Color / Reverse dark" 68,46 185x100
+   T ~ 0,0 185x100 fill=#fcd24f ts/Bold 80 LT WH "دكّـانيـ"
+ F 38:4811 "Paper" 730,1030 321x162 fill=#f7f6f2 rad16
+  T ~ 20,16 43x19 fill=#292c30 ts/Bold 15 LT WH "Paper"
+  C 38:4813 "Logo / Color / Paper" 68,46 185x100
+   T ~ 0,0 185x100 fill=#292c30 ts/Bold 80 LT WH "دكّـانيـ"
+ F 38:4815 "Beige" 1071,1030 321x162 fill=#e8e3d8 rad16
+  T ~ 20,16 40x19 fill=#292c30 ts/Bold 15 LT WH "Beige"
+  C 38:4817 "Logo / Color / Beige" 68,46 185x100
+   T ~ 0,0 185x100 fill=#292c30 ts/Bold 80 LT WH "دكّـانيـ"
+ F 38:4819 "Gold" 48,1212 321x162 fill=#d9b65d rad16
+  T ~ 20,16 33x19 fill=#292c30 ts/Bold 15 LT WH "Gold"
+  C 38:4821 "Logo / Color / Gold" 68,46 185x100
+   T ~ 0,0 185x100 fill=#292c30 ts/Bold 80 LT WH "دكّـانيـ"
+ F 38:4823 "White" 389,1212 321x162 fill=#ffffff rad16
+  T ~ 20,16 42x19 fill=#292c30 ts/Bold 15 LT WH "White"
+  C 38:4825 "Logo / Color / White" 68,46 185x100
+   T ~ 0,0 185x100 fill=#292c30 ts/Bold 80 LT WH "دكّـانيـ"
+ F 38:4827 "Monochrome" 730,1212 321x162 fill=#ffffff rad16
+  T ~ 20,16 94x19 fill=#000000 ts/Bold 15 LT WH "Monochrome"
+  C 38:4829 "Logo / Color / Monochrome" 68,46 185x100
+   T ~ 0,0 185x100 fill=#000000 ts/Bold 80 LT WH "دكّـانيـ"
+ F 38:4831 "Reverse mono" 1071,1212 321x162 fill=#000000 rad16
+  T ~ 20,16 101x19 fill=#ffffff ts/Bold 15 LT WH "Reverse mono"
+  C 38:4833 "Logo / Color / Reverse mono" 68,46 185x100
+   T ~ 0,0 185x100 fill=#ffffff ts/Bold 80 LT WH "دكّـانيـ"
+ T ~ 48,1415 21x19 fill=#292c30 ts/Bold 15 LT WH "04"
+ T ~ 93,1410 357x34 fill=#292c30 ts/Bold 27 LT WH "Clear space & minimum size"
+ T ~ 1247,1418 145x19 fill=#292c30 ts/Regular 15 LT WH "Logo protection rules"
+ F 38:4838 "Clear space / X = 1/4 wordmark height" 48,1456 662x252 fill=#ffffff rad16
+  T ~ 20,16 274x19 fill=#292c30 ts/Bold 15 LT WH "Clear space / X = 1/4 wordmark height"
+  F 38:4840 "Clear space sample" 238.5,87 185x100
+   T ~ 0,0 185x100 fill=#292c30 ts/Bold 80 LT WH "دكّـانيـ"
+  R ~ "Rectangle" 213.5,62 235x150 stroke=#a9a9a9/1Idash5,5
+  R ~ "Rectangle" 238.5,87 185x100 stroke=#d9b65d/1I
+  T ~ 199.5,62 10x18 fill=#292c30 ts/Bold 14 LT WH "X"
+  T ~ 20,220 338x18 fill=#292c30 ts/Regular 14 LT WH "Keep the wordmark free from surrounding elements."
+ F 38:4846 "Minimum digital width / test samples" 730,1456 662x252 fill=#ffffff rad16
+  T ~ 20,16 266x19 fill=#292c30 ts/Bold 15 LT WH "Minimum digital width / test samples"
+  F 38:4848 "Test / 160px" 4,79 160x86
+   T ~ 0,0 160x86 fill=#292c30 ts/Bold 69 LT WH "دكّـانيـ"
+  T ~ 63,192 42x18 fill=#292c30 ts/Regular 14 LT WH "160 px"
+  F 38:4851 "Test / 120px" 188.7,89.5 120x65
+   T ~ 0,0 120x65 fill=#292c30 ts/Bold 51.7 LT WH "دكّـانيـ"
+  T ~ 227.7,192 42x18 fill=#292c30 ts/Regular 14 LT WH "120 px"
+  F 38:4854 "Test / 96px" 365.3,96 96x52
+   T ~ 0,0 96x52 fill=#292c30 ts/Bold 41.4 LT WH "دكّـانيـ"
+  T ~ 394.8,192 37x18 fill=#292c30 ts/Regular 14 LT WH "96 px"
+  F 38:4857 "Test / 64px" 546,105 64x34
+   T ~ 0,0 64x34 fill=#292c30 ts/Bold 27.6 LT WH "دكّـانيـ"
+  T ~ 560,192 36x18 fill=#292c30 ts/Regular 14 LT WH "64 px"
+  T ~ 20,220 305x18 fill=#292c30 ts/Regular 14 LT WH "96 px suggested minimum; verify at actual size."
+ T ~ 48,1745 20x19 fill=#292c30 ts/Bold 15 LT WH "05"
+ T ~ 93,1740 113x34 fill=#292c30 ts/Bold 27 LT WH "App icon"
+ T ~ 1202,1748 190x19 fill=#292c30 ts/Regular 15 LT WH "Typographic wordmark only"
+ F 38:4864 "Primary / Icon" 48,1786 321x240 fill=#ffffff rad16
+  T ~ 20,16 103x19 fill=#292c30 ts/Bold 15 LT WH "Primary / Icon"
+  F 38:4866 "App icon / Primary" 84.5,52 152x152 fill=#fcd24f rad32
+   F 38:4867 "Icon / Primary" 14,42.5 124x67
+    T ~ 9.5,5.5 105x56 fill=#292c30 ts/Bold 45 LT WH "دكّـانيـ"
+  T ~ 20,215 95x16 fill=#292c30 ts/Regular 13 LT WH "512 × 512 export"
+ F 38:4870 "Reverse dark / Icon" 389,1786 321x240 fill=#ffffff rad16
+  T ~ 20,16 139x19 fill=#292c30 ts/Bold 15 LT WH "Reverse dark / Icon"
+  F 38:4872 "App icon / Reverse dark" 84.5,52 152x152 fill=#292c30 rad32
+   F 38:4873 "Icon / Reverse dark" 14,42.5 124x67
+    T ~ 9.5,5.5 105x56 fill=#fcd24f ts/Bold 45 LT WH "دكّـانيـ"
+  T ~ 20,215 95x16 fill=#292c30 ts/Regular 13 LT WH "512 × 512 export"
+ F 38:4876 "Paper / Icon" 730,1786 321x240 fill=#ffffff rad16
+  T ~ 20,16 87x19 fill=#292c30 ts/Bold 15 LT WH "Paper / Icon"
+  F 38:4878 "App icon / Paper" 84.5,52 152x152 fill=#f7f6f2 rad32
+   F 38:4879 "Icon / Paper" 14,42.5 124x67
+    T ~ 9.5,5.5 105x56 fill=#292c30 ts/Bold 45 LT WH "دكّـانيـ"
+  T ~ 20,215 95x16 fill=#292c30 ts/Regular 13 LT WH "512 × 512 export"
+ F 38:4882 "Beige / Icon" 1071,1786 321x240 fill=#ffffff rad16
+  T ~ 20,16 85x19 fill=#292c30 ts/Bold 15 LT WH "Beige / Icon"
+  F 38:4884 "App icon / Beige" 84.5,52 152x152 fill=#e8e3d8 rad32
+   F 38:4885 "Icon / Beige" 14,42.5 124x67
+    T ~ 9.5,5.5 105x56 fill=#292c30 ts/Bold 45 LT WH "دكّـانيـ"
+  T ~ 20,215 95x16 fill=#292c30 ts/Regular 13 LT WH "512 × 512 export"
+ T ~ 48,2065 21x19 fill=#292c30 ts/Bold 15 LT WH "06"
+ T ~ 93,2060 151x34 fill=#292c30 ts/Bold 27 LT WH "Typography"
+ T ~ 1282,2068 110x19 fill=#292c30 ts/Regular 15 LT WH "Thmanyah Sans"
+ F 38:4891 "Wordmark / thmanyah sans / Bold" 48,2106 662x240 fill=#ffffff rad16
+  T ~ 20,16 246x19 fill=#292c30 ts/Bold 15 LT WH "Wordmark / thmanyah sans / Bold"
+  F 38:4893 "Editable wordmark specimen" 205,59 252x136
+   T ~ 0,0 252x136 fill=#292c30 ts/Bold 108.8 LT WH "دكّـانيـ"
+  T ~ 20,207 119x20 fill=#292c30 ts/Regular 16 LT WH "دكّـانيـ  /  Dukkani"
+ F 38:4896 "Interface / thmanyah sans / Regular" 730,2106 662x240 fill=#ffffff rad16
+  T ~ 20,16 257x19 fill=#292c30 ts/Bold 15 LT WH "Interface / thmanyah sans / Regular"
+  T ~ 24,64 329x40 fill=#292c30 ts/Bold 32 LT WH "إدارة المبيعات بكل بساطة"
+  T ~ 24,124 240x26 fill=#292c30 ts/Regular 21 LT WH "بيع جديد • الفواتير • المنتجات"
+  T ~ 24,174 242x25 fill=#292c30 ts/Regular 20 LT WH "Sales / Invoices / Products"
+ T ~ 48,2385 19x19 fill=#292c30 ts/Bold 15 LT WH "07"
+ T ~ 93,2380 199x34 fill=#292c30 ts/Bold 27 LT WH "Incorrect usage"
+ T ~ 1119,2388 273x19 fill=#292c30 ts/Regular 15 LT WH "Keep form, color and spacing consistent"
+ F 38:4904 "Avoid low contrast" 48,2426 434.7x200 fill=#e8e3d8 rad16
+  T ~ 20,16 133x19 fill=#292c30 ts/Bold 15 LT WH "Avoid low contrast"
+  F 38:4906 "Incorrect / Avoid low contrast" 106.3,53 222x120
+   T ~ 0,0 222x120 fill=#d9b65d ts/Bold 96 LT WH "دكّـانيـ"
+ F 38:4908 "Avoid off-palette colors" 502.7,2426 434.7x200 fill=#ffffff rad16
+  T ~ 20,16 167x19 fill=#292c30 ts/Bold 15 LT WH "Avoid off-palette colors"
+  F 38:4910 "Incorrect / Avoid off-palette colors" 106.3,53 222x120
+   T ~ 0,0 222x120 fill=#a32dd1 ts/Bold 96 LT WH "دكّـانيـ"
+ F 38:4912 "Avoid touching edges" 957.3,2426 434.7x200 fill=#fcd24f rad16
+  T ~ 20,16 153x19 fill=#292c30 ts/Bold 15 LT WH "Avoid touching edges"
+  F 38:4914 "Incorrect / Avoid touching edges" 210.7,78 222x120
+   T ~ 0,0 222x120 fill=#292c30 ts/Bold 96 LT WH "دكّـانيـ"
+ T ~ 48,2660 346x19 fill=#292c30 ts/Bold 15 LT WH "DUKKANI  /  BRAND GUIDELINES  /  VERSION 1.1"

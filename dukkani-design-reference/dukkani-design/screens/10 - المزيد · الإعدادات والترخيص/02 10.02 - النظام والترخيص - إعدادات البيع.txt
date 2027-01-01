@@ -1,0 +1,48 @@
+F 53:15296 "10.02 | النظام والترخيص / إعدادات البيع" 1314,48 390x891 fill=#f7f6f2 clip
+ F 53:15297 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15305 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "إعدادات البيع"
+ F 53:15310 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:15311 "Content" 0,0 342x670
+   F 53:15317 "Setting / البيع بالدين" 0,0 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "البيع بالدين"
+    F 53:15319 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   F 53:15321 "Setting / البيع بالدين الجزئي" 0,62 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "البيع بالدين الجزئي"
+    F 53:15323 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   F 53:15325 "Setting / تعديل سعر البند" 0,124 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "تعديل سعر البند"
+    F 53:15327 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   F 53:15329 "Setting / السماح بالخصومات" 0,186 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "السماح بالخصومات"
+    F 53:15331 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   T ~ 0,248 342x34 fill=#292c30 ts/Bold 19 RC N "وسائل الدفع"
+   F 53:15334 "Setting / الدفع النقدي" 0,288 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "الدفع النقدي"
+    F 53:15336 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   F 53:15338 "Setting / شام كاش" 0,350 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "شام كاش"
+    F 53:15340 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   T ~ 0,412 342x34 fill=#292c30 ts/Bold 19 RC N "المقبوض والباقي"
+   F 53:15343 "Setting / إتاحة تسجيل إكرامية" 0,452 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "إتاحة تسجيل إكرامية"
+    F 53:15345 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   F 53:15347 "Information note" 0,514 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "يعاد الباقي بنفس العملة المدفوعة. تسجل الإكرامية بصورة مستقلة عن المبيعات."
+ F 53:15312 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:15313 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:15210] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "حفظ الإعدادات"
+ F 53:15315 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

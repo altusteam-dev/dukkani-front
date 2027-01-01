@@ -1,0 +1,22 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/categories_report_demo.dart';
+
+/// إحصاءات التصنيفات (08.16).
+class CategoriesReportScreen extends StatelessWidget {
+  const CategoriesReportScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'إحصاءات التصنيفات',
+    action: AppButton('تصدير التقرير', to: '/reports/export'),
+    children: [
+      PeriodField('يوم العمل الحالي', to: '/reports/period'),
+      const Gap(12),
+      BarChartCard('صافي المبيعات حسب التصنيف', CategoriesReportDemo.chart),
+      const Gap(12),
+      RowList(CategoriesReportDemo.rows),
+    ],
+  );
+}

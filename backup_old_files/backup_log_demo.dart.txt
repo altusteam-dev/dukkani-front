@@ -1,0 +1,23 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class BackupLogDemo {
+  static const rows = [
+    RowData(
+      '11 ديسمبر · 03:00',
+      subtitle: 'تلقائي · ناجح',
+      value: '8.4 MB',
+      to: '/backup/details',
+    ),
+    RowData('10 ديسمبر · 03:00', subtitle: 'تلقائي · ناجح', value: '8.2 MB'),
+    RowData('9 ديسمبر · 18:30', subtitle: 'يدوي · ناجح', value: '8.1 MB'),
+    RowData(
+      '9 ديسمبر · 03:00',
+      subtitle: 'فشل النسخ',
+      value: 'فشل',
+      tone: Tone.critical,
+    ),
+  ];
+}

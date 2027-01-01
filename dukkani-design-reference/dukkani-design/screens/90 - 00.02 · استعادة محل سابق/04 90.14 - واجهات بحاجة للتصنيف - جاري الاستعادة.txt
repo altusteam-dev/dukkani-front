@@ -1,0 +1,28 @@
+F 56:26397 "90.14 | واجهات بحاجة للتصنيف / جاري الاستعادة" 470,48 390x891 ACT[AFTER_TIMEOUT>NODE:NAVIGATE=56:26429] fill=#f7f6f2 clip
+ F 56:26398 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:26406 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:26408 "Illustration" 141,140 108x108 fill=#fcecc0 rad28
+  F 56:26409 "Icon / refresh" 27,27 54x54 ICON=j7cfxc
+ T ~ 24,263 342x48 fill=#292c30 ts/Black 24 CC N "جاري استعادة البيانات"
+ T ~ 32,317 326x94 fill=#77766f ts/Regular 14 CC N "لا تغلق التطبيق حتى اكتمال الاستعادة."
+ F 56:26413 "Progress" 24,440 342x10 fill=#e8e3d8 rad5
+  F 56:26414 "60%" 0,0 205x10 fill=#fcd24f rad5
+ F 56:26415 "Scrollable form" 24,480 342x370 clip
+  F 56:26416 "Content" 0,0 342x370
+   F 56:26417 "Row / التحقق" 0,0 342x58 fill=#ffffff rad14
+    T ~ 136,0 192x58 fill=#292c30 ts/Medium 14 RC N "التحقق"
+    T ~ 12,0 116x58 fill=#292c30 ts/Medium 14 LC N "تم"
+   F 56:26420 "Row / حفظ الحالة السابقة" 0,66 342x58 fill=#ffffff rad14
+    T ~ 136,0 192x58 fill=#292c30 ts/Medium 14 RC N "حفظ الحالة السابقة"
+    T ~ 12,0 116x58 fill=#292c30 ts/Medium 14 LC N "تم"
+   F 56:26423 "Row / استعادة البيانات" 0,132 342x58 fill=#ffffff rad14
+    T ~ 136,0 192x58 fill=#292c30 ts/Medium 14 RC N "استعادة البيانات"
+    T ~ 12,0 116x58 fill=#292c30 ts/Medium 14 LC N "جارٍ"
+   F 56:26426 "Row / التحقق النهائي" 0,198 342x58 fill=#ffffff rad14
+    T ~ 136,0 192x58 fill=#292c30 ts/Medium 14 RC N "التحقق النهائي"
+    T ~ 12,0 116x58 fill=#292c30 ts/Medium 14 LC N "بانتظار"

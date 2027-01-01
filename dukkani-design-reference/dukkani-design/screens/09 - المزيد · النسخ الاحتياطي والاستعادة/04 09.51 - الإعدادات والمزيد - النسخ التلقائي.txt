@@ -1,0 +1,32 @@
+F 53:14943 "09.51 | الإعدادات والمزيد / النسخ التلقائي" 470,48 390x891 fill=#f7f6f2 clip
+ F 53:14944 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:14952 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "النسخ التلقائي"
+ F 53:14957 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:14958 "Content" 0,0 342x670
+   F 53:14964 "Setting / تفعيل النسخ التلقائي" 0,0 342x54 fill=#ffffff rad14
+    T ~ 76,0 252x54 fill=#292c30 ts/Medium 14 RC N "تفعيل النسخ التلقائي"
+    F 53:14966 "Switch track" 12,14 46x26 fill=#fcd24f rad13
+     E ~ "Switch thumb" 23,3 20x20 fill=#ffffff
+   T ~ 0,62 342x25 fill=#292c30 ts/Medium 14 RC N "الدورية"
+   F 53:14969 "Input / الدورية" 0,92 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 14,15 20x20 ICON=13bls95
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "يومياً"
+   T ~ 0,154 342x25 fill=#292c30 ts/Medium 14 RC N "الوقت المفضل"
+   F 53:14975 "Input / الوقت المفضل" 0,184 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "03:00"
+   F 53:14977 "Row / النسخ التلقائية المحفوظة" 0,246 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "النسخ التلقائية المحفوظة"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "7"
+   F 53:14980 "Information note" 0,306 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "ينفذ النسخ التلقائي وفق قيود نظام Android، وقد يختلف وقت التنفيذ الفعلي."
+ F 53:14959 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:14960 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14761] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "حفظ الإعدادات"
+ F 53:14962 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,13 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class SaleCorrectionReviewDemo {
+  static const rows = [
+    RowData('الإجمالي السابق', value: '450 ل.س'),
+    RowData('الإجمالي المصحح', value: '390 ل.س'),
+    RowData('فرق المقبوض', value: '−60 ل.س'),
+    RowData('فرق المخزون', value: '+1 قطعة'),
+  ];
+}

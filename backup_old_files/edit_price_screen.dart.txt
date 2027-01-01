@@ -1,0 +1,32 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/edit_price_demo.dart';
+
+/// تعديل سعر المنتج (04.26).
+class EditPriceScreen extends StatelessWidget {
+  const EditPriceScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'تعديل سعر المنتج',
+    action: AppButton('مراجعة السعر', to: '/stock/price-review'),
+    children: [
+      RowList(EditPriceDemo.rows, height: 54, gap: 10),
+      const Gap(10),
+      FieldLabel('أساس السعر', line: 28),
+      const Gap(6),
+      ChoiceGroup([Choice('ليرة ثابتة'), Choice('مرتبط بالدولار')], gap: 8),
+      const Gap(12),
+      AppField(
+        label: 'سعر البيع الجديد',
+        value: EditPriceDemo.newPrice,
+        number: true,
+      ),
+      const Gap(12),
+      RowList(EditPriceDemo.rows2, height: 54, gap: 10),
+      const Gap(10),
+      AppField(label: 'ملاحظات', hint: 'أدخل القيمة', height: 82),
+    ],
+  );
+}

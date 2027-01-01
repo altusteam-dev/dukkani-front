@@ -1,0 +1,2 @@
+C 59:29198 "Dukkani / Notice" 828,1590 342x74 fill=#f7efe0 rad14
+ T ~ 12,0 318x74 fill=#8c5a12 ts/Medium 13 CC N "راجع البيانات قبل الاعتماد"

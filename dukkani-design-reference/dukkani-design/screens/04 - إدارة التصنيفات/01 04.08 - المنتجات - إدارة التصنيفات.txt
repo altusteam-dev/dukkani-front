@@ -1,0 +1,78 @@
+F 47:7183 "04.08 | المنتجات / إدارة التصنيفات" 1736,48 390x891 fill=#f7f6f2 clip
+ F 47:7184 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 47:7192 "Page header" 24,52 342x44
+  F 47:7193 "Back" 298,0 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+   F 47:7194 "Icon / back" 11,11 22x22 ICON=xyw01a
+  T 47:7197 0,0 283x44 fill=#292c30 ts/Black 27 RC N "إدارة التصنيفات"
+ F 47:7198 "Category search" 24,116 342x48 fill=#ffffff stroke=#e8e3d8/1I rad14
+  F 47:7199 "Icon / search" 306,14 20x20 ICON=mdntx8
+  T 47:7203 14,0 282x48 fill=#77766f ts/Medium 14 RC N "ابحث عن تصنيف"
+ F 47:7204 "Scrollable category management" 24,176 342x681 clip scrollVERTICAL
+  F 47:7205 "Scrollable content" 0,0 342x765
+   T 47:7206 145,0 197x36 fill=#292c30 ts/Black 20 RC N "تصنيفاتك"
+   F 47:7207 "Create new category" 0,0 126x36 ACT[ON_CLICK>NODE:NAVIGATE=47:7613] fill=#fcd24f rad14
+    T 47:7208 8,0 84x36 fill=#292c30 ts/Bold 14 CC N "تصنيف جديد"
+    F 47:7209 "Icon / plus" 99,9 18x18 ICON=17vi7r1
+   F 47:7212 "Category / مستلزمات المطبخ" 0,46 342x64 fill=#ffffff rad14
+    F 47:7213 "Custom category icon" 282,10 48x44 fill=#e8e3d8 rad12
+     F 47:7214 "Icon / tag" 12,10 24x24 ICON=12zrwo9
+    T 47:7218 64,5 206x28 fill=#292c30 ts/Bold 16 RC N "مستلزمات المطبخ"
+    T 47:7219 64,33 206x22 fill=#77766f ts/Medium 12 RC N "0 منتج"
+    F 47:7220 "Edit or archive category" 8,10 44x44 fill=#ffffff rad13
+     F 47:7221 "Icon / more" 11,11 22x22 ICON=10mt2nq
+   T 47:7226 115,124 227x36 fill=#292c30 ts/Black 20 RC N "التصنيفات الجاهزة"
+   T 47:7227 0,124 110x36 fill=#77766f ts/Medium 12 LC N "8 تصنيفات"
+   F 47:7228 "Category / الأغذية" 0,168 342x64 ACT[ON_CLICK>NODE:NAVIGATE=47:7429] fill=#ffffff rad14
+    F 47:7229 "Original category illustration" 278,12.8 52x38.4 fill=#fff2d3 rad7.1
+     F 47:7230 "الأغذية · artwork" 7.7,1.8 36.6x34.3 ICON=d5ka3w
+    T 47:7249 64,5 206x28 fill=#292c30 ts/Bold 16 RC N "الأغذية"
+    T 47:7250 64,33 206x22 fill=#77766f ts/Medium 12 RC N "126 منتج"
+    F 47:7251 "Icon / left" 15,23 18x18 ICON=1v1buni
+   F 47:7254 "Category / المشروبات" 0,240 342x64 fill=#ffffff rad14
+    F 47:7255 "Original category illustration" 278,12.8 52x38.4 fill=#f5eedc rad7.1
+     F 47:7256 "المشروبات · artwork" 7.7,1.8 36.6x34.3 ICON=1y7p5py
+    T 47:7276 64,5 206x28 fill=#292c30 ts/Bold 16 RC N "المشروبات"
+    T 47:7277 64,33 206x22 fill=#77766f ts/Medium 12 RC N "84 منتج"
+    F 47:7278 "Icon / left" 15,23 18x18 ICON=1v1buni
+   F 47:7281 "Category / الألبان" 0,312 342x64 fill=#ffffff rad14
+    F 47:7282 "Original category illustration" 278,12.8 52x38.4 fill=#f5ecd6 rad7.1
+     F 47:7283 "الألبان · artwork" 7.7,1.8 36.6x34.3 ICON=1itob81
+    T 47:7304 64,5 206x28 fill=#292c30 ts/Bold 16 RC N "الألبان"
+    T 47:7305 64,33 206x22 fill=#77766f ts/Medium 12 RC N "56 منتج"
+    F 47:7306 "Icon / left" 15,23 18x18 ICON=1v1buni
+   F 47:7309 "Category / الحلويات" 0,384 342x64 fill=#ffffff rad14
+    F 47:7310 "Original category illustration" 278,12.8 52x38.4 fill=#f6e8e2 rad7.1
+     F 47:7311 "الحلويات · artwork" 7.7,1.8 36.6x34.3 ICON=zotttu
+    T 47:7329 64,5 206x28 fill=#292c30 ts/Bold 16 RC N "الحلويات"
+    T 47:7330 64,33 206x22 fill=#77766f ts/Medium 12 RC N "72 منتج"
+    F 47:7331 "Icon / left" 15,23 18x18 ICON=1v1buni
+   F 47:7334 "Category / المنظفات" 0,456 342x64 fill=#ffffff rad14
+    F 47:7335 "Original category illustration" 278,12.8 52x38.4 fill=#e9eee5 rad7.1
+     F 47:7336 "المنظفات · artwork" 7.7,1.8 36.6x34.3 ICON=1wa9i26
+    T 47:7352 64,5 206x28 fill=#292c30 ts/Bold 16 RC N "المنظفات"
+    T 47:7353 64,33 206x22 fill=#77766f ts/Medium 12 RC N "43 منتج"
+    F 47:7354 "Icon / left" 15,23 18x18 ICON=1v1buni
+   F 47:7357 "Category / الخضار والفواكه" 0,528 342x64 fill=#ffffff rad14
+    F 47:7358 "Original category illustration" 278,12.8 52x38.4 fill=#ecf0df rad7.1
+     F 47:7359 "الخضار والفواكه · artwork" 7.7,1.8 36.6x34.3 ICON=tpnfe5
+    T 47:7377 64,5 206x28 fill=#292c30 ts/Bold 16 RC N "الخضار والفواكه"
+    T 47:7378 64,33 206x22 fill=#77766f ts/Medium 12 RC N "38 منتج"
+    F 47:7379 "Icon / left" 15,23 18x18 ICON=1v1buni
+   F 47:7382 "Category / المجمدات" 0,600 342x64 fill=#ffffff rad14
+    F 47:7383 "Original category illustration" 278,12.8 52x38.4 fill=#e6eeea rad7.1
+     F 47:7384 "المجمدات · artwork" 7.7,1.8 36.6x34.3 ICON=7lvkhq
+    T 47:7399 64,5 206x28 fill=#292c30 ts/Bold 16 RC N "المجمدات"
+    T 47:7400 64,33 206x22 fill=#77766f ts/Medium 12 RC N "34 منتج"
+    F 47:7401 "Icon / left" 15,23 18x18 ICON=1v1buni
+   F 47:7404 "Category / العناية الشخصية" 0,672 342x64 fill=#ffffff rad14
+    F 47:7405 "Original category illustration" 278,12.8 52x38.4 fill=#f2e8e0 rad7.1
+     F 47:7406 "العناية الشخصية · artwork" 7.7,1.8 36.6x34.3 ICON=1vqjn2p
+    T 47:7422 64,5 206x28 fill=#292c30 ts/Bold 16 RC N "العناية الشخصية"
+    T 47:7423 64,33 206x22 fill=#77766f ts/Medium 12 RC N "27 منتج"
+    F 47:7424 "Icon / left" 15,23 18x18 ICON=1v1buni
+ F 47:7427 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 47:7428 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,15 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class BestProductsDemo {
+  static const order = 'قيمة المبيعات الصافية';
+  static const rows = [
+    RowData('حليب كامل الدسم', subtitle: 'الألبان', value: '1,750 ل.س'),
+    RowData('مياه معدنية', subtitle: 'المشروبات', value: '1,440 ل.س'),
+    RowData('أرز 1 كغ', subtitle: 'الأغذية', value: '1,100 ل.س'),
+    RowData('سكر أبيض', subtitle: 'الأغذية', value: '840 ل.س'),
+    RowData('زيت نباتي', subtitle: 'الأغذية', value: '720 ل.س'),
+  ];
+}

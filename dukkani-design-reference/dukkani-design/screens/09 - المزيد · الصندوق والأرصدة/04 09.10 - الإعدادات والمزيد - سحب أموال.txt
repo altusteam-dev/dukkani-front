@@ -1,0 +1,42 @@
+F 53:12265 "09.10 | الإعدادات والمزيد / سحب أموال" 470,48 390x891 fill=#f7f6f2 clip
+ F 53:12266 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:12274 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "سحب أموال"
+ F 53:12279 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:12280 "Content" 0,0 342x682
+   T ~ 0,0 342x28 fill=#292c30 ts/Medium 14 RC N "وسيلة الدفع"
+   F 53:12287 "Option / نقد" 174,34 168x44 fill=#fcd24f rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "نقد"
+   F 53:12289 "Option / شام كاش" 0,34 168x44 fill=#ffffff rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "شام كاش"
+   T ~ 0,90 342x28 fill=#292c30 ts/Medium 14 RC N "العملة"
+   F 53:12292 "Option / ليرة سورية" 174,124 168x44 fill=#fcd24f rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "ليرة سورية"
+   F 53:12294 "Option / دولار" 0,124 168x44 fill=#ffffff rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "دولار"
+   T ~ 0,180 342x25 fill=#292c30 ts/Medium 14 RC N "المبلغ *"
+   F 53:12297 "Input / المبلغ *" 0,210 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "200"
+   T ~ 0,272 342x25 fill=#292c30 ts/Medium 14 RC N "السبب"
+   F 53:12300 "Input / السبب" 0,302 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 14,15 20x20 ICON=13bls95
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "سحب شخصي"
+   T ~ 0,364 342x25 fill=#292c30 ts/Medium 14 RC N "التاريخ"
+   F 53:12306 "Input / التاريخ" 0,394 342x50 fill=#ffffff rad13
+    F ~ "Icon / calendar" 14,15 20x20 ICON=84a3ej
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "11/12/2026"
+   T ~ 0,456 342x25 fill=#292c30 ts/Medium 14 RC N "ملاحظات"
+   F 53:12313 "Input / ملاحظات" 0,486 342x86 fill=#ffffff rad13
+    T ~ 44,5 284x76 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+   F 53:12315 "Information note" 0,584 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "تسجل الحركة في رصيد الوسيلة المختارة دون احتسابها كمبيعات أو مصروف تشغيل."
+ F 53:12281 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:12282 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:12039] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "تأكيد السحب"
+ F 53:12284 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

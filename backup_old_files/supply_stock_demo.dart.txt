@@ -1,0 +1,17 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class SupplyStockDemo {
+  static const rows = [
+    RowData('حليب كامل الدسم', subtitle: 'المخزون الحالي', value: '24'),
+  ];
+  static const quantity = '12';
+  static const unit = 'قطعة';
+  static const newCost = '30';
+  static const rows2 = [
+    RowData('إجمالي الشراء', value: '360 ل.س'),
+    RowData('المخزون بعد الشراء', value: '36 قطعة'),
+  ];
+}

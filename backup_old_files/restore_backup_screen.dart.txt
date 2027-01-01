@@ -1,0 +1,31 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/restore_backup_demo.dart';
+
+/// استعادة البيانات (09.52).
+class RestoreBackupScreen extends StatelessWidget {
+  const RestoreBackupScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'استعادة البيانات',
+    action: AppButton('اختيار ملف النسخة', to: '/backup/restore-review'),
+    children: [
+      SummaryCard(RestoreBackupDemo.summary, icon: AppIcons.backup),
+      const Gap(12),
+      InfoNote(
+        'الاستعادة تستبدل البيانات الحالية ولا تدمج السجلات.',
+        tone: Tone.caution,
+        minHeight: 64,
+      ),
+      const Gap(12),
+      AppButton.card('استعراض الملفات', to: '/backup/restore-review'),
+      const Gap(12),
+      InfoNote(
+        'يتحقق التطبيق من سلامة الملف وتوافق إصدار البيانات قبل الاستعادة.',
+        minHeight: 64,
+      ),
+    ],
+  );
+}

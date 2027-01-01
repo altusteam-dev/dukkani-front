@@ -1,0 +1,18 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ImportErrorsDemo {
+  static const summary = SummaryData(
+    'الصفوف المرفوضة',
+    '10',
+    'لن تستورد الصفوف غير الصالحة',
+  );
+  static const rows = [
+    RowData('الصف 18', subtitle: 'الاسم فارغ'),
+    RowData('الصف 32', subtitle: 'تكلفة غير صالحة'),
+    RowData('الصف 41', subtitle: 'باركود مكرر داخل الملف'),
+    RowData('الصف 56', subtitle: 'وحدة غير مدعومة'),
+  ];
+}

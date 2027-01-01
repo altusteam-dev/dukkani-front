@@ -1,0 +1,37 @@
+F 54:20476 "04.22 | المنتجات / تسجيل تالف" 1736,971 390x891 fill=#f7f6f2 clip
+ F 54:20477 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20485 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:20486 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:20489 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تسجيل تالف"
+ F 54:20490 "Scrollable content" 24,116 342x670 clip
+  F 54:20491 "Content" 0,0 342x670
+   F 54:20492 "Row / حليب كامل الدسم" 0,0 342x54 fill=#ffffff rad14
+    T 54:20304 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T 54:20305 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "24 قطعة"
+   T 54:20495 0,64 342x25 fill=#292c30 ts/Medium 14 RC N "الكمية التالفة"
+   F 54:20496 "Input / الكمية التالفة" 0,94 342x50 fill=#ffffff rad13
+    T 54:20497 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "2"
+   T 54:20498 0,156 342x25 fill=#292c30 ts/Medium 14 RC N "الدفعة — عند التتبع"
+   F 54:20499 "Input / الدفعة — عند التتبع" 0,186 342x50 fill=#ffffff rad13
+    F 54:20500 "Icon / down" 12,15 20x20 ICON=13bls95
+    T 54:20503 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "B-014"
+   T 54:20504 0,248 342x25 fill=#292c30 ts/Medium 14 RC N "السبب"
+   F 54:20505 "Input / السبب" 0,278 342x82 fill=#ffffff rad13
+    T 54:20506 14,4 314x74 fill=#292c30 ts/Regular 15 RC N "تلف العبوة"
+   F 54:20507 "Row / آخر تكلفة شراء" 0,372 342x54 fill=#ffffff rad14
+    T 54:20230 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "آخر تكلفة شراء"
+    T 54:20231 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "28 ل.س"
+   F 54:20510 "Summary" 0,436 342x126 fill=#f9e6e6 rad20
+    T 54:20511 16,8 310x28 fill=#9e2a2b ts/Regular 14 RC N "الخسارة"
+    T 54:20512 16,35 310x48 fill=#9e2a2b ts/Bold 30 RC N "56 ل.س"
+    T 54:20513 16,85 310x31 fill=#9e2a2b ts/Regular 12 RC N "المخزون بعد العملية: 22"
+   F 54:20514 "Notice" 0,574 342x66 fill=#e8e3d8 rad14
+    T 54:20515 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "تخصم الكمية وتسجل خسارة التالف مرة واحدة."
+ F 54:20516 "Action / اعتماد التالف" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=46:6921] fill=#fcd24f rad14
+  T 54:20517 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد التالف"
+ F 54:20518 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:20519 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

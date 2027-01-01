@@ -1,0 +1,16 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CorrectCashMovementDemo {
+  static const rows = [
+    RowData('الحركة الأصلية', subtitle: '#C-015', value: '1,000 ل.س'),
+  ];
+  static const correctAmount = '800';
+  static const summary = SummaryData(
+    'فرق التصحيح',
+    '−200 ل.س',
+    'يعكس فرق الحركة الأصلية',
+  );
+}

@@ -1,0 +1,74 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+import '../../products/widgets/product_row.dart';
+
+abstract final class ShortageDemo {
+  static const low = [
+    ProductData(
+      'سكر أبيض 1 كغ',
+      'الأغذية · الحد الأدنى: 10',
+      '-2',
+      Tone.critical,
+    ),
+    ProductData(
+      'حليب كامل الدسم',
+      'الألبان · الحد الأدنى: 5',
+      '0',
+      Tone.critical,
+    ),
+    ProductData('زيت نباتي', 'الأغذية · الحد الأدنى: 6', '0', Tone.critical),
+    ProductData(
+      'مياه معدنية',
+      'المشروبات · الحد الأدنى: 12',
+      '0',
+      Tone.critical,
+    ),
+    ProductData(
+      'مناديل ورقية',
+      'العناية الشخصية · الحد الأدنى: 5',
+      '0',
+      Tone.critical,
+    ),
+    ProductData('أرز 1 كغ', 'الأغذية · الحد الأدنى: 10', '2', Tone.caution),
+    ProductData('شاي أسود', 'المشروبات · الحد الأدنى: 8', '2', Tone.caution),
+    ProductData(
+      'بسكويت بالشوكولا',
+      'الحلويات · الحد الأدنى: 8',
+      '3',
+      Tone.caution,
+    ),
+    ProductData('لبن زبادي', 'الألبان · الحد الأدنى: 10', '3', Tone.caution),
+    ProductData('مسحوق غسيل', 'المنظفات · الحد الأدنى: 6', '4', Tone.caution),
+    ProductData('قهوة عربية', 'المشروبات · الحد الأدنى: 8', '5', Tone.caution),
+    ProductData('معكرونة', 'الأغذية · الحد الأدنى: 5', '5', Tone.caution),
+  ];
+  static const out = [
+    ProductData(
+      'سكر أبيض 1 كغ',
+      'الأغذية · الحد الأدنى: 10',
+      '-2',
+      Tone.critical,
+    ),
+    ProductData(
+      'حليب كامل الدسم',
+      'الألبان · الحد الأدنى: 5',
+      '0',
+      Tone.critical,
+    ),
+    ProductData('زيت نباتي', 'الأغذية · الحد الأدنى: 6', '0', Tone.critical),
+    ProductData(
+      'مياه معدنية',
+      'المشروبات · الحد الأدنى: 12',
+      '0',
+      Tone.critical,
+    ),
+    ProductData(
+      'مناديل ورقية',
+      'العناية الشخصية · الحد الأدنى: 5',
+      '0',
+      Tone.critical,
+    ),
+  ];
+}

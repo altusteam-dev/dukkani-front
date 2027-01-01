@@ -1,0 +1,51 @@
+F 54:21249 "90.100 | واجهات بحاجة للتصنيف / ربط أعمدة Excel" 892,48 390x891 fill=#f7f6f2 clip
+ F 54:21250 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21258 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "ربط أعمدة Excel"
+ F 54:21263 "Scrollable content" 24,116 342x670 clip scrollVERTICAL
+  F 54:21264 "Content" 0,0 342x886
+   F 54:21265 "Notice" 0,0 342x60 fill=#e8e3d8 rad14
+    T ~ 14,8 314x44 fill=#292c30 ts/Regular 13 RC N "اربط أعمدة الملف بالحقول المطلوبة."
+   T ~ 0,72 342x25 fill=#292c30 ts/Medium 14 RC N "اسم المنتج *"
+   F 54:21268 "Input / اسم المنتج *" 0,102 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 12,15 20x20 ICON=13bls95
+    T ~ 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "Product name"
+   T ~ 0,164 342x25 fill=#292c30 ts/Medium 14 RC N "تكلفة الشراء *"
+   F 54:21274 "Input / تكلفة الشراء *" 0,194 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 12,15 20x20 ICON=13bls95
+    T ~ 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "Cost"
+   T ~ 0,256 342x25 fill=#292c30 ts/Medium 14 RC N "سعر البيع *"
+   F 54:21280 "Input / سعر البيع *" 0,286 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 12,15 20x20 ICON=13bls95
+    T ~ 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "Price"
+   T ~ 0,348 342x25 fill=#292c30 ts/Medium 14 RC N "وحدة القياس *"
+   F 54:21286 "Input / وحدة القياس *" 0,378 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 12,15 20x20 ICON=13bls95
+    T ~ 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "قطعة — قيمة افتراضية"
+   T ~ 0,440 342x25 fill=#292c30 ts/Medium 14 RC N "الباركود"
+   F 54:21292 "Input / الباركود" 0,470 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 12,15 20x20 ICON=13bls95
+    T ~ 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "Barcode"
+   T ~ 0,532 342x25 fill=#292c30 ts/Medium 14 RC N "الكمية"
+   F 54:21298 "Input / الكمية" 0,562 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 12,15 20x20 ICON=13bls95
+    T ~ 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "Stock"
+   T ~ 0,624 342x25 fill=#292c30 ts/Medium 14 RC N "التصنيف"
+   F 54:21304 "Input / التصنيف" 0,654 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 12,15 20x20 ICON=13bls95
+    T ~ 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "Category"
+   T ~ 0,716 342x25 fill=#292c30 ts/Medium 14 RC N "الحد الأدنى"
+   F 54:21310 "Input / الحد الأدنى" 0,746 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 12,15 20x20 ICON=13bls95
+    T ~ 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "غير مربوط"
+   F 54:21315 "Notice" 0,808 342x66 fill=#e8e3d8 rad14
+    T ~ 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "تحفظ الباركودات كنص، بما فيها الأصفار في البداية."
+ F 54:21317 "Action / معاينة البيانات" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:21321] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "معاينة البيانات"
+ F 54:21319 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

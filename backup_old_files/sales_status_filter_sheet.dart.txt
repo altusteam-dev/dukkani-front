@@ -1,0 +1,25 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+
+/// فلتر حالة الدفع (03.03).
+class SalesStatusFilterSheet extends StatelessWidget {
+  const SalesStatusFilterSheet({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppSheet(
+    minHeight: 445,
+    title: 'حالة الدفع',
+    titleSize: 25,
+    gap: 8,
+    action: AppButton('عرض النتائج', to: '/sales'),
+    children: [
+      RadioList(
+        ['كل الحالات', 'مدفوع', 'جزئي', 'دين'],
+        tones: [Tone.neutral, Tone.positive, Tone.caution, Tone.critical],
+        gap: 10,
+      ),
+      const Gap(13),
+    ],
+  );
+}

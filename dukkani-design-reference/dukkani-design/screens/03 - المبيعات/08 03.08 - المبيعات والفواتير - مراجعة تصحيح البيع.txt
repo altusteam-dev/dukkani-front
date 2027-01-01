@@ -1,0 +1,29 @@
+F 54:21599 "03.08 | المبيعات والفواتير / مراجعة تصحيح البيع" 892,971 390x891 fill=#f7f6f2 clip
+ F 54:21600 "Shared status bar" 24,7 342x34 clip
+  I 54:21601 "Notch" 0,0 342x30
+  F 54:21602 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 54:21606 "Indicator" 265,8 6x6
+  I 54:21607 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21608 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:21609 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:21612 24,52 283x48 fill=#292c30 ts/Black 27 RC N "مراجعة تصحيح البيع"
+ F 54:21613 "Scrollable content" 24,116 342x670 clip
+  F 54:21614 "Content" 0,0 342x670
+   F 54:21615 "Row / الإجمالي السابق" 0,0 342x54 fill=#ffffff rad14
+    T 54:21616 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الإجمالي السابق"
+    T 54:21617 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "450 ل.س"
+   F 54:21618 "Row / الإجمالي المصحح" 0,64 342x54 fill=#ffffff rad14
+    T 54:21619 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الإجمالي المصحح"
+    T 54:21620 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "390 ل.س"
+   F 54:21621 "Row / فرق المقبوض" 0,128 342x54 fill=#ffffff rad14
+    T 54:21622 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "فرق المقبوض"
+    T 54:21623 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "−60 ل.س"
+   F 54:21624 "Row / فرق المخزون" 0,192 342x54 fill=#ffffff rad14
+    T 54:21625 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "فرق المخزون"
+    T 54:21626 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "+1 قطعة"
+   F 54:21627 "Notice" 0,256 342x87 fill=#e8e3d8 rad14
+    T 54:21628 14,8 314x71 fill=#292c30 ts/Regular 13 RC N "يطبق فرق الأثر المالي والمخزني مرة واحدة مع حفظ الأصل. المثال لفاتورة غير مرتبطة بمرتجعات."
+ F 54:21629 "Action / اعتماد التصحيح" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:9722] fill=#fcd24f rad14
+  T 54:21630 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد التصحيح"
+ F 54:21631 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:21632 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

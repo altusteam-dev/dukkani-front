@@ -1,0 +1,41 @@
+F 54:20208 "04.26 | المنتجات / تعديل سعر المنتج" 48,971 390x891 fill=#f7f6f2 clip
+ F 54:20209 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20217 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:20218 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:20221 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تعديل سعر المنتج"
+ F 54:20222 "Scrollable content" 24,116 342x670 clip
+  F 54:20223 "Content" 0,0 342x670
+   F 54:20224 "Row / حليب كامل الدسم" 0,0 342x54 fill=#ffffff rad14
+    T 54:20225 38,0 290x54 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    F 54:20226 "Icon / left" 12,18 18x18 ICON=1v1buni
+   F 54:20229 "Row / آخر تكلفة شراء" 0,64 342x54 fill=#ffffff rad14
+    T 54:20230 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "آخر تكلفة شراء"
+    T 54:20231 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "28 ل.س"
+   F 54:20232 "Row / سعر البيع السابق" 0,128 342x54 fill=#ffffff rad14
+    T 54:20233 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "سعر البيع السابق"
+    T 54:20234 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "35 ل.س"
+   T 54:20235 0,192 342x28 fill=#292c30 ts/Medium 14 RC N "أساس السعر"
+   F 54:20236 "Action / ليرة ثابتة" 175,226 167x44 fill=#fcd24f rad14
+    T 54:20237 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "ليرة ثابتة"
+   F 54:20238 "Action / مرتبط بالدولار" 0,226 167x44 fill=#ffffff rad14
+    T 54:20239 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "مرتبط بالدولار"
+   T 54:20240 0,282 342x25 fill=#292c30 ts/Medium 14 RC N "سعر البيع الجديد"
+   F 54:20241 "Input / سعر البيع الجديد" 0,312 342x50 fill=#ffffff rad13
+    T 54:20242 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "38"
+   F 54:20243 "Row / الربح التقديري" 0,374 342x54 fill=#ffffff rad14
+    T 54:20244 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الربح التقديري"
+    T 54:20245 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "10 ل.س"
+   F 54:20246 "Row / نسبة الربح إلى التكلفة" 0,438 342x54 fill=#ffffff rad14
+    T 54:20247 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "نسبة الربح إلى التكلفة"
+    T 54:20248 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "35.71%"
+   T 54:20249 0,502 342x25 fill=#292c30 ts/Medium 14 RC N "ملاحظات"
+   F 54:20250 "Input / ملاحظات" 0,532 342x82 fill=#ffffff rad13
+    T 54:20251 14,4 314x74 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+ F 54:20252 "Action / مراجعة السعر" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:20256] fill=#fcd24f rad14
+  T 54:20253 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "مراجعة السعر"
+ F 54:20254 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:20255 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

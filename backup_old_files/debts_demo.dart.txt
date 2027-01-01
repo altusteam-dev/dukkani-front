@@ -1,0 +1,81 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../models/debtor_data.dart';
+
+abstract final class DebtsDemo {
+  static const total = '24,850';
+  static const debtorCount = '6';
+  static const paidToday = '2,350 ل.س';
+
+  static const debtors = [
+    DebtorData(
+      name: 'أبو سامر الحلبي',
+      lastActivity: 'بيع بالدين · اليوم',
+      phone: '099 000 0000',
+      address: 'حي الميدان',
+      notes: 'يفضل التسديد نهاية الأسبوع',
+      ledger: [
+        LedgerEntry(LedgerKind.opening, 3000, 7, '09:00'),
+        LedgerEntry(LedgerKind.manual, 1200, 8, '12:30'),
+        LedgerEntry(LedgerKind.sale, 2600, 9, '11:10', '1028'),
+        LedgerEntry(LedgerKind.payment, -1000, 9, '14:15'),
+        LedgerEntry(LedgerKind.waiver, -200, 9, '17:20'),
+        LedgerEntry(LedgerKind.saleReturn, -300, 10, '09:45'),
+        LedgerEntry(LedgerKind.sale, 3100, 10, '10:12', '1050'),
+      ],
+    ),
+    DebtorData(
+      name: 'خالد المنجد',
+      lastActivity: 'تسديد · اليوم',
+      ledger: [
+        LedgerEntry(LedgerKind.opening, 5000, 7, '09:20'),
+        LedgerEntry(LedgerKind.sale, 2250, 9, '13:05', '1031'),
+        LedgerEntry(LedgerKind.payment, -1000, 10, '09:30'),
+      ],
+    ),
+    DebtorData(
+      name: 'محمد العلي',
+      lastActivity: 'بيع بالدين · الأمس',
+      ledger: [
+        LedgerEntry(LedgerKind.opening, 3000, 7, '09:40'),
+        LedgerEntry(LedgerKind.sale, 1750, 9, '16:10', '1034'),
+      ],
+    ),
+    DebtorData(
+      name: 'أحمد الحسن',
+      lastActivity: 'دين يدوي · الأمس',
+      ledger: [
+        LedgerEntry(LedgerKind.opening, 2000, 7, '10:00'),
+        LedgerEntry(LedgerKind.manual, 1100, 9, '18:30'),
+      ],
+    ),
+    DebtorData(
+      name: 'عمر الخطيب',
+      lastActivity: 'تسديد · 8 ديسمبر',
+      ledger: [
+        LedgerEntry(LedgerKind.opening, 2350, 7, '10:15'),
+        LedgerEntry(LedgerKind.payment, -500, 8, '15:45'),
+      ],
+    ),
+    DebtorData(
+      name: 'محمود إبراهيم',
+      lastActivity: 'رصيد افتتاحي · 7 ديسمبر',
+      ledger: [LedgerEntry(LedgerKind.opening, 500, 7, '10:30')],
+    ),
+    DebtorData(
+      name: 'محمد الصالح',
+      lastActivity: 'مؤرشف',
+      archived: true,
+      ledger: [
+        LedgerEntry(LedgerKind.opening, 900, 1, '09:00'),
+        LedgerEntry(LedgerKind.payment, -900, 5, '12:00'),
+      ],
+    ),
+  ];
+
+  /// Amounts that the sheets open with.
+  static const newDebt = 500;
+  static const payment = 1500;
+  static const waiver = 400;
+}

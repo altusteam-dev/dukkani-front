@@ -1,0 +1,38 @@
+F 54:21735 "03.11 | المبيعات والفواتير / معاينة الفاتورة PDF" 1736,1894 390x891 fill=#f7f6f2 clip
+ F 54:21736 "Shared status bar" 24,7 342x34 clip
+  I 54:21737 "Notch" 0,0 342x30
+  F 54:21738 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 54:21742 "Indicator" 265,8 6x6
+  I 54:21743 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21744 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:21745 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:21748 24,52 283x48 fill=#292c30 ts/Black 27 RC N "معاينة الفاتورة PDF"
+ F 54:21749 "Scrollable content" 24,116 342x670 clip
+  F 54:21750 "Content" 0,0 342x670
+   F 54:21751 "Summary" 0,0 342x126 fill=#fcd24f rad20
+    T 54:21752 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "محل النمر"
+    T 54:21753 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "فاتورة #1042"
+    T 54:21754 16,85 310x31 fill=#292c30 ts/Regular 12 RC N "11/12/2026"
+   F 54:21755 "Row / حليب كامل الدسم" 0,138 342x72 fill=#ffffff rad14
+    T 54:21756 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T 54:21757 118,33 210x32 fill=#77766f ts/Regular 11 RC N "6 × 35"
+    T 54:21758 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "210"
+   F 54:21759 "Row / أرز 1 كغ" 0,220 342x72 fill=#ffffff rad14
+    T 54:21760 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "أرز 1 كغ"
+    T 54:21761 118,33 210x32 fill=#77766f ts/Regular 11 RC N "4 × 60"
+    T 54:21762 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "240"
+   F 54:21763 "Row / الإجمالي" 0,302 342x54 fill=#ffffff rad14
+    T 54:21764 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الإجمالي"
+    T 54:21765 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "450 ل.س"
+   F 54:21766 "Row / المدفوع" 0,366 342x54 fill=#ffffff rad14
+    T 54:21767 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المدفوع"
+    T 54:21768 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "450 ل.س"
+   F 54:21769 "Row / الدين" 0,430 342x54 fill=#ffffff rad14
+    T 54:21770 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الدين"
+    T 54:21771 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "0 ل.س"
+   F 54:21772 "Notice" 0,494 342x60 fill=#e8e3d8 rad14
+    T 54:21773 14,8 314x44 fill=#292c30 ts/Regular 13 RC N "شكراً لزيارتكم"
+ F 54:21774 "Action / مشاركة PDF" 24,801 342x52 fill=#fcd24f rad14
+  T 54:21775 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "مشاركة PDF"
+ F 54:21776 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:21777 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

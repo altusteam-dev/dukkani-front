@@ -1,0 +1,38 @@
+F 54:21556 "03.13 | المبيعات والفواتير / تعديل فاتورة البيع" 892,1894 390x891 fill=#f7f6f2 clip
+ F 54:21557 "Shared status bar" 24,7 342x34 clip
+  I 54:21558 "Notch" 0,0 342x30
+  F 54:21559 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 54:21563 "Indicator" 265,8 6x6
+  I 54:21564 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21565 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:21566 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:21569 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تعديل فاتورة البيع"
+ F 54:21570 "Scrollable content" 24,116 342x670 clip
+  F 54:21571 "Content" 0,0 342x670
+   F 54:21572 "Row / الفاتورة الأصلية" 0,0 342x54 fill=#ffffff rad14
+    T 54:21573 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الفاتورة الأصلية"
+    T 54:21574 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "#1042"
+   F 54:21575 "Row / حليب كامل الدسم" 0,64 342x72 fill=#ffffff rad14
+    T 54:21576 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T 54:21577 118,33 210x32 fill=#77766f ts/Regular 11 RC N "6 × 35"
+    T 54:21578 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "210 ل.س"
+   F 54:21579 "Row / أرز 1 كغ" 0,146 342x72 fill=#ffffff rad14
+    T 54:21580 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "أرز 1 كغ"
+    T 54:21581 118,33 210x32 fill=#77766f ts/Regular 11 RC N "4 × 60"
+    T 54:21582 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "240 ل.س"
+   F 54:21583 "Action / تعديل الكمية أو السعر" 0,228 342x48 fill=#ffffff rad14
+    T 54:21584 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "تعديل الكمية أو السعر"
+   F 54:21585 "Action / إضافة بند" 0,288 342x48 fill=#ffffff rad14
+    T 54:21586 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "إضافة بند"
+   T 54:21587 0,348 342x25 fill=#292c30 ts/Medium 14 RC N "المبلغ المصحح"
+   F 54:21588 "Input / المبلغ المصحح" 0,378 342x50 fill=#ffffff rad13
+    T 54:21589 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "390"
+   T 54:21590 0,440 342x25 fill=#292c30 ts/Medium 14 RC N "ملاحظات التصحيح"
+   F 54:21591 "Input / ملاحظات التصحيح" 0,470 342x82 fill=#ffffff rad13
+    T 54:21592 14,4 314x74 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+   F 54:21593 "Notice" 0,564 342x66 fill=#e8e3d8 rad14
+    T 54:21594 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "تعالج المرتجعات والتسديدات المرتبطة قبل اعتماد أي تعديل مؤثر."
+ F 54:21595 "Action / مراجعة التصحيح" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:21599] fill=#fcd24f rad14
+  T 54:21596 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "مراجعة التصحيح"
+ F 54:21597 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:21598 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

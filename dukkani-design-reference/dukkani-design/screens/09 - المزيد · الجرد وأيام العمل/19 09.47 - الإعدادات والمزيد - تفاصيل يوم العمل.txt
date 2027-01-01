@@ -1,0 +1,42 @@
+F 53:13716 "09.47 | الإعدادات والمزيد / تفاصيل يوم العمل" 470,2817 390x891 fill=#f7f6f2 clip
+ F 53:13717 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13725 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تفاصيل يوم العمل"
+ F 53:13730 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:13731 "Content" 0,0 342x670
+   F 53:13737 "Summary card" 0,0 342x126 fill=#fcd24f rad20
+    F 53:13738 "Module icon" 14,18 42x42 fill=#f8ebc4 rad13
+     F ~ "Icon / inventory" 10,10 22x22 ICON=19y0f8t
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "10 ديسمبر"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "يوم مغلق"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "08:00 — 00:00"
+   F 53:13746 "Row / إجمالي المبيعات" 0,138 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "إجمالي المبيعات"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "8,500 ل.س"
+   F 53:13749 "Row / المشتريات" 0,198 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "المشتريات"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "2,100 ل.س"
+   F 53:13752 "Row / الرصيد الافتتاحي" 0,258 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الرصيد الافتتاحي"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "6,000 ل.س"
+   F 53:13755 "Row / الرصيد الختامي" 0,318 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الرصيد الختامي"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "10,000 ل.س"
+   F 53:13758 "Row / الجرد المالي المرتبط" 0,378 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "الجرد المالي المرتبط"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13763 "Row / سجل التصحيحات" 0,438 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "سجل التصحيحات"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13768 "Information note" 0,498 342x86 fill=#f7efe0 rad14
+    T ~ 14,8 314x70 fill=#8c5a12 ts/Regular 13 RC N "إعادة فتح اليوم تعيد احتساب الأرصدة والتقارير والترحيل بعد التصحيح."
+ F 53:13732 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13733 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:16079] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "إعادة فتح للتصحيح"
+ F 53:13735 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

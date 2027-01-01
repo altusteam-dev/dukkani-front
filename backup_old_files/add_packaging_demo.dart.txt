@@ -1,0 +1,11 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class AddPackagingDemo {
+  static const name = 'كرتونة';
+  static const baseUnits = '24';
+  static const unitPrice = '760';
+  static const rows = [RowData('سعر القطعة بالمعادل', value: '31.67')];
+}

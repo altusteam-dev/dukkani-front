@@ -1,0 +1,23 @@
+F 54:21128 "04.31 | المنتجات / سلة المحذوفات" 470,48 390x891 fill=#f7f6f2 clip
+ F 54:21129 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21137 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:21138 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:21141 24,52 283x48 fill=#292c30 ts/Black 27 RC N "سلة المحذوفات"
+ F 54:21142 "Scrollable content" 24,116 342x741 clip
+  F 54:21143 "Content" 0,0 342x741
+   F 54:21144 "Notice" 0,0 342x66 fill=#e8e3d8 rad14
+    T 54:21145 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "المنتجات الصفرية غير المرتبطة بعمليات تحفظ لمدة 30 يوماً."
+   F 54:21146 "Row / منتج تجريبي" 0,78 342x72 fill=#ffffff rad14
+    T 54:21147 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "منتج تجريبي"
+    T 54:21148 118,33 210x32 fill=#77766f ts/Regular 11 RC N "متبقية للاستعادة"
+    T 54:21149 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "28 يوماً"
+   F 54:21150 "Action / استعادة المنتج" 0,160 342x48 ACT[ON_CLICK>NODE:NAVIGATE=21:5] fill=#ffffff rad14
+    T 54:21151 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "استعادة المنتج"
+   F 54:21152 "Notice" 0,220 342x66 fill=#e8e3d8 rad14
+    T 54:21153 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "لا يسمح بالحذف النهائي لمنتج له تاريخ مالي أو مخزني."
+ F 54:21154 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:21155 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

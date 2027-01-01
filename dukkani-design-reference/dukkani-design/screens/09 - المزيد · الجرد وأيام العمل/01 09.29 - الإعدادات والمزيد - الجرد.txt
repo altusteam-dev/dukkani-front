@@ -1,0 +1,45 @@
+F 53:13053 "09.29 | الإعدادات والمزيد / الجرد" 1736,48 390x891 fill=#f7f6f2 clip
+ F 53:13054 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13062 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "الجرد"
+ F 53:13067 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:13068 "Content" 0,0 342x741
+   F 53:13071 "Summary card" 0,0 342x126 fill=#fcd24f rad20
+    F 53:13072 "Module icon" 14,18 42x42 fill=#f8ebc4 rad13
+     F ~ "Icon / inventory" 10,10 22x22 ICON=19y0f8t
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "يوم العمل الحالي"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "11 ديسمبر"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "الدوام: 08:00 — 22:00"
+   T ~ 0,138 342x34 fill=#292c30 ts/Bold 19 RC N "بدء جرد"
+   F 53:13081 "Row / جرد الصندوق" 0,178 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:13118] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "جرد الصندوق"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "مطابقة الأرصدة المالية"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:13087 "Row / جرد المنتجات" 0,252 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:13357] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "جرد المنتجات"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "مطابقة الكميات الفعلية"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   T ~ 0,326 342x34 fill=#292c30 ts/Bold 19 RC N "الجلسات والسجلات"
+   F 53:13094 "Row / جلسة جرد معلقة" 0,366 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:13554] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "جلسة جرد معلقة"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "المشروبات · 12 من 30 منتجاً"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:13100 "Row / سجل الجرد المالي" 0,440 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:13266] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "سجل الجرد المالي"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "الجلسات والتسويات السابقة"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:13106 "Row / سجل جرد المنتجات" 0,514 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:13582] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "سجل جرد المنتجات"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "الكميات والفروق"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:13112 "Row / أيام العمل" 0,588 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:13669] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "أيام العمل"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "سجلات الافتتاح والإغلاق"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+ F 53:13069 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

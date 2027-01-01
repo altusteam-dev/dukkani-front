@@ -1,0 +1,32 @@
+F 54:18972 "90.51 | واجهات بحاجة للتصنيف / إكرامية اختيارية" 48,971 390x891 fill=#f7f6f2 clip
+ F 54:18973 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:18981 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "إكرامية اختيارية"
+ F 54:18986 "Scrollable content" 24,116 342x670 clip
+  F 54:18987 "Content" 0,0 342x670
+   F 54:18988 "Row / المستلم" 0,0 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المستلم"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "120 ل.س"
+   F 54:18991 "Row / المستحق" 0,64 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المستحق"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "112 ل.س"
+   F 54:18994 "Row / الزائد" 0,128 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الزائد"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "8 ل.س"
+   T ~ 0,192 342x25 fill=#292c30 ts/Medium 14 RC N "الإكرامية"
+   F 54:18998 "Input / الإكرامية" 0,222 342x50 fill=#ffffff rad13
+    T ~ 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "5"
+   F 54:19000 "Row / الباقي المعاد" 0,284 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الباقي المعاد"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "3 ل.س"
+   F 54:19003 "Notice" 0,348 342x60 fill=#e8e3d8 rad14
+    T ~ 14,8 314x44 fill=#292c30 ts/Regular 13 RC N "تسجل الإكرامية كدخل مستقل عن المبيعات."
+ F 54:19005 "Action / تأكيد" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:18595] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "تأكيد"
+ F 54:19007 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

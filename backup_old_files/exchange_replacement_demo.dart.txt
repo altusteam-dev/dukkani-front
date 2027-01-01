@@ -1,0 +1,13 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ExchangeReplacementDemo {
+  static const rows = [
+    RowData('حليب خالي الدسم', subtitle: 'المخزون: 16', value: '40 ل.س'),
+    RowData('حليب كامل الدسم', subtitle: 'المخزون: 24', value: '35 ل.س'),
+    RowData('لبن زبادي', subtitle: 'المخزون: 3', value: '30 ل.س'),
+  ];
+  static const quantity = '1';
+}

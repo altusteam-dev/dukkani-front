@@ -1,0 +1,8 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ArchiveCategoryDemo {
+  static const rows = [RowData('مستلزمات المطبخ', value: '12 منتج')];
+}

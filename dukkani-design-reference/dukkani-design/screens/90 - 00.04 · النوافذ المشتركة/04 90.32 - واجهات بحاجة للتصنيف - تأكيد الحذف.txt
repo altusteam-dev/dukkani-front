@@ -1,0 +1,118 @@
+F 56:26747 "90.32 | واجهات بحاجة للتصنيف / تأكيد الحذف" 470,48 390x891 fill=#f7f6f2 clip
+ F 56:26748 "Products header" 24,52 342x60 row gap0 pad0/0/0/0 SPACE_BETWEEN/CENTER
+  F 56:26749 "إضافة منتج" 0,8 123x44 row gap7 pad0/0/0/0 CENTER/CENTER szFF fill=#fcd24f rad15 clip
+   T ~ 18.5,10.5 62x23 szHH fill=#292c30 ts/Bold 13 lh23 LT WH "إضافة منتج"
+   F 56:26751 "Plus" 87.5,13.5 17x17 ICON=1j4emg0
+  T ~ 208,3 134x54 szHH fill=#292c30 ts/Black 34 lh54 LT WH "المنتجـات"
+ F 56:26754 "Scrollable product categories" 0,128 390x665 clip scrollVERTICAL
+  F 56:26755 "Products content" 0,0 390x686 col gap16 pad0/24/36/24 MIN/MIN clip
+   F 56:26756 "Global product search" 24,0 342x52 row gap0 pad0/15/0/7 SPACE_BETWEEN/CENTER szFF fill=#ffffff stroke=#e8e3d8/1I rad16
+    F 56:26757 "مسح الباركود" 8,6 43x40 row gap0 pad0/0/0/0 CENTER/CENTER szFF fill=#fff1c5 rad11 clip
+     F 56:26758 "coolicons:scan-barcode-duotone-round" 9,7.5 25x25 ICON=e5uttd
+    F 56:26760 "Search query" 216,14 110x24 row gap9 pad0/0/0/0 MIN/CENTER szHH clip
+     T ~ 0,0 82x24 szHH fill=#65615b ts/Regular 14 lh24 LT WH "ابحث عن منتج"
+     F 56:26762 "Search icon" 91,2.5 19x19 op74 ICON=vhfpby
+   F 56:26764 "Inventory shortcuts" 24,68 342x90 row gap0 pad0/0/0/0 SPACE_BETWEEN/CENTER szFF
+    F 56:26765 "منتجات نافدة" 0,0 165x90 szFF fill=#ffffff rad18 clip
+     F ~ "Open inventory shortcut" 11,37.5 15x15 op62 ICON=1ykdck7
+     F 56:26768 "Inventory metric" 69,19 67x53 col gap1 pad0/0/0/0 MIN/MAX clip
+      T ~ 51,0 16x30 szHH fill=#292c30 ts/Bold 24 lh30 LT WH "5"
+      T ~ 0,31 67x22 szHH fill=#292c30 ts/Bold 12 lh22 LT WH "منتجات نافدة"
+     F 56:26771 "Inventory symbol" 150,-6 15x104 row gap0 pad0/0/0/0 CENTER/CENTER fill=#f0eae0 rad4 clip
+      F 56:26772 "Inventory box" -2,42.5 19x19 szFF clip
+    F 56:26773 "نواقص المحل" 177,0 165x90 szFF fill=#ffffff rad18 clip
+     F ~ "Open inventory shortcut" 11,37.5 15x15 op62 ICON=1ykdck7
+     F 56:26776 "Inventory metric" 67,19 69x53 col gap1 pad0/0/0/0 MIN/MAX clip
+      T ~ 43,0 26x30 szHH fill=#292c30 ts/Bold 24 lh30 LT WH "12"
+      T ~ 0,31 69x22 szHH fill=#292c30 ts/Bold 12 lh22 LT WH "نواقص المحل"
+     F 56:26779 "Inventory symbol" 150,-7 15x104 row gap0 pad0/0/0/0 CENTER/CENTER fill=#fff0be rad4 clip
+      F 56:26780 "Inventory box" -2,42.5 19x19 szFF clip
+   F 56:26781 "Category browser" 24,174 342x476 col gap10 pad4/0/0/0 MIN/MIN szFH clip
+    F 56:26782 "Categories heading" 0,4 342x40 row gap0 pad0/0/0/0 SPACE_BETWEEN/CENTER szFF
+     F 56:26783 "إدارة التصنيفات" 0,8.5 94x23 row gap4 pad0/0/0/0 MIN/CENTER szHH clip
+      F 56:26784 "Open category management" 0,4.5 14x14 op68 ICON=1omoygd
+      T ~ 18,0 76x23 szHH fill=#625b50 ts/Medium 12 lh23 LT WH "إدارة التصنيفات"
+     T ~ 230,0 112x40 szHH fill=#292c30 ts/Black 25 lh40 LT WH "التصنيفـات"
+    F 56:26788 "Category grid" 0,54 342x422 col gap10 pad0/0/0/0 MIN/MIN szFH clip
+     F 56:26789 "Category row 1" 0,0 342x134 row gap9 pad0/0/0/0 MIN/MIN szHH clip
+      F 56:26790 "الألبان" 0,0 108x134 col gap5 pad10/0/8/0 MIN/CENTER szFF fill=#ffffff rad18 clip
+       F 56:26791 "Illustration surface" 10,10 88x65 szFF fill=#f5ecd6 rad12
+        F 56:26792 "الألبان · artwork" 13,3 62x58 ICON=1j9kojc
+       F 56:26813 "Category label and count" 34.5,80 39x41 col gap0 pad0/0/0/0 MIN/CENTER szHH clip
+        T ~ 3.5,0 32x23 szHH fill=#292c30 ts/Bold 13 lh23 CT WH "الألبان"
+        T ~ 0,23 39x18 szHH fill=#655f55 ts/Medium 11 lh18 CT WH "56 منتج"
+      F 56:26816 "المشروبات" 117,0 108x134 col gap5 pad10/0/8/0 MIN/CENTER szFF fill=#ffffff rad18 clip
+       F 56:26817 "Illustration surface" 10,10 88x65 szFF fill=#f5eedc rad12
+        F 56:26818 "المشروبات · artwork" 13,3 62x58 ICON=1gplnmw
+       F 56:26838 "Category label and count" 26.5,80 55x41 col gap0 pad0/0/0/0 MIN/CENTER szHH clip
+        T ~ 0,0 55x23 szHH fill=#292c30 ts/Bold 13 lh23 CT WH "المشروبات"
+        T ~ 8,23 39x18 szHH fill=#655f55 ts/Medium 11 lh18 CT WH "84 منتج"
+      F 56:26841 "الأغذية" 234,0 108x134 col gap5 pad10/0/8/0 MIN/CENTER szFF fill=#ffffff rad18 clip
+       F 56:26842 "Illustration surface" 10,10 88x65 szFF fill=#fff2d3 rad12
+        F 56:26843 "الأغذية · artwork" 13,3 62x58 ICON=1qr5f0o
+       F 56:26862 "Category label and count" 32.5,80 43x41 col gap0 pad0/0/0/0 MIN/CENTER szHH clip
+        T ~ 2.5,0 38x23 szHH fill=#292c30 ts/Bold 13 lh23 CT WH "الأغذية"
+        T ~ 0,23 43x18 szHH fill=#655f55 ts/Medium 11 lh18 CT WH "126 منتج"
+     F 56:26865 "Category row 2" 0,144 342x134 row gap9 pad0/0/0/0 MIN/MIN szHH clip
+      F 56:26866 "الخضار والفواكه" 0,0 108x134 col gap5 pad10/0/8/0 MIN/CENTER szFF fill=#ffffff rad18 clip
+       F 56:26867 "Illustration surface" 10,10 88x65 szFF fill=#ecf0df rad12
+        F 56:26868 "الخضار والفواكه · artwork" 13,3 62x58 ICON=10govnt
+       F 56:26886 "Category label and count" 12.5,80 83x41 col gap0 pad0/0/0/0 MIN/CENTER szHH clip
+        T ~ 0,0 83x23 szHH fill=#292c30 ts/Bold 13 lh23 CT WH "الخضار والفواكه"
+        T ~ 22,23 39x18 szHH fill=#655f55 ts/Medium 11 lh18 CT WH "38 منتج"
+      F 56:26889 "المنظفات" 117,0 108x134 col gap5 pad10/0/8/0 MIN/CENTER szFF fill=#ffffff rad18 clip
+       F 56:26890 "Illustration surface" 10,10 88x65 szFF fill=#e9eee5 rad12
+        F 56:26891 "المنظفات · artwork" 13,3 62x58 ICON=lw9qae
+       F 56:26907 "Category label and count" 28.5,80 51x41 col gap0 pad0/0/0/0 MIN/CENTER szHH clip
+        T ~ 0,0 51x23 szHH fill=#292c30 ts/Bold 13 lh23 CT WH "المنظفات"
+        T ~ 6,23 39x18 szHH fill=#655f55 ts/Medium 11 lh18 CT WH "43 منتج"
+      F 56:26910 "الحلويات" 234,0 108x134 col gap5 pad10/0/8/0 MIN/CENTER szFF fill=#ffffff rad18 clip
+       F 56:26911 "Illustration surface" 10,10 88x65 szFF fill=#f6e8e2 rad12
+        F 56:26912 "الحلويات · artwork" 13,3 62x58 ICON=psmcgy
+       F 56:26930 "Category label and count" 31,80 46x41 col gap0 pad0/0/0/0 MIN/CENTER szHH clip
+        T ~ 0,0 46x23 szHH fill=#292c30 ts/Bold 13 lh23 CT WH "الحلويات"
+        T ~ 4,23 38x18 szHH fill=#655f55 ts/Medium 11 lh18 CT WH "72 منتج"
+     F 56:26933 "Category row 3" 0,288 342x134 row gap9 pad0/0/0/0 MIN/MIN szHH clip
+      F 56:26934 "تصنيف جديد" 0,0 108x134 col gap8 pad0/0/0/0 CENTER/CENTER szFF stroke=#cec5b4/1Idash4,4 rad18 clip
+       F 56:26935 "New category plus" 35,32.5 38x38 row gap0 pad0/0/0/0 CENTER/CENTER szFF fill=#eee8da rad12 clip
+        F 56:26936 "Plus" 9,9 20x20 ICON=1qqjcaa
+       T ~ 18.5,78.5 71x23 szHH fill=#625848 ts/Bold 13 lh23 CT WH "تصنيف جديد"
+      F 56:26939 "العناية الشخصية" 117,0 108x134 col gap5 pad10/0/8/0 MIN/CENTER szFF fill=#ffffff rad18 clip
+       F 56:26940 "Illustration surface" 10,10 88x65 szFF fill=#f2e8e0 rad12
+        F 56:26941 "العناية الشخصية · artwork" 13,3 62x58 ICON=1hmwqkr
+       F 56:26957 "Category label and count" 10,80 88x41 col gap0 pad0/0/0/0 MIN/CENTER szHH clip
+        T ~ 0,0 88x23 szHH fill=#292c30 ts/Bold 13 lh23 CT WH "العناية الشخصية"
+        T ~ 25,23 38x18 szHH fill=#655f55 ts/Medium 11 lh18 CT WH "27 منتج"
+      F 56:26960 "المجمدات" 234,0 108x134 col gap5 pad10/0/8/0 MIN/CENTER szFF fill=#ffffff rad18 clip
+       F 56:26961 "Illustration surface" 10,10 88x65 szFF fill=#e6eeea rad12
+        F 56:26962 "المجمدات · artwork" 13,3 62x58 ICON=18hc7da
+       F 56:26977 "Category label and count" 26,80 56x41 col gap0 pad0/0/0/0 MIN/CENTER szHH clip
+        T ~ 0,0 56x23 szHH fill=#292c30 ts/Bold 13 lh23 CT WH "المجمدات"
+        T ~ 8.5,23 39x18 szHH fill=#655f55 ts/Medium 11 lh18 CT WH "34 منتج"
+ F 56:26980 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:26988 "Bottom navigation area" 0,801 390x64 col gap0 pad0/0/0/0 MIN/CENTER
+  F 56:26989 "Floating bottom navigation" 24,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER szFF fill=#ffffff stroke=#ffffff/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+   F ~ "المزيد" 9,4 62x48 ICON=k5rggu
+   F ~ "الديون" 75,4 62x48 ICON=aoiatg
+   F ~ "الفواتير" 141,4 62x48 ICON=193ddr5
+   F 56:27005 "المنتجات · Active" 207,4 62x48 ICON=md9kup
+   F ~ "الرئيسية" 273,4 62x48 ICON=12qt0w8
+ F 56:27015 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:27017 "Backdrop" 0,0 390x891 fill=#000000@40
+ F 56:27018 "Bottom sheet" 0,493 390x398 fill=#f7f6f2 rad24/24/0/0
+  F 56:27019 "Handle" 174,10 42x4 fill=#e8e3d8 rad2
+  F 56:27020 "Icon" 167,31 56x56 fill=#f9e6e6 rad16
+   F 56:27021 "Icon / trash" 14,14 28x28 ICON=1aui3hg
+  T ~ 24,101 342x49 fill=#292c30 ts/Black 23 CC N "تأكيد الحذف"
+  T ~ 32,151 326x98 fill=#77766f ts/Regular 14 CC N "يستخدم بعد التحقق من إمكانية الحذف. تبقى السجلات المرتبطة محفوظة."
+  F 56:27025 "Action / تأكيد الحذف" 24,258 342x50 fill=#f9e6e6 rad14
+   T ~ 8,0 326x50 fill=#9e2a2b ts/Medium 15 CC N "تأكيد الحذف"
+  F 56:27027 "Action / إلغاء" 24,318 342x50 fill=#ffffff rad14
+   T ~ 8,0 326x50 fill=#292c30 ts/Medium 15 CC N "إلغاء"
+ F 56:27029 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

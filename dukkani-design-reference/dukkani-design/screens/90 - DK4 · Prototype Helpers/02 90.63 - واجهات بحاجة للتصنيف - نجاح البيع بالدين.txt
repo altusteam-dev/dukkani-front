@@ -1,0 +1,29 @@
+F 64:30528 "90.63 | واجهات بحاجة للتصنيف / نجاح البيع بالدين" 1314,48 390x891 fill=#f7f6f2 clip
+ F 64:30529 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 64:30537 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تم البيع بنجاح"
+ F 64:30542 "Scrollable content" 24,116 342x670 clip
+  F 64:30543 "Content" 0,0 342x670
+   F 64:30544 "Success icon" 126,24 90x90 fill=#e3f2ea rad45
+    F ~ "Icon / check" 23,23 44x44 ICON=136evyf
+   T ~ 0,130 342x46 fill=#292c30 ts/Black 23 CC N "تم اعتماد الفاتورة"
+   T ~ 0,176 342x30 fill=#77766f ts/Regular 13 CC N "#1043"
+   F 64:30550 "Summary" 0,220 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "إجمالي الفاتورة"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "112 ل.س"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N "دين كامل · 112 ل.س"
+   F 64:30554 "Action / مشاركة الفاتورة PDF" 0,358 342x48 fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "مشاركة الفاتورة PDF"
+   F 64:30556 "Action / عرض تفاصيل الفاتورة" 0,418 342x48 fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "عرض تفاصيل الفاتورة"
+   F 64:30558 "Action / العودة إلى الرئيسية" 0,478 342x48 ACT[ON_CLICK>NODE:NAVIGATE=40:4917] fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "العودة إلى الرئيسية"
+ F 64:30560 "Action / بيع جديد" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=44:5748] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "بيع جديد"
+ F 64:30562 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

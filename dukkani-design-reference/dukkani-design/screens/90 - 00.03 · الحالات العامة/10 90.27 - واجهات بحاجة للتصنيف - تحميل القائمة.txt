@@ -1,0 +1,46 @@
+F 56:26599 "90.27 | واجهات بحاجة للتصنيف / تحميل القائمة" 48,971 390x891 fill=#f7f6f2 clip
+ F 56:26600 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:26608 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:26610 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=n8li8f
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 26 RC N "المنتجات"
+ F 56:26614 "Skeleton 0" 24,116 342x68 fill=#ffffff rad14
+  F 56:26615 "Icon" 282,12 44x44 fill=#e8e3d8 rad10
+  F 56:26616 "Title" 112,14 156x12 fill=#e8e3d8 rad6
+  F 56:26617 "Subtitle" 170,38 98x8 fill=#e8e3d8 rad4
+  F 56:26618 "Value" 12,24 54x18 fill=#f7f6f2 rad6
+ F 56:26619 "Skeleton 1" 24,194 342x68 fill=#ffffff rad14
+  F 56:26615 "Icon" 282,12 44x44 fill=#e8e3d8 rad10
+  F 56:26616 "Title" 112,14 156x12 fill=#e8e3d8 rad6
+  F 56:26617 "Subtitle" 170,38 98x8 fill=#e8e3d8 rad4
+  F 56:26618 "Value" 12,24 54x18 fill=#f7f6f2 rad6
+ F 56:26624 "Skeleton 2" 24,272 342x68 fill=#ffffff rad14
+  F 56:26615 "Icon" 282,12 44x44 fill=#e8e3d8 rad10
+  F 56:26616 "Title" 112,14 156x12 fill=#e8e3d8 rad6
+  F 56:26617 "Subtitle" 170,38 98x8 fill=#e8e3d8 rad4
+  F 56:26618 "Value" 12,24 54x18 fill=#f7f6f2 rad6
+ F 56:26629 "Skeleton 3" 24,350 342x68 fill=#ffffff rad14
+  F 56:26615 "Icon" 282,12 44x44 fill=#e8e3d8 rad10
+  F 56:26616 "Title" 112,14 156x12 fill=#e8e3d8 rad6
+  F 56:26617 "Subtitle" 170,38 98x8 fill=#e8e3d8 rad4
+  F 56:26618 "Value" 12,24 54x18 fill=#f7f6f2 rad6
+ F 56:26634 "Skeleton 4" 24,428 342x68 fill=#ffffff rad14
+  F 56:26615 "Icon" 282,12 44x44 fill=#e8e3d8 rad10
+  F 56:26616 "Title" 112,14 156x12 fill=#e8e3d8 rad6
+  F 56:26617 "Subtitle" 170,38 98x8 fill=#e8e3d8 rad4
+  F 56:26618 "Value" 12,24 54x18 fill=#f7f6f2 rad6
+ F 56:26639 "Skeleton 5" 24,506 342x68 fill=#ffffff rad14
+  F 56:26615 "Icon" 282,12 44x44 fill=#e8e3d8 rad10
+  F 56:26616 "Title" 112,14 156x12 fill=#e8e3d8 rad6
+  F 56:26617 "Subtitle" 170,38 98x8 fill=#e8e3d8 rad4
+  F 56:26618 "Value" 12,24 54x18 fill=#f7f6f2 rad6
+ F 56:26644 "Skeleton 6" 24,584 342x68 fill=#ffffff rad14
+  F 56:26615 "Icon" 282,12 44x44 fill=#e8e3d8 rad10
+  F 56:26616 "Title" 112,14 156x12 fill=#e8e3d8 rad6
+  F 56:26617 "Subtitle" 170,38 98x8 fill=#e8e3d8 rad4
+  F 56:26618 "Value" 12,24 54x18 fill=#f7f6f2 rad6

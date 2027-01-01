@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class InventoryDemo {
+  static const summary = SummaryData(
+    'يوم العمل الحالي',
+    '11 ديسمبر',
+    'الدوام: 08:00 — 22:00',
+  );
+}

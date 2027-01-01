@@ -1,0 +1,27 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/import_products_demo.dart';
+
+/// استيراد المنتجات (90.98).
+class ImportProductsScreen extends StatelessWidget {
+  const ImportProductsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'استيراد المنتجات',
+    action: AppButton('اختيار ملف Excel', to: '/import/sheet'),
+    children: [
+      SummaryCard(ImportProductsDemo.summary),
+      const Gap(12),
+      InfoNote(
+        'يمكنك استخدام ملفك الخاص وربط أعمدته، دون الالتزام بقالب واحد.',
+        minHeight: 66,
+      ),
+      const Gap(12),
+      AppButton.card('تحميل القالب الاختياري'),
+      const Gap(12),
+      AppButton('اختيار ملف من الجهاز', height: 48, to: '/import/sheet'),
+    ],
+  );
+}

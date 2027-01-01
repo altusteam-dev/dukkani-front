@@ -1,0 +1,32 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+
+/// One of the three steps of an exchange (06.04 to 06.06).
+class ExchangePage extends StatelessWidget {
+  const ExchangePage({
+    super.key,
+    required this.step,
+    required this.action,
+    required this.children,
+  });
+
+  final int step;
+  final Widget action;
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'استبدال منتج',
+    titleSize: 26,
+    gap: 8,
+    action: action,
+    children: [
+      BodyText('الخطوة $step من 3', size: 12, line: 28),
+      const Gap(8),
+      StepBar(count: 3, current: step, height: 5),
+      const Gap(11),
+      ...children,
+    ],
+  );
+}

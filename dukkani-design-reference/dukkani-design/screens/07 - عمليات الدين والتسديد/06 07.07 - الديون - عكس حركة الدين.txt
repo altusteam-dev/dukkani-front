@@ -1,0 +1,24 @@
+F 54:22844 "07.07 | الديون / عكس حركة الدين" 1736,971 390x891 fill=#f7f6f2 clip
+ F 54:22845 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:22853 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "عكس حركة الدين"
+ F 54:22858 "Scrollable content" 24,116 342x670 clip
+  F 54:22859 "Content" 0,0 342x670
+   F 54:22860 "Row / الحركة المحددة" 0,0 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "الحركة المحددة"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "تسديد"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "1,500 ل.س"
+   F 54:22864 "Notice" 0,82 342x66 fill=#f7efe0 rad14
+    T ~ 14,8 314x50 fill=#8c5a12 ts/Regular 13 RC N "يعكس مبلغ القبض ويعيد أثره إلى رصيد المدين دون تكرار المبيعات."
+   T ~ 0,160 342x25 fill=#292c30 ts/Medium 14 RC N "ملاحظات"
+   F 54:22867 "Input / ملاحظات" 0,190 342x82 fill=#ffffff rad13
+    T ~ 14,4 314x74 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+ F 54:22869 "Action / تأكيد العكس" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=29:1969] fill=#f9e6e6 rad14
+  T ~ 8,0 326x52 fill=#9e2a2b ts/Medium 15 CC N "تأكيد العكس"
+ F 54:22871 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

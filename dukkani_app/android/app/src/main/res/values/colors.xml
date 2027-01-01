@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Page colour of the app, so opening it does not flash another one. -->
+    <color name="launch_background">#F7F6F2</color>
+    <!-- Brand yellow behind the launcher icon. -->
+    <color name="launcher_background">#FCD24F</color>
+</resources>

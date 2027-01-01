@@ -1,0 +1,34 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/purchase_return_invoice_demo.dart';
+
+/// اختيار الفاتورة (06.10).
+class PurchaseReturnInvoiceScreen extends StatelessWidget {
+  const PurchaseReturnInvoiceScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'مرتجع جديد',
+    titleSize: 26,
+    gap: 4,
+    action: AppButton('متابعة', to: '/returns/purchase/items'),
+    children: [
+      BodyText('الخطوة 1 من 3', size: 12, line: 24),
+      const Gap(8),
+      StepBar(count: 3, current: 1),
+      const Gap(8),
+      FieldLabel('اختر فاتورة الشراء الأصلية.', line: 40),
+      const Gap(10),
+      SearchField(
+        bordered: true,
+        'رقم الفاتورة أو المنتج / الباركود',
+        scanTo: '/sale/lookup',
+      ),
+      const Gap(14),
+      SectionTitle('الفواتير المطابقة'),
+      const Gap(8),
+      RowList(PurchaseReturnInvoiceDemo.items, height: 72, strong: true),
+    ],
+  );
+}

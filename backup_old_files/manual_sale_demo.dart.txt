@@ -1,0 +1,45 @@
+/// Sample content only. Replace with real data later.
+library;
+
+class SaleProduct {
+  const SaleProduct(this.name, this.price, this.categoryId, {this.barcode});
+
+  final String name;
+
+  /// In Syrian pounds for each piece.
+  final int price;
+
+  /// Id of its category in the shop.
+  final String categoryId;
+  final String? barcode;
+
+  bool matches(String query) =>
+      name.contains(query) || (query.isNotEmpty && barcode == query);
+}
+
+abstract final class ManualSaleDemo {
+  static const products = [
+    SaleProduct('حليب كامل الدسم', 35, 'dairy', barcode: '6291041500213'),
+    SaleProduct('سكر أبيض 1 كغ', 42, 'food'),
+    SaleProduct('أرز 1 كغ', 55, 'food'),
+    SaleProduct('شاي أسود', 48, 'drinks'),
+    SaleProduct('مياه معدنية', 8, 'drinks'),
+    SaleProduct('زيت نباتي', 90, 'food'),
+    SaleProduct('بسكويت', 12, 'sweets'),
+    SaleProduct('قهوة', 65, 'drinks'),
+    SaleProduct('لبن زبادي', 12, 'dairy'),
+    SaleProduct('جبنة بيضاء', 70, 'dairy'),
+    SaleProduct('شوكولا بالحليب', 25, 'sweets'),
+    SaleProduct('مسحوق غسيل', 85, 'cleaning'),
+    SaleProduct('سائل جلي', 32, 'cleaning'),
+    SaleProduct('بندورة 1 كغ', 14, 'produce'),
+    SaleProduct('موز 1 كغ', 30, 'produce'),
+    SaleProduct('دجاج مجمد', 120, 'frozen'),
+    SaleProduct('بطاطا مقلية', 48, 'frozen'),
+    SaleProduct('مناديل ورقية', 16, 'personalCare'),
+    SaleProduct('شامبو 400 مل', 62, 'personalCare'),
+  ];
+
+  /// Quantities of a held invoice, by place in [products].
+  static const held = {0: 2, 1: 1};
+}

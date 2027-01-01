@@ -1,0 +1,19 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class SaleReturnSettleDemo {
+  static const summary = SummaryData(
+    'قيمة المرتجع',
+    '35 ل.س',
+    'فاتورة بيع #1042',
+  );
+  static const details = [
+    RowData('قيمة الرد', value: '35 ل.س'),
+    RowData('المبلغ المسترد نقداً', value: '35 ل.س'),
+    RowData('تعديل الدين', value: '0 ل.س'),
+  ];
+  static const method = 'نقداً';
+  static const currency = 'ليرة سورية';
+}

@@ -1,0 +1,7 @@
+/// Sample content only. Replace with real data later.
+library;
+
+abstract final class SalesDateFilterDemo {
+  static const from = '01/12/2026';
+  static const to = '11/12/2026';
+}

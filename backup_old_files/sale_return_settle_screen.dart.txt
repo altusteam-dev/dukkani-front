@@ -1,0 +1,55 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/sale_return_settle_demo.dart';
+
+/// التسوية (06.09).
+class SaleReturnSettleScreen extends StatelessWidget {
+  const SaleReturnSettleScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'تسوية المرتجع',
+    titleSize: 26,
+    gap: 4,
+    action: AppButton('اعتماد المرتجع', to: '/returns/done'),
+    children: [
+      BodyText('الخطوة 3 من 3', size: 12, line: 24),
+      const Gap(8),
+      StepBar(count: 3, current: 3),
+      const Gap(8),
+      FieldLabel('راجع أثر المرتجع قبل الاعتماد.', line: 40),
+      const Gap(8),
+      SummaryCard(SaleReturnSettleDemo.summary, large: true),
+      const Gap(12),
+      SectionTitle('التسوية المالية'),
+      const Gap(8),
+      DetailsCard(SaleReturnSettleDemo.details),
+      const Gap(17),
+      Halves(
+        AppField.picker(
+          bordered: true,
+          label: 'وسيلة الرد',
+          value: SaleReturnSettleDemo.method,
+          height: 48,
+          dense: true,
+        ),
+        AppField.picker(
+          bordered: true,
+          label: 'عملة الرد',
+          value: SaleReturnSettleDemo.currency,
+          height: 48,
+          dense: true,
+        ),
+        gap: 12,
+      ),
+      const Gap(51),
+      InfoNote(
+        'سيُعاد عدد 1 قطعة سليمة للمخزون.',
+        tone: Tone.positive,
+        size: 12,
+        minHeight: 52,
+      ),
+    ],
+  );
+}

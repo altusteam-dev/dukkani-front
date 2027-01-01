@@ -1,0 +1,15 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ProductCountQuantityDemo {
+  static const summary = SummaryData(
+    'مياه معدنية',
+    '48 قطعة',
+    'الكمية المسجلة عند العد',
+  );
+  static const countUnit = 'قطعة';
+  static const actualQuantity = '45';
+  static const rows = [RowData('فرق الكمية', value: '−3', tone: Tone.critical)];
+}

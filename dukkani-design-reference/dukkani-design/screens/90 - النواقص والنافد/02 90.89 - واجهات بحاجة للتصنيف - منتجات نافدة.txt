@@ -1,0 +1,64 @@
+F 45:6606 "90.89 | واجهات بحاجة للتصنيف / منتجات نافدة" 48,48 390x891 fill=#f7f6f2 clip
+ F 45:6607 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 45:6615 "Inventory header" 24,52 342x44
+  F 45:6616 "Back to products" 298,0 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+   F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+  T ~ 0,0 283x44 fill=#292c30 ts/Black 28 RC N "منتجات نافدة"
+ F 45:6621 "Inventory search" 24,112 342x48 fill=#ffffff rad16
+  F 45:6425 "Filter by category" 6,6 40x36 fill=#f7f6f2 rad10
+   F 45:6426 "Icon / filter" 10,8 20x20 ICON=1xllkf5
+  F ~ "Icon / search" 306,14 20x20 ICON=mdntx8
+  T ~ 56,0 240x48 fill=#77766f ts/Regular 14 RC N "ابحث عن منتج"
+ F 45:6633 "Inventory summary" 24,176 342x98 fill=#f0eae0 rad20
+  F 45:6634 "Inventory summary icon" 14,25 48x48 fill=#ffffff rad14
+   F ~ "Icon / box" 10,10 28x28 ICON=1x60see
+  T ~ 76,8 250x24 fill=#292c30 ts/Regular 14 RC N "المنتجات النافدة"
+  T ~ 76,28 250x43 fill=#292c30 ts/Bold 34 RC N "5"
+  T ~ 76,70 250x22 fill=#292c30 ts/Regular 12 RC N "صنف يحتاج للتزويد"
+ T ~ 145,290 221x30 fill=#292c30 ts/Black 20 RC N "المنتجات النافدة"
+ F 45:6650 "Inventory sort" 24,290 114x30
+  F 45:6454 "Icon / down" 0,7 15x15 ICON=sj0ox0
+  T ~ 18,0 96x30 fill=#77766f ts/Regular 12 LC N "حسب الأولوية"
+ F 45:6655 "Scrollable inventory list" 24,324 342x533 clip scrollVERTICAL
+  F 45:6656 "Inventory products" 0,0 342x477
+   F 45:6657 "Inventory / سكر أبيض 1 كغ" 0,0 342x67 fill=#ffffff rad14
+    F 45:6461 "Product icon tile" 288,12 42x42 fill=#e8e3d8 rad12
+     F 45:6462 "Icon / box" 10,10 22x22 ICON=v5yoh7
+    T ~ 110,11 166x25 fill=#292c30 ts/Bold 15 RC N "سكر أبيض 1 كغ"
+    T ~ 106,36 170x20 fill=#77766f ts/Regular 11 RC N "الأغذية · الحد الأدنى: 10"
+    F 45:6469 "Current stock" 12,15.5 56x36 fill=#f9e6e6 rad10
+     T ~ 0,0 56x36 fill=#9e2a2b ts/Bold 18 CC N "-2"
+   F 45:6669 "Inventory / حليب كامل الدسم" 0,75 342x67 fill=#ffffff rad14
+    F 45:6473 "Product icon tile" 288,12 42x42 fill=#e8e3d8 rad12
+     F ~ "Icon / box" 10,10 22x22 ICON=v5yoh7
+    T ~ 110,11 166x25 fill=#292c30 ts/Bold 15 RC N "حليب كامل الدسم"
+    T ~ 106,36 170x20 fill=#77766f ts/Regular 11 RC N "الألبان · الحد الأدنى: 5"
+    F 45:6481 "Current stock" 12,15.5 56x36 fill=#f9e6e6 rad10
+     T ~ 0,0 56x36 fill=#9e2a2b ts/Bold 18 CC N "0"
+   F 45:6681 "Inventory / زيت نباتي" 0,150 342x67 fill=#ffffff rad14
+    F 45:6485 "Product icon tile" 288,12 42x42 fill=#e8e3d8 rad12
+     F ~ "Icon / box" 10,10 22x22 ICON=v5yoh7
+    T ~ 110,11 166x25 fill=#292c30 ts/Bold 15 RC N "زيت نباتي"
+    T ~ 106,36 170x20 fill=#77766f ts/Regular 11 RC N "الأغذية · الحد الأدنى: 6"
+    F 45:6493 "Current stock" 12,15.5 56x36 fill=#f9e6e6 rad10
+     T ~ 0,0 56x36 fill=#9e2a2b ts/Bold 18 CC N "0"
+   F 45:6693 "Inventory / مياه معدنية" 0,225 342x67 fill=#ffffff rad14
+    F 45:6497 "Product icon tile" 288,12 42x42 fill=#e8e3d8 rad12
+     F ~ "Icon / box" 10,10 22x22 ICON=v5yoh7
+    T ~ 110,11 166x25 fill=#292c30 ts/Bold 15 RC N "مياه معدنية"
+    T ~ 106,36 170x20 fill=#77766f ts/Regular 11 RC N "المشروبات · الحد الأدنى: 12"
+    F 45:6505 "Current stock" 12,15.5 56x36 fill=#f9e6e6 rad10
+     T ~ 0,0 56x36 fill=#9e2a2b ts/Bold 18 CC N "0"
+   F 45:6705 "Inventory / مناديل ورقية" 0,300 342x67 fill=#ffffff rad14
+    F 45:6509 "Product icon tile" 288,12 42x42 fill=#e8e3d8 rad12
+     F ~ "Icon / box" 10,10 22x22 ICON=v5yoh7
+    T ~ 110,11 166x25 fill=#292c30 ts/Bold 15 RC N "مناديل ورقية"
+    T ~ 106,36 170x20 fill=#77766f ts/Regular 11 RC N "العناية الشخصية · الحد الأدنى: 5"
+    F 45:6517 "Current stock" 12,15.5 56x36 fill=#f9e6e6 rad10
+     T ~ 0,0 56x36 fill=#9e2a2b ts/Bold 18 CC N "0"
+ F 45:6717 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

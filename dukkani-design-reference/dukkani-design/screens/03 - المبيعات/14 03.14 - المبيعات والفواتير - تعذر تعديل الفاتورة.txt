@@ -1,0 +1,24 @@
+F 54:21778 "03.14 | المبيعات والفواتير / تعذر تعديل الفاتورة" 470,1894 390x891 fill=#f7f6f2 clip
+ F 54:21779 "Shared status bar" 24,7 342x34 clip
+  I 54:21780 "Notch" 0,0 342x30
+  F 54:21781 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 54:21785 "Indicator" 265,8 6x6
+  I 54:21786 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21787 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:21788 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:21791 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تعذر تعديل الفاتورة"
+ F 54:21792 "Scrollable content" 24,116 342x670 clip
+  F 54:21793 "Content" 0,0 342x670
+   F 54:21794 "Summary" 0,0 342x126 fill=#f7efe0 rad20
+    T 54:21795 16,8 310x28 fill=#8c5a12 ts/Regular 14 RC N "الفاتورة #1042"
+    T 54:21796 16,35 310x48 fill=#8c5a12 ts/Bold 30 RC N "توجد روابط"
+    T 54:21797 16,85 310x31 fill=#8c5a12 ts/Regular 12 RC N "مرتجعات أو تسديدات لاحقة"
+   F 54:21798 "Row / مرتجع بيع" 0,138 342x54 fill=#ffffff rad14
+    T 54:21799 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "مرتجع بيع"
+    T 54:21800 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "#87"
+   F 54:21801 "Notice" 0,202 342x66 fill=#e8e3d8 rad14
+    T 54:21802 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "عالج العمليات المرتبطة أولاً. لم تتغير بيانات الفاتورة."
+ F 54:21803 "Action / عرض العمليات المرتبطة" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:9881] fill=#fcd24f rad14
+  T 54:21804 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "عرض العمليات المرتبطة"
+ F 54:21805 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:21806 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,25 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/personal_categories_demo.dart';
+
+/// التصنيفات الشخصية (09.22).
+class PersonalCategoriesScreen extends StatelessWidget {
+  const PersonalCategoriesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'التصنيفات الشخصية',
+    action: AppButton('تصنيف جديد', to: '/expenses/categories/add'),
+    children: [
+      RowList(
+        PersonalCategoriesDemo.rows,
+        height: 54,
+        gap: 10,
+        onPick: context.picksValue
+            ? (row) => Navigator.of(context).pop(row.title)
+            : null,
+      ),
+    ],
+  );
+}

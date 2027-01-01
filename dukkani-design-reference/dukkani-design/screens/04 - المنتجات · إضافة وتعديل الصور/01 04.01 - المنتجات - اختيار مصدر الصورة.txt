@@ -1,0 +1,75 @@
+F 102:8056 "04.01 | المنتجات / اختيار مصدر الصورة" 1736,48 390x891 fill=#f7f6f2 clip
+ F 102:8057 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 102:8065 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 102:8066 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 102:8069 24,52 283x48 fill=#292c30 ts/Black 27 RC N "إضافة منتج"
+ F 102:8070 "Action / حفظ المنتج" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=46:6921] fill=#fcd24f rad14
+  T 102:8071 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "حفظ المنتج"
+ F 102:8072 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 102:8073 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 102:8074 "Scrollable product form" 24,116 342x671 clip scrollVERTICAL
+  F 102:8075 "Scrollable content" 0,120 342x670 clip scrollVERTICAL
+   F 102:8076 "Content" 0,0 342x946
+    T 102:7814 0,0 342x25 fill=#292c30 ts/Medium 14 RC N "اسم المنتج *"
+    F 102:7815 "Input / اسم المنتج *" 0,30 342x50 fill=#ffffff rad13
+     T 102:7816 14,4 314x42 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+    T 102:7817 0,92 342x25 fill=#292c30 ts/Medium 14 RC N "الباركود — اختياري"
+    F 102:7818 "Input / الباركود — اختياري" 0,122 342x50 fill=#ffffff rad13
+     T 102:7819 14,4 314x42 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+    F 102:7820 "Action / مسح أو توليد باركود داخلي" 0,184 342x48 fill=#ffffff rad14
+     T 102:7821 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "مسح أو توليد باركود داخلي"
+    T 102:7822 0,244 342x25 fill=#292c30 ts/Medium 14 RC N "التصنيف"
+    F 102:7823 "Input / التصنيف" 0,274 342x50 fill=#ffffff rad13
+     F 102:7751 "Icon / down" 12,15 20x20 ICON=13bls95
+     T 102:7754 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "اختر التصنيف"
+    T 102:7828 0,336 342x25 fill=#292c30 ts/Medium 14 RC N "وحدة القياس *"
+    F 102:7829 "Input / وحدة القياس *" 0,366 342x50 fill=#ffffff rad13
+     F 102:7757 "Icon / down" 12,15 20x20 ICON=13bls95
+     T 102:7760 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "قطعة"
+    T 102:7834 0,428 342x28 fill=#292c30 ts/Medium 14 RC N "أساس التسعير"
+    F 102:7835 "Action / ثابت بالليرة" 175,462 167x44 fill=#fcd24f rad14
+     T 102:7836 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "ثابت بالليرة"
+    F 102:7837 "Action / مرتبط بالدولار" 0,462 167x44 fill=#ffffff rad14
+     T 102:7838 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "مرتبط بالدولار"
+    T 102:7839 0,518 342x25 fill=#292c30 ts/Medium 14 RC N "سعر البيع *"
+    F 102:7840 "Input / سعر البيع *" 0,548 342x50 fill=#ffffff rad13
+     T 102:7841 14,4 314x42 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+    T 102:7842 0,610 342x25 fill=#292c30 ts/Medium 14 RC N "تكلفة الشراء *"
+    F 102:7843 "Input / تكلفة الشراء *" 0,640 342x50 fill=#ffffff rad13
+     T 102:7844 14,4 314x42 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+    T 102:7845 0,702 342x25 fill=#292c30 ts/Medium 14 RC N "الكمية الأولية"
+    F 102:7846 "Input / الكمية الأولية" 0,732 342x50 fill=#ffffff rad13
+     T 102:7847 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "0"
+    T 102:7848 0,794 342x25 fill=#292c30 ts/Medium 14 RC N "الحد الأدنى"
+    F 102:7849 "Input / الحد الأدنى" 0,824 342x50 fill=#ffffff rad13
+     T 102:7850 14,4 314x42 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+    F 102:7851 "Action / إضافة صورة أو وحدات تعبئة" 0,886 342x48 fill=#ffffff rad14
+     T 102:7852 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "إضافة صورة أو وحدات تعبئة"
+  F 102:8116 "Product image / Empty" 0,0 342x104 fill=#ffffff stroke=#e8e3d8/1I rad12 clip
+   F 102:7956 "Image / Empty placeholder" 254,14 76x76 fill=#f7f6f2 stroke=#c9bba0/1Idash4,4 rad10 clip
+    F 102:7787 "Icon / Image" 21,18 34x34 ICON=aats19
+    F 102:7792 "Icon / Add" 44,45 23x23 fill=#d9b65d rad11.5 clip
+     F 102:7793 "Plus" 5,5 13x13 ICON=2bemgw
+   T 102:7965 52,13 188x27 fill=#292c30 Noto Sans Arabic/Medium 17 RC N "صورة المنتج"
+   T 102:7966 52,40 188x20 fill=#858178 Noto Sans Arabic/Regular 13 RC N "اختيارية"
+   T 102:7967 52,65 188x24 fill=#95773c Noto Sans Arabic/Medium 14 RC N "+ إضافة صورة"
+ F 102:8129 "Overlay / Image source" 0,0 390x891 clip
+  R 102:8130 "Overlay / Backdrop" 0,0 390x891 op38 fill=#292c30
+  F 102:8131 "Bottom sheet / Product image" 0,641 390x250 fill=#f7f6f2 rad24/24/0/0 clip
+   R 102:8132 "Sheet / Drag handle" 174,10 42x4 fill=#c6c1b5 rad2
+   T 102:8133 24,27 342x36 fill=#292c30 Noto Sans Arabic/Medium 22 RC N "إضافة صورة المنتج"
+   F 102:8134 "Action / التقاط صورة" 24,76 342x56 fill=#ffffff stroke=#e8e3d8/1I rad10 clip
+    F 102:8135 "Icon / Background" 294,10 36x36 fill=#ede4cc rad8 clip
+     F 102:8136 "Icon" 7,7 22x22 ICON=rxvnu6
+    T 102:8140 35,0 246x56 fill=#292c30 Noto Sans Arabic/Regular 16 RC N "التقاط صورة"
+    F 102:8141 "Chevron" 10,19 18x18 ICON=13pjmf3
+   F 102:8143 "Action / اختيار من المعرض" 24,144 342x56 fill=#ffffff stroke=#e8e3d8/1I rad10 clip
+    F 102:8144 "Icon / Background" 294,10 36x36 fill=#ede4cc rad8 clip
+     F 102:8145 "Icon" 7,7 22x22 ICON=1yhf345
+    T 102:8150 35,0 246x56 fill=#292c30 Noto Sans Arabic/Regular 16 RC N "اختيار من المعرض"
+    F 102:8151 "Chevron" 10,19 18x18 ICON=13pjmf3
+   R 102:8153 "Android / Gesture handle" 141,236 108x4 fill=#292c30 rad2

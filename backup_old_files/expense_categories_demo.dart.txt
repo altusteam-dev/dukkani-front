@@ -1,0 +1,19 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ExpenseCategoriesDemo {
+  static const rows = [
+    RowData('ضرائب مدفوعة'),
+    RowData('إيجار', to: '/expenses/categories/edit'),
+    RowData('كهرباء وأمبيرات', to: '/expenses/categories/edit'),
+    RowData('رواتب'),
+    RowData('نقل', to: '/expenses/categories/edit'),
+    RowData('صيانة'),
+    RowData('اتصالات'),
+    RowData('تنظيف'),
+    RowData('أكياس وتغليف'),
+    RowData('أخرى'),
+  ];
+}

@@ -1,0 +1,16 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class WorkDaySettingsDemo {
+  static const start = '08:00';
+  static const end = '22:00';
+  static const rows = [
+    RowData(
+      'نهاية دورة يوم العمل',
+      subtitle: 'بعد ساعتين من نهاية الدوام',
+      value: '00:00',
+    ),
+  ];
+}

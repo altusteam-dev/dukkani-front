@@ -1,0 +1,15 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class StandaloneReturnDemo {
+  static const product = RowData(
+    'حليب كامل الدسم',
+    subtitle: 'آخر تكلفة شراء: 28 ل.س',
+    value: '35 ل.س',
+  );
+  static const quantity = '1';
+  static const refund = '35 ل.س';
+  static const reason = 'تعذر تحديد فاتورة البيع';
+}

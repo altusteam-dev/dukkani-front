@@ -1,0 +1,7 @@
+/// Sample content only. Replace with real data later.
+library;
+
+abstract final class ExportReportDemo {
+  static const report = 'تقرير المبيعات';
+  static const period = 'يوم العمل الحالي';
+}

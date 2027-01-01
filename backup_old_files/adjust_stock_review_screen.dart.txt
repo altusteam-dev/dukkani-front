@@ -1,0 +1,22 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/adjust_stock_review_demo.dart';
+
+/// اعتماد تسوية المخزون (04.21).
+class AdjustStockReviewScreen extends StatelessWidget {
+  const AdjustStockReviewScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'اعتماد تسوية المخزون',
+    action: AppButton('اعتماد التسوية', to: '/products/details'),
+    children: [
+      RowList(AdjustStockReviewDemo.rows, height: 54, gap: 10),
+      const Gap(10),
+      SummaryCard(AdjustStockReviewDemo.summary, tone: Tone.caution),
+      const Gap(12),
+      InfoNote('تسجل الحركة مرة واحدة مع الاحتفاظ بمرجعها.', minHeight: 66),
+    ],
+  );
+}

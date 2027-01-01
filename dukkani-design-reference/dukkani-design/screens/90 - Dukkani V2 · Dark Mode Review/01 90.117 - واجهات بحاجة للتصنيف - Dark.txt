@@ -1,0 +1,87 @@
+F 59:29229 "90.117 | واجهات بحاجة للتصنيف / Dark" 1736,48 390x891 fill=#111111 clip
+ F 59:29230 "Home header" 24,52 342x54
+  T ~ 176,0 166x54 fill=#f5f5f5 ts/Black 32 RC N "الرئيسية"
+  F 59:29232 "Date indicator" 0,11 115x30 fill=#1d1d1d rad10
+   T ~ 8,8 75x14 fill=#b8b8b8 ts/Regular 11 LT WH "الأربعاء، 9 ديسمبر"
+   F 59:29234 "Calendar" 93.5,7.5 15x15 ICON=15omhz3
+  F 59:29238 "Notifications" 124,11 30x30 fill=#1d1d1d rad10
+   V 59:29239 "Bell" 8.8,8 12.3x14 ICON=1h028br
+   E ~ "Unread indicator" 22,2 7x7 fill=#ff0004
+ F 59:29241 "Primary sales card" 24,116 342x160 fill=#1d1d1d rad20
+  T ~ 16,10 310x25 fill=#b8b8b8 ts/Regular 14 RC N "مـرحـبًـا  ، قصي خضرة"
+  T ~ 16,34 310x39 fill=#f5f5f5 ts/Bold 26 RC N "محل الـنمر"
+  F 59:29244 "Primary action / Scan barcode" 12,77 318x70 ACT[ON_CLICK>NODE:NAVIGATE=43:5315] fill=#fcd24f rad15
+   F 59:29245 "Barcode icon tile" 263,10 45x50 fill=#fcd24f rad13
+    F 59:29246 "Barcode scanner" 7.5,10 30x30 ICON=vlm2fc
+   T ~ 45,8 206x29 fill=#171717 ts/Bold 18 lh28 RC N "مسح الباركود"
+   T ~ 45,36 206x24 fill=#44370f ts/Regular 12 lh19 RC N "ابدأ عملية بيع جديدة"
+   F 59:29250 "Open scanner" 10,26 18x18 ICON=10ftq2a
+ F 59:29252 "Quick actions" 0,280 390x124 col gap0 pad12/24/0/24 MIN/MIN
+  F 59:29253 "Two-column action row" 24,12 342x112 row gap12 pad0/0/0/0 MIN/MIN szFF clip
+   F 59:29254 "USD exchange rate" 0,0 165x112 ACT[ON_CLICK>NODE:NAVIGATE=44:5984] col gap0 pad10/14/10/14 SPACE_BETWEEN/MAX szFF fill=#1d1d1d rad18 clip
+    F 59:29255 "Rate heading row" 14,10 137x24 row gap0 pad0/0/0/0 SPACE_BETWEEN/CENTER szFH clip
+     F 59:29256 "Exchange arrows" 0,3.5 17x17 op70 ICON=1umq8fi
+     T ~ 57,0 80x24 szHH fill=#f5f5f5 ts/Medium 13 lh24 RT WH "سعر الدولار الآن"
+    F 59:29259 "Rate value" 36,41.5 115x34 row gap4 pad0/0/0/0 MIN/BASELINE szHH clip
+     T ~ 0,10 27x22 szHH fill=#b8b8b8 ts/Medium 12 lh22 RT WH "ل.س"
+     T ~ 31,0 84x34 szHH fill=#f5f5f5 ts/Bold 25 lh34 RT WH "152.50"
+    F 59:29262 "Rate update" 60,83 91x19 row gap5 pad0/0/0/0 MIN/CENTER szHH clip
+     T ~ 0,0 81x19 szHH fill=#b8b8b8 ts/Regular 11 lh19 RT WH "آخر تحديث  10:40"
+     E ~ "Rate update dot" 86,7 5x5 szFF fill=#2c2616
+   F 59:29265 "Manual invoice action" 177,0 165x112 ACT[ON_CLICK>NODE:NAVIGATE=44:5748] col gap0 pad10/14/10/14 SPACE_BETWEEN/MAX szFF fill=#1d1d1d rad18 clip
+    F 59:29266 "Manual action symbols" 14,10 137x34 row gap0 pad0/0/0/0 SPACE_BETWEEN/CENTER szFH clip
+     F 59:29267 "Open manual invoice" 0,8 18x18 op66 ICON=pavd21
+     F 59:29269 "Receipt-plus tile" 103,0 34x34 row gap0 pad0/0/0/0 CENTER/CENTER szFF fill=#262626 rad10 clip
+      F 59:29270 "Receipt plus" 6.5,6.5 21x21 ICON=1irsfys
+    F 59:29272 "Manual action copy" 63,57 88x45 col gap0 pad0/0/0/0 MIN/MAX szHH clip
+     T ~ 9,0 79x26 szHH fill=#f5f5f5 ts/Bold 16 lh26 RT WH "فاتورة يدوية"
+     T ~ 0,26 88x19 szHH fill=#b8b8b8 ts/Regular 11 lh19 RT WH "إدخال الأصناف يدويًا"
+ F 59:29275 "Recent invoices header" 24,424 342x48 clip
+  F 59:29276 "View all invoices" 0,0 92x48 ACT[ON_CLICK>NODE:NAVIGATE=59:29679] row gap5 pad0/0/0/0 MIN/CENTER clip
+   F 59:29277 "Left chevron" 0,16.5 15x15 op73 ICON=uh10sv
+   T ~ 20,12 54x24 szHH fill=#f5f5f5 ts/Medium 13 lh24 RT WH "عرض الكل"
+  T ~ 160,4 182x40 fill=#f5f5f5 ts/Black 24 lh40 RC N "آخر الفواتير"
+ F 59:29281 "Invoice search" 24,480 342x48 fill=#1d1d1d stroke=#707070/1I rad15
+  F 59:29282 "Icon / search" 307,14 20x20 ICON=gfiazl
+  T ~ 14,0 283x48 fill=#b8b8b8 ts/Regular 13 RC N "ابحث عن فاتورة"
+ F 59:29286 "Latest invoices / 3 items" 24,540 342x216
+  F 59:29287 "Invoice #1042" 0,0 342x72
+   F 59:29288 "Receipt icon tile" 300,14 42x42 fill=#262626 rad13
+    F 59:29289 "Icon / receipt" 11,11 20x20 ICON=14zilj8
+   T ~ 113,9 175x27 fill=#f5f5f5 ts/Medium 16 RC N "بيع مباشر"
+   T ~ 113,36 175x22 fill=#b8b8b8 ts/Regular 11 RC N "#1042  ·  10:45 ص"
+   T ~ 0,8 111x28 fill=#f5f5f5 ts/Bold 15 LC N "450 ل.س"
+   F 59:29295 "Payment status" 0,39 61x22 fill=#192d21 rad7
+    T ~ 0,0 61x22 fill=#a0dbb5 ts/Medium 11 CC N "مدفوع"
+   R ~ "Divider" 0,71 342x1 fill=#303030
+  F 59:29298 "Invoice #1041" 0,72 342x72
+   F 59:29299 "Receipt icon tile" 300,14 42x42 fill=#262626 rad13
+    F ~ "Icon / receipt" 11,11 20x20 ICON=14zilj8
+   T ~ 113,9 175x27 fill=#f5f5f5 ts/Medium 16 RC N "أبو سامر الحلبي"
+   T ~ 113,36 175x22 fill=#b8b8b8 ts/Regular 11 RC N "#1041  ·  10:12 ص"
+   T ~ 0,8 111x28 fill=#f5f5f5 ts/Bold 15 LC N "1,285 ل.س"
+   F 59:29306 "Payment status" 0,39 44x22 fill=#30281a rad7
+    T ~ 0,0 44x22 fill=#f2d28b ts/Medium 11 CC N "جزئي"
+   R ~ "Divider" 0,71 342x1 fill=#303030
+  F 59:29309 "Invoice #1040" 0,144 342x72
+   F 59:29310 "Receipt icon tile" 300,14 42x42 fill=#262626 rad13
+    F ~ "Icon / receipt" 11,11 20x20 ICON=14zilj8
+   T ~ 113,9 175x27 fill=#f5f5f5 ts/Medium 16 RC N "خالد المنجد"
+   T ~ 113,36 175x22 fill=#b8b8b8 ts/Regular 11 RC N "#1040  ·  09:30 ص"
+   T ~ 0,8 111x28 fill=#f5f5f5 ts/Bold 15 LC N "820 ل.س"
+   F 59:29317 "Payment status" 0,39 44x22 fill=#352323 rad7
+    T ~ 0,0 44x22 fill=#f5b0ae ts/Medium 11 CC N "دين"
+   R ~ "Divider" 0,71 342x1 fill=#303030
+ F 59:29320 "iPhone-status-bar(upper)" 24,7 342x34 HIDDEN
+ F 59:29328 "Bottom navigation area" 0,801 390x64 col gap0 pad0/0/0/0 MIN/CENTER
+  F 59:29329 "Floating bottom navigation" 24,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER szFF fill=#1d1d1d stroke=#303030/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+   F 59:29330 "المزيد" 9,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=59:30051] ICON=z7ea2u
+   F 59:29335 "الديون" 75,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=59:29874] ICON=1a288d8
+   F 59:29340 "الفواتير" 141,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=59:29679] ICON=u4h5h5
+   F 59:29345 "المنتجات" 207,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=59:29383] ICON=1xfbsp7
+   F 59:29350 "الرئيسية · Active" 273,4 62x48 ICON=123kavp
+ F 59:29355 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#f5f5f5 rad2
+ F 60:30286 "DK31 · Dark status bar" 24,7 342x34 clip
+  T ~ 0,7 31x18 fill=#f5f5f3 ts/Black 14 LT WH "9:41"
+  F 60:30288 "Frame" 273,10 69x16 ICON=5llx7s

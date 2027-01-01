@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class RestoreFailedDemo {
+  static const summary = SummaryData(
+    'نتيجة التحقق',
+    'ملف غير صالح',
+    'الملف تالف أو غير متوافق',
+  );
+}

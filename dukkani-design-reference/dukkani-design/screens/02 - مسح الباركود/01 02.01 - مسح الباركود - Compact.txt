@@ -1,0 +1,84 @@
+F 43:5315 "02.01 | مسح الباركود / Compact" 892,48 390x891 fill=#282b2c clip
+ F 43:5316 "Camera / Replace with live preview" 0,0 390x891 fill=#343736 clip
+  R 43:5317 "Shelf 0" 0,275 390x8 fill=#171918
+  R 43:5318 "Product preview" 12,130 78x145 fill=#777569@28 rad8
+  R 43:5319 "Product label" 22,168 58x65 fill=#d5d0bf@13 rad4
+  R 43:5320 "Product preview" 106,130 78x145 fill=#676d62@28 rad8
+  R 43:5321 "Product label" 116,168 58x65 fill=#d5d0bf@13 rad4
+  R 43:5322 "Product preview" 200,130 78x145 fill=#81765b@28 rad8
+  R 43:5323 "Product label" 210,168 58x65 fill=#d5d0bf@13 rad4
+  R 43:5324 "Product preview" 294,130 78x145 fill=#5f676a@28 rad8
+  R 43:5325 "Product label" 304,168 58x65 fill=#d5d0bf@13 rad4
+  R 43:5326 "Shelf 1" 0,455 390x8 fill=#171918
+  R 43:5327 "Product preview" 12,310 78x145 fill=#676d62@28 rad8
+  R 43:5328 "Product label" 22,348 58x65 fill=#d5d0bf@13 rad4
+  R 43:5329 "Product preview" 106,310 78x145 fill=#81765b@28 rad8
+  R 43:5330 "Product label" 116,348 58x65 fill=#d5d0bf@13 rad4
+  R 43:5331 "Product preview" 200,310 78x145 fill=#5f676a@28 rad8
+  R 43:5332 "Product label" 210,348 58x65 fill=#d5d0bf@13 rad4
+  R 43:5333 "Product preview" 294,310 78x145 fill=#777569@28 rad8
+  R 43:5334 "Product label" 304,348 58x65 fill=#d5d0bf@13 rad4
+  R 43:5335 "Shelf 2" 0,635 390x8 fill=#171918
+  R 43:5336 "Product preview" 12,490 78x145 fill=#81765b@28 rad8
+  R 43:5337 "Product label" 22,528 58x65 fill=#d5d0bf@13 rad4
+  R 43:5338 "Product preview" 106,490 78x145 fill=#5f676a@28 rad8
+  R 43:5339 "Product label" 116,528 58x65 fill=#d5d0bf@13 rad4
+  R 43:5340 "Product preview" 200,490 78x145 fill=#777569@28 rad8
+  R 43:5341 "Product label" 210,528 58x65 fill=#d5d0bf@13 rad4
+  R 43:5342 "Product preview" 294,490 78x145 fill=#676d62@28 rad8
+  R 43:5343 "Product label" 304,528 58x65 fill=#d5d0bf@13 rad4
+  R 43:5344 "Camera dimming overlay" 0,0 390x891 fill=#000000@20
+ F 43:5359 "Scanner header" 24,52 342x44
+  F 43:5360 "Flashlight / Off" 0,0 88x44 fill=#292c30 rad14
+   F 43:5361 "flash" 11,11 22x22 ICON=ztnjmb
+   T 43:5441 35,0 43x44 fill=#ffffff ts/Regular 12 CC N "فلاش"
+  F 43:5364 "Back to home" 298,0 44x44 ACT[ON_CLICK>NODE:NAVIGATE=40:4917] fill=#292c30 rad14
+   F 43:5365 "back" 11,11 22x22 ACT[ON_CLICK>BACK] ICON=18jyon
+  T 43:5368 96,0 194x44 fill=#ffffff ts/Black 19 CC N "مسح الباركود"
+ F 43:5369 "Barcode viewfinder" 48,240 294x167
+  F 43:5370 "Scan frame corners" 0,0 294x167 clip
+   G 43:5371 "Group" 2,2 290x163
+    V 43:5372 "Vector" 0,0 35x35 ICON=1ngxedy
+    V 43:5373 "Vector" 255,0 35x35 ICON=1w4adb6
+    V 43:5374 "Vector" 0,128 35x35 ICON=1pixr5u
+    V 43:5375 "Vector" 255,128 35x35 ICON=1svtu2e
+  R 43:5376 "Scanning laser" 12,83 270x2 fill=#fcd24f rad1
+ T 43:5377 24,419 342x32 fill=#ffffff ts/Regular 14 CC N "وجّه الكاميرا نحو الباركود"
+ F 43:5378 "Toast / Product added" 113,469 164x34 fill=#e3f2ea rad17
+  F 43:5379 "Success check" 135,9 16x16 ICON=mjhbyj
+  T 43:5382 8,0 122x34 fill=#1f6b43 ts/Bold 12 CC N "تمت إضافة المنتج"
+ F 43:5383 "Quick scanner controls" 24,574 342x44
+  F 43:5384 "Enter barcode manually" 0,0 44x44 fill=#292c30 rad14
+   F 43:5385 "keyboard" 11,11 22x22 ICON=1mzyse1
+  F 43:5389 "Undo last scanned item" 186,0 156x44 fill=#292c30 rad13
+   F 43:5390 "Undo icon" 126,13 18x18 ICON=bz6x5c
+   T 43:5393 8,0 112x44 fill=#ffffff ts/Bold 12 CC N "تراجع عن آخر مسح"
+ F 43:5394 "Bottom sheet / Compact" 0,630 390x261 fill=#f7f6f2 rad24/24/0/0 clip
+  R 43:5395 "Sheet drag handle" 174,10 42x4 fill=#d1cec5 rad2
+  T 43:5396 145,15 221x28 fill=#292c30 ts/Black 18 RC N "آخر منتج"
+  T 43:5397 145,39 221x17 fill=#77766f ts/Regular 12 RC N "20 قطعة · 8 أصناف"
+  F 43:5468 "Expand sheet" 24,16 112x44 ACT[ON_CLICK>NODE:NAVIGATE=43:5484;ON_DRAG>NODE:NAVIGATE=43:5484] fill=#e8e3d8 rad12
+   F 43:5469 "Expand chevron" 9,15 20x16 ICON=1j84mdk
+   T 43:5471 31,0 75x44 fill=#292c30 ts/Regular 13 CC N "عرض الكل"
+  F 43:5472 "Product / حليب كامل الدسم" 24,65 342x60 ACT[ON_CLICK>NODE:OVERLAY=64:30839] fill=#ffffff stroke=#fcd24f/1.5I rad14
+   F 43:5473 "Quantity / Increase" 6,8 44x44 fill=#fcecc0 rad10
+    F 43:5474 "plus" 11,11 22x22 ICON=1vz49rx
+   T 43:5477 50,8 44x44 fill=#292c30 ts/Bold 19 CC N "2"
+   F 43:5478 "Quantity / Decrease" 94,8 44x44 fill=#e8e3d8 rad10
+    F 43:5479 "minus" 11,11 22x22 ICON=1uyvgu0
+   T 43:5482 149,7 179x25 fill=#292c30 ts/Bold 15 RC N "حليب كامل الدسم"
+   T 43:5483 149,32 179x21 fill=#77766f ts/Regular 12 RC N "35 ل.س / قطعة"
+  R 43:5422 "Summary divider" 24,128 342x1 fill=#e8e3d8
+  T 43:5423 205,130 161x35 fill=#77766f ts/Bold 14 RC N "إجمالي الفاتورة"
+  T 43:5424 24,129 104x37 fill=#292c30 ts/Bold 28 LC N "624"
+  T 43:5425 105,135 44x30 fill=#292c30 ts/Regular 14 LC N "ل.س"
+  F 43:5426 "Continue to checkout" 24,171 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:18351] fill=#fcd24f rad16
+   T 43:5427 54,0 234x52 fill=#292c30 ts/Bold 17 CC N "متابعة البيع"
+   F 43:5428 "Continue arrow" 16,16 20x20 ICON=ggiaao
+  R 43:5431 "Android navigation handle" 141,245 108x4 fill=#292c30 rad2
+ F 43:5432 "Status bar / Shared design" 0,0 390x44
+  F 43:5433 "iPhone-status-bar(upper)" 24,7 342x34 clip
+   I 43:5434 "Notch" 0,0 342x30
+   F 43:5435 "Status Icons" 273,11 69x14 ICON=19t817p
+   I 43:5439 "Indicator" 265,8 6x6
+   I 43:5440 "Time / Light" -2,7 32x21 ICON=rzoml5

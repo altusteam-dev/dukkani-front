@@ -1,0 +1,24 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/expenses_report_demo.dart';
+
+/// تقرير المصروفات (08.07).
+class ExpensesReportScreen extends StatelessWidget {
+  const ExpensesReportScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'تقرير المصروفات',
+    action: AppButton('تصدير التقرير', to: '/reports/export'),
+    children: [
+      PeriodField('يوم العمل الحالي', to: '/reports/period'),
+      const Gap(12),
+      SummaryCard(ExpensesReportDemo.summary, icon: AppIcons.settings),
+      const Gap(12),
+      SectionTitle('تفاصيل التقرير', line: 34, bold: true),
+      const Gap(6),
+      RowList(ExpensesReportDemo.rows),
+    ],
+  );
+}

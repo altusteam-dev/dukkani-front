@@ -1,0 +1,16 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ReportPeriodDemo {
+  static const rows = [
+    RowData('يوم العمل الحالي', back: true),
+    RowData('يوم العمل السابق', back: true),
+    RowData('هذا الأسبوع', back: true),
+    RowData('هذا الشهر', back: true),
+    RowData('هذه السنة', back: true),
+  ];
+  static const from = '01/12/2026';
+  static const to = '11/12/2026';
+}

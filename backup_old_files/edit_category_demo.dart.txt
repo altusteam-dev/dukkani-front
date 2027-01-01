@@ -1,0 +1,10 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class EditCategoryDemo {
+  static const name = 'مستلزمات المطبخ';
+  static const icon = 'أيقونة تصنيف';
+  static const rows = [RowData('عدد المنتجات', value: '12')];
+}

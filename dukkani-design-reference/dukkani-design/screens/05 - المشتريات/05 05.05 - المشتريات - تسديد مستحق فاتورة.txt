@@ -1,0 +1,40 @@
+F 52:10762 "05.05 | المشتريات / تسديد مستحق فاتورة" 48,48 390x891 fill=#f7f6f2 clip
+ F 52:10763 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 52:10771 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x44 fill=#292c30 ts/Black 26 RC N "تسديد المستحق"
+ F 52:10776 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 52:10778 "Summary / فاتورة شراء #207" 24,116 342x140 fill=#fcd24f rad18
+  T ~ 16,10 310x25 fill=#292c30 ts/Regular 14 RC N "فاتورة شراء #207"
+  T ~ 16,40 310x50 fill=#292c30 ts/Bold 32 RC N "1000 ل.س"
+  T ~ 16,104 310x24 fill=#292c30 ts/Regular 12 RC N "توريد مشروبات · المبلغ المتبقي"
+ T ~ 24,276 342x23 fill=#292c30 ts/Medium 13 RC N "مبلغ التسديد"
+ F 52:10783 "مبلغ التسديد / Field" 24,303 342x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+  T ~ 12,0 318x48 fill=#292c30 ts/Medium 14 RC N "500"
+ T ~ 201,366 165x23 fill=#292c30 ts/Medium 13 RC N "وسيلة الدفع"
+ F 52:10786 "وسيلة الدفع / Field" 201,393 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+  T ~ 34,0 119x48 fill=#292c30 ts/Medium 14 RC N "نقداً"
+  F ~ "Icon / down" 10,14 20x20 ICON=13bls95
+ T ~ 24,366 165x23 fill=#292c30 ts/Medium 13 RC N "عملة الدفع"
+ F 52:10792 "عملة الدفع / Field" 24,393 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+  T ~ 34,0 119x48 fill=#292c30 ts/Medium 14 RC N "ليرة سورية"
+  F ~ "Icon / down" 10,14 20x20 ICON=13bls95
+ T ~ 24,466 342x32 fill=#292c30 ts/Black 19 RC N "بعد التسديد"
+ F 52:10798 "Financial details" 24,506 342x135 fill=#ffffff rad16
+  T ~ 152.2,6 175.8x34 fill=#77766f ts/Regular 13 RC N "المستحق قبل التسديد"
+  T ~ 14,6 138.2x34 fill=#292c30 ts/Medium 14 LC N "1000 ل.س"
+  F 52:10801 "Divider" 14,46 314x1 fill=#e8e3d8
+  T ~ 152.2,47 175.8x34 fill=#77766f ts/Regular 13 RC N "التسديد الحالي"
+  T ~ 14,47 138.2x34 fill=#292c30 ts/Medium 14 LC N "500 ل.س"
+  F 52:10804 "Divider" 14,87 314x1 fill=#e8e3d8
+  T ~ 152.2,88 175.8x34 fill=#77766f ts/Regular 13 RC N "المستحق المتبقي"
+  T ~ 14,88 138.2x34 fill=#9e2a2b ts/Medium 14 LC N "500 ل.س"
+ F 52:10807 "Notice" 24,676 342x52 fill=#f7efe0 rad13
+  T ~ 12,2 318x48 fill=#8c5a12 ts/Regular 12 RC N "التسديد لا يضيف أي كمية جديدة للمخزون."
+ F 52:10809 "Primary action" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:9803] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "تأكيد التسديد"

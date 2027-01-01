@@ -1,0 +1,41 @@
+F 53:12317 "09.11 | الإعدادات والمزيد / تحويل العملات" 48,48 390x891 fill=#f7f6f2 clip
+ F 53:12318 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:12326 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تحويل العملات"
+ F 53:12331 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:12332 "Content" 0,0 342x670
+   T ~ 0,0 342x28 fill=#292c30 ts/Medium 14 RC N "اتجاه التحويل"
+   F 53:12339 "Option / دولار إلى ليرة" 174,34 168x44 fill=#fcd24f rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "دولار إلى ليرة"
+   F 53:12341 "Option / ليرة إلى دولار" 0,34 168x44 fill=#ffffff rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "ليرة إلى دولار"
+   T ~ 0,90 342x25 fill=#292c30 ts/Medium 14 RC N "المبلغ المحول بالدولار"
+   F 53:12344 "Input / المبلغ المحول بالدولار" 0,120 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "20.00"
+   T ~ 0,182 342x25 fill=#292c30 ts/Medium 14 RC N "سعر الصرف الفعلي"
+   F 53:12347 "Input / سعر الصرف الفعلي" 0,212 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "152.50"
+   F 53:12349 "Summary card" 0,274 342x126 fill=#fcd24f rad20
+    F 53:12350 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "المبلغ المقابل"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "3,050 ل.س"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "تحويل نقدي بين رصيدَي العملات"
+   F 53:12358 "Row / رصيد الدولار بعد التحويل" 0,412 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "رصيد الدولار بعد التحويل"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "$20"
+   F 53:12361 "Row / رصيد الليرة بعد التحويل" 0,472 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "رصيد الليرة بعد التحويل"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "13,050 ل.س"
+   F 53:12364 "Information note" 0,532 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "لا يؤثر التحويل على المبيعات أو الربح أو المصروفات."
+ F 53:12333 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:12334 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:12366] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "تأكيد التحويل"
+ F 53:12336 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

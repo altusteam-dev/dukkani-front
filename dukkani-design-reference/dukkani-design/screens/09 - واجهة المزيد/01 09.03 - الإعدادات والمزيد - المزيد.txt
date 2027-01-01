@@ -1,0 +1,72 @@
+F 30:3630 "09.03 | الإعدادات والمزيد / المزيد" 48,48 390x891 fill=#f7f6f2 clip
+ F 30:3631 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 30:3781 "More header" 24,52 342x48
+  T ~ 0,0 342x48 fill=#292c30 ts/Black 32 RC N "المـزيـد"
+ F 30:3783 "Shop profile card" 24,116 342x84 ACT[ON_CLICK>NODE:NAVIGATE=53:11907] fill=#fcd24f rad20
+  F 30:3784 "Shop icon tile" 270,14 56x56 fill=#ffffff rad16
+   F 30:3785 "Icon / store" 13,13 30x30 ICON=1e1lntt
+  T ~ 48,12 208x34 fill=#292c30 ts/Bold 20 RC N "سوبر ماركت الحي"
+  T ~ 48,46 208x23 fill=#292c30 ts/Regular 13 RC N "بيانات المحل"
+  F 30:3791 "Icon / chevron" 15,32 20x20 ICON=1pncv59
+ F 30:3793 "Shop management section" 24,216 342x296
+  T ~ 0,0 342x30 fill=#292c30 ts/Bold 19 RC N "إدارة المحـل"
+  F 30:3795 "Menu card" 0,36 342x260 fill=#ffffff rad18 clip
+   F 30:3796 "Cash and balances" 0,0 342x65 ACT[ON_CLICK>NODE:NAVIGATE=53:12039]
+    F 30:3797 "Menu icon tile" 286,11.5 42x42 fill=#f8ebc4 rad13
+     F 30:3798 "Icon / wallet" 10,10 22x22 ICON=fmuayz
+    T ~ 45,5 229x30 fill=#292c30 ts/Medium 16 RC N "الصندوق والأرصدة"
+    T ~ 45,33 229x23 fill=#858580 ts/Regular 11 RC N "الأرصدة والحركات المالية"
+    F 30:3805 "Icon / chevron" 14,23.5 18x18 ICON=13pjpr0
+   F 30:3807 "Divider" 14,64 260x1 fill=#eae8e2
+   F 30:3808 "Expenses" 0,65 342x65 ACT[ON_CLICK>NODE:NAVIGATE=53:12488]
+    F 30:3809 "Menu icon tile" 286,11.5 42x42 fill=#f8ebc4 rad13
+     F ~ "Icon / expenses" 10,10 22x22 ICON=17tgu5z
+    T ~ 45,5 229x30 fill=#292c30 ts/Medium 16 RC N "المصروفات"
+    T ~ 45,33 229x23 fill=#858580 ts/Regular 11 RC N "مصروفات المحل والشخصية"
+    F ~ "Icon / chevron" 14,23.5 18x18 ICON=13pjpr0
+   F 30:3817 "Divider" 14,129 260x1 fill=#eae8e2
+   F 30:3818 "Inventory audit" 0,130 342x65 ACT[ON_CLICK>NODE:NAVIGATE=53:13053]
+    F 30:3819 "Menu icon tile" 286,11.5 42x42 fill=#f8ebc4 rad13
+     F 30:3820 "Icon / inventory" 10,10 22x22 ICON=19y0f8t
+    T ~ 45,5 229x30 fill=#292c30 ts/Medium 16 RC N "الجرد"
+    T ~ 45,33 229x23 fill=#858580 ts/Regular 11 RC N "جرد الصندوق والمنتجات"
+    F ~ "Icon / chevron" 14,23.5 18x18 ICON=13pjpr0
+   F 30:3828 "Divider" 14,194 260x1 fill=#eae8e2
+   F 30:3829 "Reports and statistics" 0,195 342x65 ACT[ON_CLICK>NODE:NAVIGATE=53:13811]
+    F 30:3830 "Menu icon tile" 286,11.5 42x42 fill=#f8ebc4 rad13
+     F 30:3831 "Icon / reports" 10,10 22x22 ICON=g2zww0
+    T ~ 45,5 229x30 fill=#292c30 ts/Medium 16 RC N "التقارير والإحصائيات"
+    T ~ 45,33 229x23 fill=#858580 ts/Regular 11 RC N "أداء المحل والربحية"
+    F ~ "Icon / chevron" 14,23.5 18x18 ICON=13pjpr0
+ F 30:3838 "Application and data section" 24,526 342x166
+  T ~ 0,0 342x30 fill=#292c30 ts/Bold 19 RC N "التطبيق والبيانات"
+  F 30:3840 "Menu card" 0,36 342x130 fill=#ffffff rad18 clip
+   F 30:3841 "Backup and restore" 0,0 342x65 ACT[ON_CLICK>NODE:NAVIGATE=53:14761]
+    F 30:3842 "Menu icon tile" 286,11.5 42x42 fill=#e8e3d8 rad13
+     F 30:3843 "Icon / backup" 10,10 22x22 ICON=13nsdkf
+    T ~ 45,5 229x30 fill=#292c30 ts/Medium 16 RC N "النسخ الاحتياطي والاستعادة"
+    T ~ 45,33 229x23 fill=#858580 ts/Regular 11 RC N "حفظ بيانات المحل واستعادتها"
+    F ~ "Icon / chevron" 14,23.5 18x18 ICON=13pjpr0
+   F 30:3852 "Divider" 14,64 260x1 fill=#eae8e2
+   F 30:3853 "Settings" 0,65 342x65 ACT[ON_CLICK>NODE:NAVIGATE=53:15210]
+    F 30:3854 "Menu icon tile" 286,11.5 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 45,5 229x30 fill=#292c30 ts/Medium 16 RC N "الإعدادات"
+    T ~ 45,33 229x23 fill=#858580 ts/Regular 11 RC N "تخصيص التطبيق والدعم"
+    F ~ "Icon / chevron" 14,23.5 18x18 ICON=13pjpr0
+ F 30:3863 "Application branding" 24,710 342x72 ACT[ON_CLICK>NODE:NAVIGATE=53:15915]
+  T ~ 0,0 342x43 fill=#292c30 ts/Black 29 CC N "دكّـاني"
+  T ~ 0,43 342x23 fill=#858580 ts/Regular 11 CC N "الإصدار 1.0"
+ F 30:3752 "Bottom navigation area" 0,801 390x64 col gap0 pad0/0/0/0 MIN/CENTER
+  F 30:3753 "Floating bottom navigation" 24,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER szFF fill=#ffffff stroke=#ffffff/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+   F 30:3754 "المزيد · Active" 9,4 62x48 ICON=110hkm4
+   F ~ "الديون" 75,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=27:1661] ICON=aoiatg
+   F ~ "الفواتير" 141,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=26:928] ICON=193ddr5
+   F ~ "المنتجات" 207,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=21:5] ICON=1bv8h03
+   F ~ "الرئيسية" 273,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=40:4917] ICON=12qt0w8
+ F 30:3779 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

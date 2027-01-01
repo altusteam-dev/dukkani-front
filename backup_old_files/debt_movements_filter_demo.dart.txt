@@ -1,0 +1,16 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class DebtMovementsFilterDemo {
+  static const period = 'كل التواريخ';
+  static const type = 'كل الحركات';
+  static const rows = [
+    RowData('فاتورة بيع'),
+    RowData('دين يدوي'),
+    RowData('تسديد'),
+    RowData('مرتجع'),
+    RowData('إعفاء'),
+  ];
+}

@@ -1,0 +1,34 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ProductCountReviewDemo {
+  static const summary = SummaryData(
+    'المنتجات المعدودة',
+    '12 من 30',
+    '10 مطابقة · منتجان بفروق',
+  );
+  static const rows = [
+    RowData(
+      'مياه معدنية',
+      subtitle: '48 مسجل · 45 فعلي',
+      value: '−3',
+      tone: Tone.critical,
+    ),
+    RowData(
+      'عصير تفاح',
+      subtitle: '15 مسجل · 16 فعلي',
+      value: '+1',
+      tone: Tone.caution,
+    ),
+  ];
+  static const matching = [
+    RowData(
+      'عصير برتقال',
+      subtitle: '20 مسجل · 20 فعلي',
+      value: '0',
+      tone: Tone.positive,
+    ),
+  ];
+}

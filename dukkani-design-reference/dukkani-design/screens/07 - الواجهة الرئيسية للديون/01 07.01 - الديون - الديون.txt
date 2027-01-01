@@ -1,0 +1,99 @@
+F 27:1661 "07.01 | الديون / الديون" 48,48 390x891 fill=#f7f6f2 clip
+ F 27:1662 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 27:1830 "Debtors header" 24,52 342x54
+  T ~ 174,0 168x54 fill=#292c30 ts/Black 32 RC N "الديـون"
+  F 27:1832 "إضافة مدين" 0,7 136x42 ACT[ON_CLICK>NODE:NAVIGATE=29:2273] fill=#fcd24f rad14
+   F 27:1833 "Icon / userPlus" 105,11 20x20 ICON=1kpvs82
+   T ~ 8,0 90x42 fill=#292c30 ts/Medium 14 CC N "إضافة مدين"
+ F 27:1838 "Debtor search" 24,118 342x48 fill=#ffffff rad15
+  F ~ "Icon / search" 307,14 20x20 ICON=b1dwgx
+  T ~ 55,0 242x48 fill=#858580 ts/Regular 14 RC N "ابحث عن مدين"
+  F 27:1843 "Debtor filters" 6,5 42x38 fill=#f7f6f2 rad11
+   F 27:1844 "Icon / filter" 11,9 20x20 ICON=1y9wu7u
+ F 27:1848 "Debts overview" 24,182 342x132 fill=#fcd24f rad20
+  F 27:1849 "Wallet icon tile" 14,14 48x48 fill=#ffffff rad14
+   F 27:1850 "Icon / wallet" 11,11 26x26 ICON=d39745
+  T ~ 82,10 244x22 fill=#292c30 ts/Medium 13 RC N "إجمالي الديون المستحقة"
+  T ~ 111,32 215x37 fill=#292c30 ts/Bold 30 RC N "24,850"
+  T ~ 77,39 30x24 fill=#292c30 ts/Medium 13 RC N "ل.س"
+  R ~ "Divider" 14,77 314x1 fill=#292c30
+  R ~ "Divider" 171,87 1x33 fill=#292c30
+  T ~ 182,83 144x19 fill=#292c30 ts/Regular 11 RC N "عدد المديونين"
+  T ~ 182,100 144x25 fill=#292c30 ts/Bold 20 RC N "6"
+  T ~ 14,83 143x19 fill=#292c30 ts/Regular 11 RC N "تسديدات اليوم"
+  T ~ 14,100 143x25 fill=#292c30 ts/Bold 17 RC N "2,350 ل.س"
+ F 27:1864 "Debt quick actions" 24,326 342x52
+  F 27:1865 "Register payment" 0,0 165x52 ACT[ON_CLICK>NODE:NAVIGATE=29:1969] fill=#ffffff rad15
+   F 27:1866 "Icon / payment" 125,14 24x24 ICON=uunzhn
+   T ~ 8,0 108x52 fill=#292c30 ts/Medium 14 CC N "تسجيل تسديد"
+  F 27:1870 "Register debt" 177,0 165x52 ACT[ON_CLICK>NODE:NAVIGATE=29:1969] fill=#ffffff rad15
+   F 27:1871 "Icon / debt" 125,14 24x24 ICON=iawpvx
+   T ~ 8,0 108x52 fill=#292c30 ts/Medium 14 CC N "تسجيل دين"
+ F 27:1875 "Debtors list header" 24,394 342x38
+  T ~ 142,0 200x38 fill=#292c30 ts/Bold 22 RC N "المديونـون"
+  F 27:1877 "Account status filter" 0,3 91x32 fill=#ffffff rad10
+   F 27:1878 "Icon / down" 9,9 14x14 ICON=xm6gj9
+   T ~ 27,0 57x32 fill=#292c30 ts/Medium 12 RC N "النشطون"
+ F 27:1881 "Scrollable debtors" 0,436 390x357 clip scrollVERTICAL
+  F 27:1882 "Debtors list content" 24,0 342x456
+   F 27:1883 "Debtor / أبو سامر الحلبي" 0,0 342x74 ACT[ON_CLICK>NODE:NAVIGATE=29:1969]
+    F 27:1884 "Debtor avatar" 300,15 42x42 fill=#e8e3d8 rad13
+     F 27:1885 "Icon / user" 10,10 22x22 ICON=1mnm5hs
+    T ~ 119,8 169x28 fill=#292c30 ts/Medium 16 RC N "أبو سامر الحلبي"
+    T ~ 113,37 175x22 fill=#858580 ts/Regular 11 RC N "بيع بالدين · اليوم"
+    T ~ 0,9 109x28 fill=#292c30 ts/Bold 16 LC N "8,400 ل.س"
+    T ~ 0,38 109x19 fill=#858580 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#eae8e2
+   F 27:1893 "Debtor / خالد المنجد" 0,74 342x74
+    F 27:1894 "Debtor avatar" 300,15 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / user" 10,10 22x22 ICON=1mnm5hs
+    T ~ 119,8 169x28 fill=#292c30 ts/Medium 16 RC N "خالد المنجد"
+    T ~ 113,37 175x22 fill=#858580 ts/Regular 11 RC N "تسديد · اليوم"
+    T ~ 0,9 109x28 fill=#292c30 ts/Bold 16 LC N "6,250 ل.س"
+    T ~ 0,38 109x19 fill=#858580 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#eae8e2
+   F 27:1903 "Debtor / محمد العلي" 0,148 342x74
+    F 27:1904 "Debtor avatar" 300,15 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / user" 10,10 22x22 ICON=1mnm5hs
+    T ~ 119,8 169x28 fill=#292c30 ts/Medium 16 RC N "محمد العلي"
+    T ~ 113,37 175x22 fill=#858580 ts/Regular 11 RC N "بيع بالدين · الأمس"
+    T ~ 0,9 109x28 fill=#292c30 ts/Bold 16 LC N "4,750 ل.س"
+    T ~ 0,38 109x19 fill=#858580 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#eae8e2
+   F 27:1913 "Debtor / أحمد الحسن" 0,222 342x74
+    F 27:1914 "Debtor avatar" 300,15 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / user" 10,10 22x22 ICON=1mnm5hs
+    T ~ 119,8 169x28 fill=#292c30 ts/Medium 16 RC N "أحمد الحسن"
+    T ~ 113,37 175x22 fill=#858580 ts/Regular 11 RC N "دين يدوي · الأمس"
+    T ~ 0,9 109x28 fill=#292c30 ts/Bold 16 LC N "3,100 ل.س"
+    T ~ 0,38 109x19 fill=#858580 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#eae8e2
+   F 27:1923 "Debtor / عمر الخطيب" 0,296 342x74
+    F 27:1924 "Debtor avatar" 300,15 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / user" 10,10 22x22 ICON=1mnm5hs
+    T ~ 119,8 169x28 fill=#292c30 ts/Medium 16 RC N "عمر الخطيب"
+    T ~ 113,37 175x22 fill=#858580 ts/Regular 11 RC N "تسديد · 8 ديسمبر"
+    T ~ 0,9 109x28 fill=#292c30 ts/Bold 16 LC N "1,850 ل.س"
+    T ~ 0,38 109x19 fill=#858580 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#eae8e2
+   F 27:1933 "Debtor / محمود إبراهيم" 0,370 342x74
+    F 27:1934 "Debtor avatar" 300,15 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / user" 10,10 22x22 ICON=1mnm5hs
+    T ~ 119,8 169x28 fill=#292c30 ts/Medium 16 RC N "محمود إبراهيم"
+    T ~ 113,37 175x22 fill=#858580 ts/Regular 11 RC N "رصيد افتتاحي · 7 ديسمبر"
+    T ~ 0,9 109x28 fill=#292c30 ts/Bold 16 LC N "500 ل.س"
+    T ~ 0,38 109x19 fill=#858580 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#eae8e2
+ F 27:1801 "Bottom navigation area" 0,801 390x64 col gap0 pad0/0/0/0 MIN/CENTER
+  F 27:1802 "Floating bottom navigation" 24,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER szFF fill=#ffffff stroke=#ffffff/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+   F ~ "المزيد" 9,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=30:3630] ICON=k5rggu
+   F 27:1808 "الديون · Active" 75,4 62x48 ICON=666py
+   F 27:1813 "الفواتير" 141,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=26:928] ICON=193ddr5
+   F ~ "المنتجات" 207,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=21:5] ICON=1bv8h03
+   F ~ "الرئيسية" 273,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=40:4917] ICON=12qt0w8
+ F 27:1828 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

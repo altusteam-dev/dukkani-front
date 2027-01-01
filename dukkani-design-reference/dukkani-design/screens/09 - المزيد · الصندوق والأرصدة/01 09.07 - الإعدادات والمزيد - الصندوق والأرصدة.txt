@@ -1,0 +1,48 @@
+F 53:12039 "09.07 | الإعدادات والمزيد / الصندوق والأرصدة" 1736,48 390x891 fill=#f7f6f2 clip
+ F 53:12040 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:12048 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "الصندوق والأرصدة"
+ F 53:12053 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:12054 "Content" 0,0 342x741
+   F 53:12057 "Summary card" 0,0 342x126 fill=#fcd24f rad20
+    F 53:12058 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "إجمالي الأرصدة بالمعادل"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "17,400 ل.س"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "سعر التقييم: 152.50 ل.س / $1"
+   T ~ 0,138 342x34 fill=#292c30 ts/Bold 19 RC N "الأرصدة الفعلية"
+   F 53:12067 "Row / نقد الليرة السورية" 0,178 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "نقد الليرة السورية"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "10,000 ل.س"
+   F 53:12070 "Row / نقد الدولار" 0,238 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "نقد الدولار"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "$40"
+   F 53:12073 "Row / شام كاش" 0,298 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "شام كاش"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "1,300 ل.س"
+   F 53:12076 "Option / إيداع" 174,358 168x44 ACT[ON_CLICK>NODE:NAVIGATE=53:12213] fill=#fcd24f rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "إيداع"
+   F 53:12078 "Option / سحب" 0,358 168x44 ACT[ON_CLICK>NODE:NAVIGATE=53:12265] fill=#ffffff rad14
+    T ~ 12,0 144x44 fill=#292c30 ts/Medium 15 CC N "سحب"
+   F 53:12080 "Action / تحويل بين العملات" 0,414 342x48 ACT[ON_CLICK>NODE:NAVIGATE=53:12317] fill=#ffffff rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "تحويل بين العملات"
+   T ~ 0,474 342x34 fill=#292c30 ts/Bold 19 RC N "إدارة الصندوق"
+   F 53:12083 "Row / سجل الحركات" 0,514 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:12101] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "سجل الحركات"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "المقبوضات والمدفوعات"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:12089 "Row / الأرصدة الافتتاحية" 0,588 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:12407] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "الأرصدة الافتتاحية"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "أرصدة كل عملة ووسيلة"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+   F 53:12095 "Row / جرد الصندوق" 0,662 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:13118] fill=#ffffff rad14
+    T ~ 36,6 292x29 fill=#292c30 ts/Medium 15 RC N "جرد الصندوق"
+    T ~ 36,34 292x23 fill=#77766f ts/Regular 11 RC N "مطابقة الرصيد الفعلي"
+    F ~ "Icon / left" 14,24 18x18 ICON=1v1buni
+ F 53:12055 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

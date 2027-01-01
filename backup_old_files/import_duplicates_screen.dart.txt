@@ -1,0 +1,30 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/import_duplicates_demo.dart';
+
+/// معالجة التكرارات (90.102).
+class ImportDuplicatesScreen extends StatelessWidget {
+  const ImportDuplicatesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'معالجة التكرارات',
+    action: AppButton('متابعة المراجعة', to: '/import/balances'),
+    children: [
+      SummaryCard(ImportDuplicatesDemo.summary),
+      const Gap(12),
+      RowList([
+        RowData('أرز 1 كغ', subtitle: 'موجود في قاعدة البيانات'),
+      ], height: 72),
+      const Gap(10),
+      FieldLabel('الإجراء', line: 28),
+      const Gap(6),
+      ChoiceGroup([Choice('تحديث البيانات'), Choice('تخطي')], gap: 8),
+      const Gap(12),
+      RowList(ImportDuplicatesDemo.rows, height: 54, gap: 10),
+      const Gap(10),
+      InfoNote('تحديث بيانات المنتج لا يزيد المخزون تلقائياً.', minHeight: 66),
+    ],
+  );
+}

@@ -1,0 +1,41 @@
+F 52:11213 "06.14 | المرتجعات / التسوية" 470,1894 390x891 fill=#f7f6f2 clip
+ F 52:11214 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 52:11222 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x44 fill=#292c30 ts/Black 26 RC N "تسوية المرتجع"
+ F 52:11227 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ T ~ 24,104 342x24 fill=#77766f ts/Regular 12 RC N "الخطوة 2 من 2"
+ F 52:11230 "Step 1" 198,136 168x4 fill=#fcd24f rad2
+ F 52:11231 "Step 2" 24,136 168x4 fill=#fcd24f rad2
+ T ~ 24,148 342x40 fill=#292c30 ts/Medium 14 RC N "راجع أثر المرتجع قبل الاعتماد."
+ F 52:11233 "Summary / قيمة المرتجع" 24,196 342x140 fill=#fcd24f rad18
+  T ~ 16,10 310x25 fill=#292c30 ts/Regular 14 RC N "قيمة المرتجع"
+  T ~ 16,40 310x50 fill=#292c30 ts/Bold 32 RC N "35 ل.س"
+  T ~ 16,104 310x24 fill=#292c30 ts/Regular 12 RC N "دون فاتورة · قرار موثّق"
+ T ~ 24,348 342x32 fill=#292c30 ts/Black 19 RC N "التسوية المالية"
+ F 52:11238 "Financial details" 24,388 342x135 fill=#ffffff rad16
+  T ~ 152.2,6 175.8x34 fill=#77766f ts/Regular 13 RC N "قيمة الرد"
+  T ~ 14,6 138.2x34 fill=#292c30 ts/Medium 14 LC N "35 ل.س"
+  F 52:10991 "Divider" 14,46 314x1 fill=#e8e3d8
+  T ~ 152.2,47 175.8x34 fill=#77766f ts/Regular 13 RC N "المبلغ المسترد نقداً"
+  T ~ 14,47 138.2x34 fill=#292c30 ts/Medium 14 LC N "35 ل.س"
+  F 52:10994 "Divider" 14,87 314x1 fill=#e8e3d8
+  T ~ 152.2,88 175.8x34 fill=#77766f ts/Regular 13 RC N "تعديل الدين"
+  T ~ 14,88 138.2x34 fill=#292c30 ts/Medium 14 LC N "0 ل.س"
+ T ~ 201,540 165x23 fill=#292c30 ts/Medium 13 RC N "وسيلة الرد"
+ F 52:11248 "وسيلة الرد / Field" 201,567 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+  T ~ 34,0 119x48 fill=#292c30 ts/Medium 14 RC N "نقداً"
+  F ~ "Icon / down" 10,14 20x20 ICON=13bls95
+ T ~ 24,540 165x23 fill=#292c30 ts/Medium 13 RC N "عملة الرد"
+ F 52:11254 "عملة الرد / Field" 24,567 165x48 fill=#ffffff stroke=#e8e3d8/1I rad13
+  T ~ 34,0 119x48 fill=#292c30 ts/Medium 14 RC N "ليرة سورية"
+  F ~ "Icon / down" 10,14 20x20 ICON=13bls95
+ F 52:11259 "Notice" 24,666 342x52 fill=#e3f2ea rad13
+  T ~ 12,2 318x48 fill=#1f6b43 ts/Regular 12 RC N "سيُعاد عدد 1 قطعة سليمة للمخزون."
+ F 52:11261 "Primary action" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:22480] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد المرتجع"

@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class AdjustStockReviewDemo {
+  static const rows = [
+    RowData('الرصيد السابق', value: '24'),
+    RowData('الرصيد الصحيح', value: '22'),
+  ];
+  static const summary = SummaryData('فرق التسوية', '−2', 'حركة مخزنية موثقة');
+}

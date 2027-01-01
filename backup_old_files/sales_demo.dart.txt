@@ -1,0 +1,79 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+import '../../invoices/invoice_section.dart';
+
+const demoSales = InvoicesData(
+  summaryTitle: 'صافي مبيعات اليوم',
+  total: '85.5',
+  count: '18',
+  countUnit: 'فاتورة',
+  day: 'اليـوم',
+  dayCount: '18 فاتورة',
+  entries: [
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'بيع مباشر',
+      subtitle: '#1042  ·  10:45 ص',
+      value: '450 ل.س',
+      badge: 'مدفوع',
+      badgeTone: Tone.positive,
+      to: '/sales/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'أبو سامر الحلبي',
+      subtitle: '#1041  ·  10:12 ص',
+      value: '1,285 ل.س',
+      badge: 'جزئي',
+      badgeTone: Tone.caution,
+      to: '/sales/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'خالد المنجد',
+      subtitle: '#1040  ·  09:30 ص',
+      value: '820 ل.س',
+      badge: 'دين',
+      badgeTone: Tone.critical,
+      to: '/sales/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'بيع مباشر',
+      subtitle: '#1039  ·  09:15 ص',
+      value: '350 ل.س',
+      badge: 'مدفوع',
+      badgeTone: Tone.positive,
+      to: '/sales/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'بيع مباشر',
+      subtitle: '#1038  ·  08:40 ص',
+      value: '625 ل.س',
+      badge: 'مدفوع',
+      badgeTone: Tone.positive,
+      to: '/sales/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'محمد العلي',
+      subtitle: '#1037  ·  08:10 ص',
+      value: '950 ل.س',
+      badge: 'جزئي',
+      badgeTone: Tone.caution,
+      to: '/sales/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'بيع مباشر',
+      subtitle: '#1036  ·  07:55 ص',
+      value: '200 ل.س',
+      badge: 'مدفوع',
+      badgeTone: Tone.positive,
+      to: '/sales/invoice',
+    ),
+  ],
+);

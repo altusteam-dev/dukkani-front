@@ -1,0 +1,68 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+
+/// بيانات محلك (90.04).
+class SetupShopErrorScreen extends StatefulWidget {
+  const SetupShopErrorScreen({super.key});
+
+  @override
+  State<SetupShopErrorScreen> createState() => _SetupShopErrorScreenState();
+}
+
+class _SetupShopErrorScreenState extends State<SetupShopErrorScreen> {
+  bool _named = false;
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'بيانات محلك',
+    titleSize: 26,
+    gap: 6,
+    action: AppButton('متابعة', enabled: _named, to: '/setup/sale'),
+    children: [
+      BodyText('الخطوة 1 من 2', size: 12, line: 28),
+      const Gap(7),
+      StepBar(count: 2, current: 1, height: 5),
+      const Gap(20),
+      AppField(
+        bordered: true,
+        label: 'اسم المحل *',
+        outline: _named
+            ? null
+            : BorderSide(color: context.colors.danger.text, width: 1.5),
+        onChanged: (text) => setState(() => _named = text.trim().isNotEmpty),
+        hint: 'أدخل القيمة',
+        height: 52,
+      ),
+      if (_named)
+        const Gap(12)
+      else ...[
+        const Gap(4),
+        BodyText('اسم المحل مطلوب.', size: 12, line: 27, tone: Tone.critical),
+        const Gap(5),
+      ],
+      AppField(
+        bordered: true,
+        label: 'اسم المالك — اختياري',
+        hint: 'أدخل القيمة',
+        height: 52,
+      ),
+      const Gap(12),
+      AppField(
+        bordered: true,
+        label: 'رقم الهاتف — اختياري',
+        hint: 'أدخل القيمة',
+        height: 52,
+      ),
+      const Gap(12),
+      AppField(
+        bordered: true,
+        label: 'العنوان — اختياري',
+        hint: 'أدخل القيمة',
+        height: 52,
+      ),
+      const Gap(12),
+      InfoNote('يمكن تعديل هذه البيانات لاحقاً.', minHeight: 64),
+    ],
+  );
+}

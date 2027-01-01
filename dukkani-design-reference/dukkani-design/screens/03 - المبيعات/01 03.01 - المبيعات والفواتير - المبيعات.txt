@@ -1,0 +1,118 @@
+F 26:928 "03.01 | المبيعات والفواتير / المبيعات" 1736,48 390x891 fill=#f7f6f2 clip
+ F 26:933 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 26:934 "Notch" 0,0 342x30
+  F 26:935 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 26:939 "Indicator" 265,8 6x6
+  I 26:940 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 26:1074 "Invoices header" 24,52 342x54
+  T 26:1075 166,0 176x54 fill=#292c30 ts/Black 32 RC N "الفـواتيـر"
+  F 26:1076 "مرتجع جديد" 0,7 136x42 ACT[ON_CLICK>NODE:NAVIGATE=52:10211] fill=#fcd24f rad14
+   F 26:1077 "Icon / return" 105,11 20x20 ICON=fkoy16
+   T 26:1079 8,0 90x42 fill=#292c30 ts/Medium 14 CC N "مرتجع جديد"
+ F 26:1080 "Invoice type tabs" 24,118 342x44 fill=#e8e3d8 rad15
+  F 26:1081 "المرتجعات" 4,4 110x36 ACT[ON_CLICK>NODE:NAVIGATE=27:1432] rad12
+   T 26:1082 0,0 110x36 fill=#858580 ts/Medium 14 CC N "المرتجعات"
+  F 26:1083 "المشتريات" 116,4 110x36 ACT[ON_CLICK>NODE:NAVIGATE=27:1231] rad12
+   T 26:1084 0,0 110x36 fill=#858580 ts/Medium 14 CC N "المشتريات"
+  F 26:1085 "المبيعات" 228,4 110x36 fill=#ffffff rad12
+   T 26:1086 0,0 110x36 fill=#292c30 ts/Bold 14 CC N "المبيعات"
+ F 26:1087 "Invoice search" 24,174 342x48 fill=#ffffff rad15
+  F 26:1088 "Icon / search" 307,14 20x20 ICON=b1dwgx
+  T 26:1091 58,0 239x48 fill=#858580 ts/Regular 13 RC N "رقم الفاتورة، المدين أو المنتج"
+  F 26:1092 "البحث بباركود المنتج" 6,5 42x38 fill=#f7f6f2 rad11
+   F 26:1093 "Icon / scan" 10,8 22x22 ICON=nz8ow1
+ F 26:1096 "Invoice filters" 24,234 342x38
+  F 26:1097 "Suspended invoices" 0,0 103x38 ACT[ON_CLICK>NODE:NAVIGATE=51:8375] fill=#f8ebc4 rad12
+   F 26:1098 "Icon / clock" 76,11 16x16 ICON=1jigsy4
+   T 26:1101 8,0 61x38 fill=#292c30 ts/Medium 12 CC N "معلّقة (2)"
+  F 26:1102 "Payment status filter" 111,0 121x38 ACT[ON_CLICK>NODE:OVERLAY=64:31595] fill=#ffffff rad12
+   F 26:1103 "Icon / filter" 94,11 16x16 ICON=1whr17b
+   T 26:1107 8,0 79x38 fill=#292c30 ts/Medium 12 CC N "كل الحالات"
+  F 26:1108 "Date filter" 240,0 102x38 ACT[ON_CLICK>NODE:OVERLAY=64:31387] fill=#ffffff rad12
+   F 26:1109 "Icon / calendar" 75,11 16x16 ICON=eedhcj
+   T 26:1112 8,0 60x38 fill=#292c30 ts/Medium 12 CC N "اليوم"
+ F 26:1113 "Sales summary" 24,284 342x74 fill=#ffffff rad18
+  F 26:1114 "Summary icon tile" 280,14 46x46 fill=#fdf1cc rad14
+   F 26:1115 "Icon / receipt" 12,12 22x22 ICON=17tgu5z
+  T 26:1118 139,9 130x23 fill=#858580 ts/Regular 12 RC N "صافي مبيعات اليوم"
+  T 26:1119 119,31 150x34 fill=#292c30 ts/Bold 24 RC N "85.5"
+  T 26:1120 87,35 29x28 fill=#858580 ts/Medium 12 RC N "ل.س"
+  F 26:1121 "Vertical divider" 80,18 1x38 fill=#eae8e2
+  T 26:1122 8,9 65x34 fill=#292c30 ts/Bold 23 CC N "18"
+  T 26:1123 8,41 65x23 fill=#858580 ts/Regular 11 CC N "فاتورة"
+ F 26:1124 "Scrollable invoices" 0,374 390x419 clip scrollVERTICAL
+  F 26:1125 "Invoice history content" 24,0 342x610
+   T 26:1126 130,0 212x32 fill=#292c30 ts/Bold 16 RC N "اليـوم"
+   T 26:1127 0,0 120x32 fill=#858580 ts/Regular 12 LC N "18 فاتورة"
+   F 26:1128 "Invoice #1042" 0,38 342x72 ACT[ON_CLICK>NODE:NAVIGATE=52:9722]
+    F 26:1129 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 26:1130 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 26:1133 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "بيع مباشر"
+    T 26:1134 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1042  ·  10:45 ص"
+    T 26:1135 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "450 ل.س"
+    F 26:1136 "Payment status" 0,39 61x22 fill=#e5efe5 rad7
+     T 26:1137 0,0 61x22 fill=#39734d ts/Medium 11 CC N "مدفوع"
+    R 26:1138 "Divider" 0,71 342x1 fill=#eae8e2
+   F 26:1139 "Invoice #1041" 0,110 342x72
+    F 26:1140 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 26:1141 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 26:1144 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "أبو سامر الحلبي"
+    T 26:1145 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1041  ·  10:12 ص"
+    T 26:1146 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "1,285 ل.س"
+    F 26:1147 "Payment status" 0,39 44x22 fill=#fbf1cf rad7
+     T 26:1148 0,0 44x22 fill=#93701c ts/Medium 11 CC N "جزئي"
+    R 26:1149 "Divider" 0,71 342x1 fill=#eae8e2
+   F 26:1150 "Invoice #1040" 0,182 342x72
+    F 26:1151 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 26:1152 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 26:1155 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "خالد المنجد"
+    T 26:1156 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1040  ·  09:30 ص"
+    T 26:1157 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "820 ل.س"
+    F 26:1158 "Payment status" 0,39 44x22 fill=#f8e7e5 rad7
+     T 26:1159 0,0 44x22 fill=#a94d49 ts/Medium 11 CC N "دين"
+    R 26:1160 "Divider" 0,71 342x1 fill=#eae8e2
+   F 26:1161 "Invoice #1039" 0,254 342x72
+    F 26:1162 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 26:1163 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 26:1166 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "بيع مباشر"
+    T 26:1167 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1039  ·  09:15 ص"
+    T 26:1168 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "350 ل.س"
+    F 26:1169 "Payment status" 0,39 61x22 fill=#e5efe5 rad7
+     T 26:1170 0,0 61x22 fill=#39734d ts/Medium 11 CC N "مدفوع"
+    R 26:1171 "Divider" 0,71 342x1 fill=#eae8e2
+   F 26:1172 "Invoice #1038" 0,326 342x72
+    F 26:1173 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 26:1174 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 26:1177 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "بيع مباشر"
+    T 26:1178 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1038  ·  08:40 ص"
+    T 26:1179 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "625 ل.س"
+    F 26:1180 "Payment status" 0,39 61x22 fill=#e5efe5 rad7
+     T 26:1181 0,0 61x22 fill=#39734d ts/Medium 11 CC N "مدفوع"
+    R 26:1182 "Divider" 0,71 342x1 fill=#eae8e2
+   F 26:1183 "Invoice #1037" 0,398 342x72
+    F 26:1184 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 26:1185 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 26:1188 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "محمد العلي"
+    T 26:1189 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1037  ·  08:10 ص"
+    T 26:1190 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "950 ل.س"
+    F 26:1191 "Payment status" 0,39 44x22 fill=#fbf1cf rad7
+     T 26:1192 0,0 44x22 fill=#93701c ts/Medium 11 CC N "جزئي"
+    R 26:1193 "Divider" 0,71 342x1 fill=#eae8e2
+   F 26:1194 "Invoice #1036" 0,470 342x72
+    F 26:1195 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 26:1196 "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T 26:1199 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "بيع مباشر"
+    T 26:1200 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1036  ·  07:55 ص"
+    T 26:1201 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "200 ل.س"
+    F 26:1202 "Payment status" 0,39 61x22 fill=#e5efe5 rad7
+     T 26:1203 0,0 61x22 fill=#39734d ts/Medium 11 CC N "مدفوع"
+    R 26:1204 "Divider" 0,71 342x1 fill=#eae8e2
+ F 26:1035 "Bottom navigation area" 0,801 390x64 col gap0 pad0/0/0/0 MIN/CENTER
+  F 26:1036 "Floating bottom navigation" 24,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER szFF fill=#ffffff stroke=#ffffff/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+   F 26:1037 "المزيد" 9,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=30:3630] ICON=k5rggu
+   F 26:1042 "الديون" 75,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=27:1661] ICON=aoiatg
+   F 26:1047 "الفواتير · Active" 141,4 62x48 ICON=tp2js3
+   F 26:1052 "المنتجات" 207,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=21:5] ICON=1bv8h03
+   F 26:1057 "الرئيسية" 273,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=40:4917] ICON=12qt0w8
+ F 26:1062 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 26:1063 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,28 @@
+F 64:32988 "90.82 | واجهات بحاجة للتصنيف / خيارات الفاتورة" 1736,3740 390x891 clip
+ F 64:32989 "Shared status bar" 24,7 342x34 HIDDEN
+ F 64:32997 "Back" 322,52 44x44 HIDDEN
+ T ~ 76,52 231x44 HIDDEN
+ F 64:33002 "Shared Android gesture area" 0,863 390x32 HIDDEN
+ F 64:33004 "Options" 24,52 44x44 HIDDEN
+ F 64:33008 "Summary / #87 · 11/12/2026" 24,116 342x140 HIDDEN
+ T ~ 24,270 342x32 HIDDEN
+ F 64:33015 "Item / حليب كامل الدسم" 24,310 342x72 HIDDEN
+ F 64:33019 "Item / أرز 1 كغ" 24,388 342x72 HIDDEN
+ T ~ 24,474 342x32 HIDDEN
+ F 64:33024 "Financial details" 24,512 342x176 HIDDEN
+ F 64:33036 "Secondary action" 24,740 342x46 HIDDEN
+ F 64:33038 "Primary action" 24,801 342x52 HIDDEN
+ F 64:33040 "Backdrop" 0,44 390x847 ACT[ON_CLICK>CLOSE] fill=#000000@35
+ F 64:33041 "Options sheet" 0,565 390x326 fill=#f7f6f2 rad24/24/0/0
+  F 64:33042 "Handle" 174,10 42x4 fill=#e8e3d8 rad2
+  T ~ 84,20 282x48 fill=#292c30 ts/Black 23 RC N "خيارات العملية"
+  F 64:33044 "Close" 24,22 44x44 ACT[ON_CLICK>CLOSE] fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  F 64:33048 "Option / تعديل المرتجع" 24,82 342x49 ACT[ON_CLICK>NODE:NAVIGATE=54:22333] fill=#ffffff rad14
+   T ~ 8,0 326x49 fill=#292c30 ts/Medium 15 CC N "تعديل المرتجع"
+  F 64:33050 "Option / عرض الفاتورة الأصلية" 24,139 342x49 ACT[ON_CLICK>NODE:NAVIGATE=52:9722] fill=#ffffff rad14
+   T ~ 8,0 326x49 fill=#292c30 ts/Medium 15 CC N "عرض الفاتورة الأصلية"
+  F 64:33052 "Option / إلغاء المرتجع" 24,196 342x49 ACT[ON_CLICK>NODE:OVERLAY=64:33056] fill=#ffffff rad14
+   T ~ 8,0 326x49 fill=#9e2a2b ts/Medium 15 CC N "إلغاء المرتجع"
+ F 64:33054 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

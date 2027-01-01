@@ -1,0 +1,20 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PayPurchaseDueDemo {
+  static const summary = SummaryData(
+    'فاتورة شراء #207',
+    '1000 ل.س',
+    'توريد مشروبات · المبلغ المتبقي',
+  );
+  static const amount = '500';
+  static const method = 'نقداً';
+  static const currency = 'ليرة سورية';
+  static const details = [
+    RowData('المستحق قبل التسديد', value: '1000 ل.س'),
+    RowData('التسديد الحالي', value: '500 ل.س'),
+    RowData('المستحق المتبقي', value: '500 ل.س', tone: Tone.critical),
+  ];
+}

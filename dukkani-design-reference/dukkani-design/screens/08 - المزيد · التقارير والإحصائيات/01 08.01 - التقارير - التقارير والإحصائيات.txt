@@ -1,0 +1,73 @@
+F 53:13811 "08.01 | التقارير / التقارير والإحصائيات" 1736,48 390x891 fill=#f7f6f2 clip
+ F 53:13812 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13820 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "التقارير والإحصائيات"
+ F 53:13825 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:13826 "Content" 0,0 342x1116
+   F 53:13829 "Report period" 0,0 342x44 ACT[ON_CLICK>NODE:NAVIGATE=53:14620] fill=#ffffff rad13
+    F ~ "Icon / calendar" 304,12 20x20 ICON=8rgkzf
+    F ~ "Icon / down" 12,12 20x20 ICON=ytrdup
+    T ~ 48,0 245x44 fill=#292c30 ts/Medium 14 RC N "يوم العمل الحالي"
+   F 53:13838 "Summary card" 0,56 342x126 fill=#fcd24f rad20
+    F 53:13839 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F 53:13840 "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "صافي المبيعات"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "8,500 ل.س"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "18 فاتورة بيع"
+   F 53:13847 "Chart / حركة المبيعات" 0,194 342x210 fill=#ffffff rad16
+    T ~ 14,8 314x30 fill=#292c30 ts/Medium 15 RC N "حركة المبيعات"
+    R ~ "Grid line" 16,54 310x1 fill=#e8e3d8
+    R ~ "Grid line" 16,94 310x1 fill=#e8e3d8
+    R ~ "Grid line" 16,134 310x1 fill=#e8e3d8
+    R ~ "Grid line" 16,174 310x1 fill=#e8e3d8
+    R ~ "Bar / 07" 27.8,89.6 38.4x86.4 fill=#e8d6a0 rad4
+    T ~ 16,180 62x22 fill=#77766f ts/Regular 10 CC N "07"
+    R ~ "Bar / 08" 89.8,73.4 38.4x102.6 fill=#e8d6a0 rad4
+    T ~ 78,180 62x22 fill=#77766f ts/Regular 10 CC N "08"
+    R ~ "Bar / 09" 151.8,111.2 38.4x64.8 fill=#e8d6a0 rad4
+    T ~ 140,180 62x22 fill=#77766f ts/Regular 10 CC N "09"
+    R ~ "Bar / 10" 213.8,78.8 38.4x97.2 fill=#e8d6a0 rad4
+    T ~ 202,180 62x22 fill=#77766f ts/Regular 10 CC N "10"
+    R ~ "Bar / 11" 275.8,68 38.4x108 fill=#fcd24f rad4
+    T ~ 264,180 62x22 fill=#77766f ts/Regular 10 CC N "11"
+   T ~ 0,416 342x34 fill=#292c30 ts/Bold 19 RC N "التقارير"
+   F 53:13864 "Row / تقرير المبيعات" 0,456 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:13919] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "تقرير المبيعات"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13869 "Row / الأرباح والخسائر" 0,516 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:13990] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "الأرباح والخسائر"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13874 "Row / المشتريات" 0,576 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14050] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "المشتريات"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13879 "Row / المخزون" 0,636 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14102] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "المخزون"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13884 "Row / الديون والتسديدات" 0,696 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14162] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "الديون والتسديدات"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13889 "Row / المصروفات" 0,756 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14214] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "المصروفات"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13894 "Row / المرتجعات والاستبدال" 0,816 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14269] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "المرتجعات والاستبدال"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13899 "Row / السيولة والأرصدة" 0,876 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14321] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "السيولة والأرصدة"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13904 "Row / المنتجات الأكثر والأقل مبيعاً" 0,936 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14435] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "المنتجات الأكثر والأقل مبيعاً"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13909 "Row / إحصاءات التصنيفات" 0,996 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14559] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "إحصاءات التصنيفات"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:13914 "Row / تقارير الجرد والتسويات" 0,1056 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14378] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "تقارير الجرد والتسويات"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+ F 53:13827 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

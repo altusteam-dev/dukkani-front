@@ -1,0 +1,44 @@
+F 53:14378 "08.10 | التقارير / تقرير الجرد" 48,971 390x891 fill=#f7f6f2 clip
+ F 53:14379 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:14387 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تقرير الجرد"
+ F 53:14392 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:14393 "Content" 0,0 342x670
+   F 53:14399 "Report period" 0,0 342x44 ACT[ON_CLICK>NODE:NAVIGATE=53:14620] fill=#ffffff rad13
+    F ~ "Icon / calendar" 304,12 20x20 ICON=8rgkzf
+    F ~ "Icon / down" 12,12 20x20 ICON=ytrdup
+    T ~ 48,0 245x44 fill=#292c30 ts/Medium 14 RC N "يوم العمل الحالي"
+   F 53:14408 "Summary card" 0,56 342x126 fill=#fcd24f rad20
+    F 53:14409 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "جلسات الجرد المعتمدة"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "8"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "خلال الفترة المختارة"
+   T ~ 0,194 342x34 fill=#292c30 ts/Bold 19 RC N "تفاصيل التقرير"
+   F 53:14418 "Row / جلسات الجرد المالي" 0,234 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "جلسات الجرد المالي"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "5"
+   F 53:14421 "Row / جلسات جرد المنتجات" 0,294 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "جلسات جرد المنتجات"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "3"
+   F 53:14424 "Row / جلسات مالية غير مطابقة" 0,354 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "جلسات مالية غير مطابقة"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "2"
+   F 53:14427 "Row / عجز نقد الليرة" 0,414 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "عجز نقد الليرة"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "50 ل.س"
+   F 53:14430 "Row / فائض شام كاش" 0,474 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "فائض شام كاش"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "50 ل.س"
+   F 53:14433 "Information note" 0,534 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "تبقى فروق العملات والكميات مستقلة."
+ F 53:14394 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13936 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14681] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "تصدير التقرير"
+ F 53:14397 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,36 @@
+F 53:15019 "09.53 | الإعدادات والمزيد / مراجعة النسخة" 1736,971 390x891 fill=#f7f6f2 clip
+ F 53:15020 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15028 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "مراجعة النسخة"
+ F 53:15033 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:15034 "Content" 0,0 342x670
+   F 53:15040 "Summary card" 0,0 342x126 fill=#e3f2ea rad20
+    F 53:15041 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / backup" 10,10 22x22 ICON=13nsdkf
+    T ~ 74,10 252x29 fill=#1f6b43 ts/Regular 14 RC N "نتيجة التحقق"
+    T ~ 74,36 252x48 fill=#1f6b43 ts/Bold 30 RC N "الملف صالح"
+    T ~ 14,90 312x25 fill=#1f6b43 ts/Regular 12 RC N "Dukkani-1211"
+   F 53:15050 "Row / اسم المحل" 0,138 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "اسم المحل"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 12 LC N "سوبر ماركت الحي"
+   F 53:15053 "Row / تاريخ النسخة" 0,198 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "تاريخ النسخة"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "11/12/2026"
+   F 53:15056 "Row / حجم النسخة" 0,258 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "حجم النسخة"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "8.4 MB"
+   F 53:15059 "Row / توافق البيانات" 0,318 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "توافق البيانات"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "متوافق"
+   F 53:15062 "Information note" 0,378 342x86 fill=#f7efe0 rad14
+    T ~ 14,8 314x70 fill=#8c5a12 ts/Regular 13 RC N "ستؤخذ نسخة من البيانات الحالية قبل الاستبدال. أكّد فقط إذا كنت تريد استعادة هذه النسخة."
+ F 53:15035 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:15036 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:15064] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "تأكيد الاستعادة"
+ F 53:15038 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

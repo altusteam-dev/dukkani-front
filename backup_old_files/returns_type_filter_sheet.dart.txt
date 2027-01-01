@@ -1,0 +1,31 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+
+/// فلتر نوع المرتجع (06.03).
+class ReturnsTypeFilterSheet extends StatelessWidget {
+  const ReturnsTypeFilterSheet({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppSheet(
+    minHeight: 509,
+    title: 'نوع المرتجع',
+    titleSize: 25,
+    gap: 8,
+    action: AppButton('عرض النتائج', to: '/returns'),
+    children: [
+      RadioList(
+        ['كل الأنواع', 'مرتجع بيع', 'مرتجع شراء', 'مرتجع مستقل', 'استبدال'],
+        tones: [
+          Tone.neutral,
+          Tone.neutral,
+          Tone.neutral,
+          Tone.caution,
+          Tone.positive,
+        ],
+        gap: 10,
+      ),
+      const Gap(13),
+    ],
+  );
+}

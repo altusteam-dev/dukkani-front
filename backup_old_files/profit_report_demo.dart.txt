@@ -1,0 +1,20 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ProfitReportDemo {
+  static const summary = SummaryData(
+    'صافي الربح التقديري',
+    '1,450 ل.س',
+    'وفق آخر تكلفة شراء',
+  );
+  static const rows = [
+    RowData('صافي المبيعات', value: '8,500'),
+    RowData('تكلفة البضاعة المباعة', value: '5,000'),
+    RowData('مجمل الربح', value: '3,500'),
+    RowData('مصروفات التشغيل', value: '1,700'),
+    RowData('خسائر التالف', value: '200'),
+    RowData('إعفاءات الديون', value: '150'),
+  ];
+}

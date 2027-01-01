@@ -1,0 +1,37 @@
+F 53:15915 "10.17 | النظام والترخيص / حول دكاني" 1314,2817 390x891 fill=#f7f6f2 clip
+ F 53:15916 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15924 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "حول دكاني"
+ F 53:15929 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:15930 "Content" 0,0 342x741
+   F 53:15933 "Dukkani branding" 0,0 342x72
+    T ~ 0,0 342x43 fill=#292c30 ts/Black 29 CC N "دكّـاني"
+    T ~ 0,43 342x23 fill=#858580 ts/Regular 11 CC N "الإصدار 1.0"
+   T ~ 0,96 342x34 fill=#292c30 ts/Bold 19 RC N "معلومات التطبيق"
+   F 53:15937 "Row / الإصدار" 0,136 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الإصدار"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "1.0.0"
+   F 53:15940 "Row / المنصة" 0,196 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "المنصة"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "Android"
+   F 53:15943 "Row / تخزين البيانات" 0,256 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "تخزين البيانات"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "محلي"
+   F 53:15946 "Row / الترخيص" 0,316 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الترخيص"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "شراء مرة واحدة"
+   F 53:15949 "Information note" 0,376 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "دكاني نظام إدارة مبيعات ومخزون مخصص لأصحاب المحلات الصغيرة."
+   F 53:15951 "Row / حقوق التطوير" 0,452 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "حقوق التطوير"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:15956 "Row / الدعم والمساعدة" 0,512 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:15961] fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "الدعم والمساعدة"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+ F 53:15931 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

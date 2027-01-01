@@ -1,0 +1,7 @@
+C 59:29200 "Dukkani / Bottom Navigation / Reference" 48,1770 342x56
+ F 59:29201 "Floating bottom navigation" 0,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER fill=#ffffff stroke=#ffffff/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+  F ~ "المزيد · Active" 9,4 62x48 ICON=110hkm4
+  F ~ "الديون" 75,4 62x48 ICON=aoiatg
+  F ~ "الفواتير" 141,4 62x48 ICON=193ddr5
+  F ~ "المنتجات" 207,4 62x48 ICON=1bv8h03
+  F ~ "الرئيسية" 273,4 62x48 ICON=12qt0w8

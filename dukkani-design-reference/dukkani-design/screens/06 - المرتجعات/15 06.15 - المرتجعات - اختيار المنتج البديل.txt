@@ -1,0 +1,34 @@
+F 54:22115 "06.15 | المرتجعات / اختيار المنتج البديل" 48,1894 390x891 fill=#f7f6f2 clip
+ F 54:22116 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:22124 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "اختيار المنتج البديل"
+ F 54:22129 "Scrollable content" 24,116 342x670 clip
+  F 54:22130 "Content" 0,0 342x670
+   F 54:22131 "Search" 0,0 342x48 fill=#ffffff rad14
+    F ~ "Icon / search" 306,14 20x20 ICON=mdntx8
+    T ~ 14,0 280x48 fill=#77766f ts/Regular 13 RC N "ابحث عن منتج أو باركود"
+   F 54:22137 "Action / مسح باركود البديل" 0,60 342x48 fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "مسح باركود البديل"
+   F 54:22139 "Row / حليب خالي الدسم" 0,120 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "حليب خالي الدسم"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "المخزون: 16"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "40 ل.س"
+   F 54:22143 "Row / حليب كامل الدسم" 0,202 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "المخزون: 24"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "35 ل.س"
+   T ~ 0,284 342x25 fill=#292c30 ts/Medium 14 RC N "الكمية"
+   F 54:22148 "Input / الكمية" 0,314 342x50 fill=#ffffff rad13
+    T ~ 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "1"
+   F 54:22150 "Row / قيمة البديل" 0,376 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "قيمة البديل"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "40 ل.س"
+ F 54:22153 "Action / اعتماد المنتج" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=51:9387] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد المنتج"
+ F 54:22155 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

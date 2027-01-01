@@ -1,0 +1,18 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CashCountDetailsDemo {
+  static const summary = SummaryData(
+    'الجلسة #A-012',
+    '0 ل.س',
+    'معتمد · 11 ديسمبر',
+  );
+  static const rows = [
+    RowData('نقد الليرة', subtitle: '10,000 ← 9,950', value: '−50'),
+    RowData('نقد الدولار', subtitle: '\$40 ← \$40', value: '\$0'),
+    RowData('شام كاش', subtitle: '1,300 ← 1,350', value: '+50'),
+  ];
+  static const rows2 = [RowData('سعر التقييم', value: '152.50')];
+}

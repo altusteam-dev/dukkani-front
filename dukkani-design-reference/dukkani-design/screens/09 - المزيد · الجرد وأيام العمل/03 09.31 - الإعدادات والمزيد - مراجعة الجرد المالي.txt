@@ -1,0 +1,52 @@
+F 53:13165 "09.31 | الإعدادات والمزيد / مراجعة الجرد المالي" 892,48 390x891 fill=#f7f6f2 clip
+ F 53:13166 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13174 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "مراجعة الجرد المالي"
+ F 53:13179 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:13180 "Content" 0,0 342x844
+   F 53:13186 "Summary card" 0,0 342x126 fill=#f9e6e6 rad20
+    F 53:13187 "Module icon" 14,18 42x42 fill=#f8ebc4 rad13
+     F ~ "Icon / inventory" 10,10 22x22 ICON=19y0f8t
+    T ~ 74,10 252x29 fill=#9e2a2b ts/Regular 14 RC N "حالة الجلسة"
+    T ~ 74,36 252x48 fill=#9e2a2b ts/Bold 30 RC N "غير مطابق"
+    T ~ 14,90 312x25 fill=#9e2a2b ts/Regular 12 RC N "رغم أن صافي الفرق الكلي يساوي صفراً"
+   F 53:13195 "Row / نقد الليرة" 0,138 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "نقد الليرة"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "المتوقع 10,000 · الفعلي 9,950"
+    T ~ 12,0 116x66 fill=#9e2a2b ts/Medium 16 LC N "−50"
+   F 53:13199 "Row / نقد الدولار" 0,212 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "نقد الدولار"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "المتوقع $40 · الفعلي $40"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "$0"
+   F 53:13203 "Row / شام كاش" 0,286 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "شام كاش"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "المتوقع 1,300 · الفعلي 1,350"
+    T ~ 12,0 116x66 fill=#1f6b43 ts/Medium 16 LC N "+50"
+   T ~ 0,360 342x34 fill=#292c30 ts/Bold 19 RC N "الإجمالي بالمعادل"
+   F 53:13208 "Row / إجمالي المتوقع" 0,400 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "إجمالي المتوقع"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "17,400 ل.س"
+   F 53:13211 "Row / إجمالي الفعلي" 0,460 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "إجمالي الفعلي"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "17,400 ل.س"
+   F 53:13214 "Row / صافي الفرق" 0,520 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "صافي الفرق"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "0 ل.س"
+   F 53:13217 "Row / سعر التقييم" 0,580 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "سعر التقييم"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "152.50"
+   T ~ 0,640 342x25 fill=#292c30 ts/Medium 14 RC N "ملاحظات"
+   F 53:13221 "Input / ملاحظات" 0,670 342x86 fill=#ffffff rad13
+    T ~ 44,5 284x76 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+   F 53:13223 "Information note" 0,768 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "تسجل فروق كل رصيد مستقلة، ولا تعد أرباح بيع أو مرتجعات."
+ F 53:13181 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13182 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:13225] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "اعتماد التسوية"
+ F 53:13184 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

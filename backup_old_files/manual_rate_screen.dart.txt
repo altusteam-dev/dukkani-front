@@ -1,0 +1,31 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/manual_rate_demo.dart';
+
+/// سعر الصرف اليدوي (10.05).
+class ManualRateScreen extends StatelessWidget {
+  const ManualRateScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'سعر الصرف اليدوي',
+    action: AppButton('حفظ السعر', to: '/settings/currencies'),
+    children: [
+      FieldLabel('طريقة تحديد السعر', line: 28),
+      const Gap(6),
+      ChoiceGroup([Choice('تلقائي'), Choice('يدوي')], selected: 1),
+      const Gap(12),
+      AppField(
+        label: 'ليرة سورية لكل دولار',
+        value: ManualRateDemo.rate,
+        number: true,
+      ),
+      const Gap(12),
+      InfoNote(
+        'يبقى السعر اليدوي ثابتاً حتى يغيره المالك، ولا يستبدله التحديث التلقائي.',
+        minHeight: 86,
+      ),
+    ],
+  );
+}

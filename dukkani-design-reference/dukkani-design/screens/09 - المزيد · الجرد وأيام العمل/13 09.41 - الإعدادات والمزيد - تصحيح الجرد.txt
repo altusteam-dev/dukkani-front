@@ -1,0 +1,33 @@
+F 53:13770 "09.41 | الإعدادات والمزيد / تصحيح الجرد" 892,1894 390x891 fill=#f7f6f2 clip
+ F 53:13771 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13779 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تصحيح الجرد"
+ F 53:13784 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:13785 "Content" 0,0 342x670
+   F 53:13791 "Row / الجلسة الأصلية" 0,0 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الجلسة الأصلية"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "#A-012"
+   T ~ 0,60 342x25 fill=#292c30 ts/Medium 14 RC N "الرصيد الفعلي الصحيح"
+   F 53:13795 "Input / الرصيد الفعلي الصحيح" 0,90 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "9,970"
+   T ~ 0,152 342x25 fill=#292c30 ts/Medium 14 RC N "سبب التصحيح"
+   F 53:13798 "Input / سبب التصحيح" 0,182 342x86 fill=#ffffff rad13
+    T ~ 44,5 284x76 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+   F 53:13800 "Summary card" 0,280 342x126 fill=#fcd24f rad20
+    F 53:13801 "Module icon" 14,18 42x42 fill=#f8ebc4 rad13
+     F ~ "Icon / inventory" 10,10 22x22 ICON=19y0f8t
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "فرق التصحيح"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "+20 ل.س"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "حركة تسوية موثقة"
+   F 53:13809 "Information note" 0,418 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "لا يعدل التصحيح الفواتير الأصلية."
+ F 53:13786 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13787 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:13266] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "اعتماد التصحيح"
+ F 53:13789 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

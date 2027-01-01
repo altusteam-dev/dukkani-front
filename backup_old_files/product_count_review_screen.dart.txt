@@ -1,0 +1,38 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/product_count_review_demo.dart';
+
+/// مراجعة جرد المنتجات (09.37).
+class ProductCountReviewScreen extends StatelessWidget {
+  const ProductCountReviewScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'مراجعة جرد المنتجات',
+    action: AppButton(
+      'اعتماد الجرد',
+      to: '/inventory/products-done',
+      leaving: '/inventory/products',
+    ),
+    children: [
+      SummaryCard(ProductCountReviewDemo.summary, icon: AppIcons.inventory),
+      const Gap(12),
+      ChoiceGroup(
+        [Choice('الكل'), Choice('الفروق'), Choice('مطابق')],
+        selected: 1,
+        columns: 3,
+      ),
+      const Gap(12),
+      RowList(ProductCountReviewDemo.rows, height: 66),
+      const Gap(8),
+      InfoNote(
+        'ستطبق التسوية على المنتجات المعدودة فقط بعد مراعاة الحركات اللاحقة للعد.',
+        tone: Tone.caution,
+        minHeight: 86,
+      ),
+      const Gap(12),
+      AppField(label: 'ملاحظات الجرد', hint: 'أدخل القيمة', height: 86),
+    ],
+  );
+}

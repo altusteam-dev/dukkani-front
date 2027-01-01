@@ -1,0 +1,23 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PurchaseInvoiceDemo {
+  static const summary = SummaryData(
+    '#207 · 11/12/2026',
+    '1750 ل.س',
+    'توريد مشروبات',
+  );
+  static const status = 'جزئي';
+  static const items = [
+    RowData('عصير برتقال', subtitle: '20 قطعة × 50', value: '1000 ل.س'),
+    RowData('عصير تفاح', subtitle: '15 قطعة × 50', value: '750 ل.س'),
+  ];
+  static const details = [
+    RowData('المدفوع', value: '750 ل.س'),
+    RowData('المستحق', value: '1000 ل.س', tone: Tone.critical),
+    RowData('وسيلة الدفع', value: 'نقداً — ليرة'),
+    RowData('سجل التسديد', value: '750 · 11/12/2026'),
+  ];
+}

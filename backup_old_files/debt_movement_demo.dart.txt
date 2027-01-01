@@ -1,0 +1,18 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class DebtMovementDemo {
+  static const summary = SummaryData(
+    'تسديد نقدي',
+    '1,500 ل.س',
+    'الحركة #D-018',
+  );
+  static const rows = [
+    RowData('الرصيد السابق', value: '8,400'),
+    RowData('الرصيد بعد العملية', value: '6,900'),
+    RowData('وسيلة القبض', value: 'نقداً'),
+    RowData('العملة', value: 'ليرة سورية'),
+  ];
+}

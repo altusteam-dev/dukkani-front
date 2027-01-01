@@ -1,0 +1,17 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PersonalExpensesDemo {
+  static const summary = SummaryData(
+    'إجمالي المصروفات الشخصية',
+    '650 ل.س',
+    '3 مصروفات',
+  );
+  static const rows = [
+    RowData('مشتريات المنزل', subtitle: 'المنزل · مال شخصي', value: '300'),
+    RowData('مواصلات', subtitle: 'المواصلات · مال المحل', value: '150'),
+    RowData('طعام', subtitle: 'الطعام · مال شخصي', value: '200'),
+  ];
+}

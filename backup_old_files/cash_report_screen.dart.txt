@@ -1,0 +1,29 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/cash_report_demo.dart';
+
+/// تقرير السيولة (08.09).
+class CashReportScreen extends StatelessWidget {
+  const CashReportScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'تقرير السيولة',
+    action: AppButton('تصدير التقرير', to: '/reports/export'),
+    children: [
+      PeriodField('يوم العمل الحالي', to: '/reports/period'),
+      const Gap(12),
+      SummaryCard(CashReportDemo.summary, icon: AppIcons.settings),
+      const Gap(12),
+      SectionTitle('تفاصيل التقرير', line: 34, bold: true),
+      const Gap(6),
+      RowList(CashReportDemo.rows),
+      const Gap(8),
+      InfoNote(
+        'التحويلات الداخلية وفروق تقييم الصرف لا تدخل في المبيعات أو الربح.',
+        minHeight: 86,
+      ),
+    ],
+  );
+}

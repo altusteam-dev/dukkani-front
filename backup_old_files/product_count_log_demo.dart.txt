@@ -1,0 +1,17 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ProductCountLogDemo {
+  static const rows = [
+    RowData(
+      'جرد الأغذية',
+      subtitle: '#I-013 · 10 ديسمبر',
+      value: 'معتمد',
+      to: '/inventory/products-details',
+    ),
+    RowData('جرد الألبان', subtitle: '#I-012 · 9 ديسمبر', value: 'معتمد'),
+    RowData('جرد شامل', subtitle: '#I-011 · 1 ديسمبر', value: 'معتمد'),
+  ];
+}

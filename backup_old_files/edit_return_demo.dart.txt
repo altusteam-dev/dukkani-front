@@ -1,0 +1,16 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class EditReturnDemo {
+  static const rows = [
+    RowData('المرتجع', value: '#87'),
+    RowData('الفاتورة الأصلية', value: '#1042'),
+  ];
+  static const rows2 = [
+    RowData('حليب كامل الدسم', subtitle: '2 × 35', value: '70 ل.س'),
+  ];
+  static const correctedQuantity = '1';
+  static const rows3 = [RowData('قيمة الرد المصححة', value: '35 ل.س')];
+}

@@ -1,0 +1,13 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class SetupRestoringDemo {
+  static const rows = [
+    RowData('التحقق', value: 'تم'),
+    RowData('حفظ الحالة السابقة', value: 'تم'),
+    RowData('استعادة البيانات', value: 'جارٍ'),
+    RowData('التحقق النهائي', value: 'بانتظار'),
+  ];
+}

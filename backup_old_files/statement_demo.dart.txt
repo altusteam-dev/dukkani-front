@@ -1,0 +1,48 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../debts/models/debtor_data.dart';
+
+/// Account statement of a debtor.
+class StatementDemo {
+  const StatementDemo(this.debtor);
+
+  final DebtorData debtor;
+
+  static String _date(int day) => '${'$day'.padLeft(2, '0')}/12/2026';
+
+  String get from => _date(debtor.ledger.first.day);
+  String get to => _date(debtor.ledger.last.day);
+  String get period => 'الفترة: $from — $to';
+
+  int _sum(Iterable<LedgerKind> kinds) => debtor.ledger
+      .where((entry) => kinds.contains(entry.kind))
+      .fold(0, (sum, entry) => sum + entry.amount.abs());
+
+  List<(String, String)> get totals => [
+    ('رصيد بداية الفترة', '0 ل.س'),
+    for (final (label, kinds) in const [
+      (
+        'الديون المضافة',
+        [LedgerKind.opening, LedgerKind.manual, LedgerKind.sale],
+      ),
+      ('إجمالي التسديدات', [LedgerKind.payment]),
+      ('المرتجعات', [LedgerKind.saleReturn]),
+      ('الإعفاءات', [LedgerKind.waiver]),
+    ])
+      (label, '${money(_sum(kinds))} ل.س'),
+  ];
+
+  String get balance => '${money(debtor.balance)} ل.س';
+
+  /// Date, movement, amount and balance.
+  List<List<String>> get rows => [
+    for (final (entry, balance) in debtor.movements)
+      [
+        _date(entry.day).substring(0, 5),
+        entry.title,
+        entry.signedAmount,
+        money(balance),
+      ],
+  ];
+}

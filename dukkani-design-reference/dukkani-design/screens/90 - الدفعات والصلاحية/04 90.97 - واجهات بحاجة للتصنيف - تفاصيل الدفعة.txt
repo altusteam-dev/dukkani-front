@@ -1,0 +1,30 @@
+F 54:20834 "90.97 | واجهات بحاجة للتصنيف / تفاصيل الدفعة" 48,48 390x891 fill=#f7f6f2 clip
+ F 54:20835 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20843 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تفاصيل الدفعة"
+ F 54:20848 "Scrollable content" 24,116 342x741 clip
+  F 54:20849 "Content" 0,0 342x741
+   F 54:20850 "Summary" 0,0 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "دفعة B-014"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "8 قطع"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N "حليب كامل الدسم"
+   F 54:20854 "Row / تاريخ الصلاحية" 0,138 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "تاريخ الصلاحية"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "20/12/2026"
+   F 54:20857 "Row / تاريخ الاستلام" 0,202 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "تاريخ الاستلام"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "11/12/2026"
+   F 54:20860 "Row / مرجع الشراء" 0,266 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "مرجع الشراء"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "#207"
+   F 54:20863 "Action / عرض الحركات المرتبطة" 0,330 342x48 ACT[ON_CLICK>NODE:NAVIGATE=54:20287] fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "عرض الحركات المرتبطة"
+   F 54:20865 "Action / تسجيل تالف" 0,390 342x48 ACT[ON_CLICK>NODE:NAVIGATE=54:20476] fill=#ffffff rad14
+    T ~ 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "تسجيل تالف"
+ F 54:20867 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,35 @@
+F 54:22994 "90.116 | واجهات بحاجة للتصنيف / معاينة كشف الحساب" 48,48 390x891 fill=#f7f6f2 clip
+ F 54:22995 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:23003 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "معاينة كشف الحساب"
+ F 54:23008 "Scrollable content" 24,116 342x670 clip
+  F 54:23009 "Content" 0,0 342x670
+   F 54:23010 "Summary" 0,0 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "محل النمر"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "كشف حساب"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N "أبو سامر الحلبي"
+   F 54:23014 "Row / الرصيد الافتتاحي" 0,138 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الرصيد الافتتاحي"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "8,000"
+   F 54:23017 "Row / ديون جديدة" 0,202 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "ديون جديدة"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "+2,000"
+   F 54:23020 "Row / تسديدات" 0,266 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "تسديدات"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "−1,500"
+   F 54:23023 "Row / إعفاءات" 0,330 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "إعفاءات"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "−100"
+   F 54:23026 "Summary" 0,394 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "الرصيد النهائي"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "8,400 ل.س"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N ""
+ F 54:23030 "Action / مشاركة PDF" 24,801 342x52 fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "مشاركة PDF"
+ F 54:23032 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

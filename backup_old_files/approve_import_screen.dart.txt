@@ -1,0 +1,27 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/approve_import_demo.dart';
+
+/// اعتماد الاستيراد (90.105).
+class ApproveImportScreen extends StatelessWidget {
+  const ApproveImportScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'اعتماد الاستيراد',
+    action: AppButton(
+      'استيراد المنتجات',
+      to: '/import/result',
+      leaving: '/import',
+    ),
+    children: [
+      RowList(ApproveImportDemo.rows, height: 54, gap: 10),
+      const Gap(10),
+      InfoNote(
+        'يراجع الاستيراد قبل الاعتماد، ولا تتكرر الحركات عند إعادة الحفظ.',
+        minHeight: 66,
+      ),
+    ],
+  );
+}

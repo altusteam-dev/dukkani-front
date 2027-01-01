@@ -1,0 +1,50 @@
+F 54:19890 "04.14 | المنتجات / إضافة منتج" 892,48 390x891 fill=#f7f6f2 clip
+ F 54:19891 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:19899 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:19900 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:19903 24,52 283x48 fill=#292c30 ts/Black 27 RC N "إضافة منتج"
+ F 54:19904 "Scrollable content" 24,116 342x670 clip scrollVERTICAL
+  F 54:19905 "Content" 0,0 342x946
+   T 102:7814 0,0 342x25 fill=#292c30 ts/Medium 14 RC N "اسم المنتج *"
+   F 102:7815 "Input / اسم المنتج *" 0,30 342x50 fill=#ffffff rad13
+    T 102:7816 14,4 314x42 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+   T 102:7817 0,92 342x25 fill=#292c30 ts/Medium 14 RC N "الباركود — اختياري"
+   F 102:7818 "Input / الباركود — اختياري" 0,122 342x50 fill=#ffffff rad13
+    T 102:7819 14,4 314x42 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+   F 102:7820 "Action / مسح أو توليد باركود داخلي" 0,184 342x48 fill=#ffffff rad14
+    T 102:7821 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "مسح أو توليد باركود داخلي"
+   T 102:7822 0,244 342x25 fill=#292c30 ts/Medium 14 RC N "التصنيف"
+   F 102:7823 "Input / التصنيف" 0,274 342x50 fill=#ffffff rad13
+    F 102:7751 "Icon / down" 12,15 20x20 ICON=13bls95
+    T 102:7754 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "اختر التصنيف"
+   T 102:7828 0,336 342x25 fill=#292c30 ts/Medium 14 RC N "وحدة القياس *"
+   F 102:7829 "Input / وحدة القياس *" 0,366 342x50 fill=#ffffff rad13
+    F 102:7757 "Icon / down" 12,15 20x20 ICON=13bls95
+    T 102:7760 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "قطعة"
+   T 102:7834 0,428 342x28 fill=#292c30 ts/Medium 14 RC N "أساس التسعير"
+   F 102:7835 "Action / ثابت بالليرة" 175,462 167x44 fill=#fcd24f rad14
+    T 102:7836 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "ثابت بالليرة"
+   F 102:7837 "Action / مرتبط بالدولار" 0,462 167x44 fill=#ffffff rad14
+    T 102:7838 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "مرتبط بالدولار"
+   T 102:7839 0,518 342x25 fill=#292c30 ts/Medium 14 RC N "سعر البيع *"
+   F 102:7840 "Input / سعر البيع *" 0,548 342x50 fill=#ffffff rad13
+    T 102:7841 14,4 314x42 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+   T 102:7842 0,610 342x25 fill=#292c30 ts/Medium 14 RC N "تكلفة الشراء *"
+   F 102:7843 "Input / تكلفة الشراء *" 0,640 342x50 fill=#ffffff rad13
+    T 102:7844 14,4 314x42 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+   T 102:7845 0,702 342x25 fill=#292c30 ts/Medium 14 RC N "الكمية الأولية"
+   F 102:7846 "Input / الكمية الأولية" 0,732 342x50 fill=#ffffff rad13
+    T 102:7847 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "0"
+   T 102:7848 0,794 342x25 fill=#292c30 ts/Medium 14 RC N "الحد الأدنى"
+   F 102:7849 "Input / الحد الأدنى" 0,824 342x50 fill=#ffffff rad13
+    T 102:7850 14,4 314x42 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+   F 102:7851 "Action / إضافة صورة أو وحدات تعبئة" 0,886 342x48 fill=#ffffff rad14
+    T 102:7852 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "إضافة صورة أو وحدات تعبئة"
+ F 54:19945 "Action / حفظ المنتج" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=46:6921] fill=#fcd24f rad14
+  T 54:19946 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "حفظ المنتج"
+ F 54:19947 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:19948 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

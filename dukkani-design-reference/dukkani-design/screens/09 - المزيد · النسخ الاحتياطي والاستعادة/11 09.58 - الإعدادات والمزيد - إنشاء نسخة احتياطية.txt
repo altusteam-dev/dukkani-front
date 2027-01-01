@@ -1,0 +1,36 @@
+F 53:14818 "09.58 | الإعدادات والمزيد / إنشاء نسخة احتياطية" 1736,1894 390x891 fill=#f7f6f2 clip
+ F 53:14819 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:14827 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "إنشاء نسخة احتياطية"
+ F 53:14832 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:14833 "Content" 0,0 342x670
+   T ~ 0,0 342x34 fill=#292c30 ts/Bold 19 RC N "محتويات النسخة"
+   F 53:14840 "Row / المنتجات والمخزون" 0,40 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "المنتجات والمخزون"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "مشمول"
+   F 53:14843 "Row / الفواتير والمرتجعات" 0,100 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الفواتير والمرتجعات"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "مشمول"
+   F 53:14846 "Row / الديون والمصروفات" 0,160 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الديون والمصروفات"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "مشمول"
+   F 53:14849 "Row / الأرصدة والجرد" 0,220 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الأرصدة والجرد"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "مشمول"
+   F 53:14852 "Row / الإعدادات والصور" 0,280 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الإعدادات والصور"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "مشمول"
+   F 53:14855 "Information note" 0,340 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "ملف النسخة يحتوي بيانات مالية. مسؤولية حفظه ومشاركته بأمان تقع على المالك."
+   F 53:14857 "Information note" 0,438 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "لا تشمل النسخة ترخيص الجهاز أو حالة التجربة."
+ F 53:14834 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:14835 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14859] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "إنشاء النسخة"
+ F 53:14837 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

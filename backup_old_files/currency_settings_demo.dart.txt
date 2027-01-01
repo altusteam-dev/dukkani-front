@@ -1,0 +1,17 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CurrencySettingsDemo {
+  static const summary = SummaryData(
+    'سعر الدولار المعتمد',
+    '152.50 ل.س',
+    'Liraty · آخر تحديث 10:40',
+  );
+  static const manual = SummaryData(
+    'سعر الدولار المعتمد',
+    '152.50 ل.س',
+    'يدوي · آخر تحديث 10:40',
+  );
+}

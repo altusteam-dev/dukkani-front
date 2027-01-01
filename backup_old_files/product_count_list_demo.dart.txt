@@ -1,0 +1,30 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ProductCountListDemo {
+  static const summary = SummaryData('تقدم جلسة الجرد', '12 / 30', 'المشروبات');
+  static const rows = [
+    RowData(
+      'مياه معدنية',
+      subtitle: 'المسجل 48 · المعدود 45',
+      value: '−3',
+      tone: Tone.critical,
+      to: '/inventory/products-quantity',
+    ),
+    RowData(
+      'عصير برتقال',
+      subtitle: 'المسجل 20 · المعدود 20',
+      value: '0',
+      tone: Tone.positive,
+    ),
+    RowData(
+      'عصير تفاح',
+      subtitle: 'المسجل 15 · المعدود 16',
+      value: '+1',
+      tone: Tone.caution,
+    ),
+    RowData('شاي أسود', subtitle: 'لم يتم العد', value: '—'),
+  ];
+}

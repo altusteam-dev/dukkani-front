@@ -1,0 +1,29 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/import_balances_demo.dart';
+
+/// مراجعة أرصدة الاستيراد (90.103).
+class ImportBalancesScreen extends StatelessWidget {
+  const ImportBalancesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'مراجعة أرصدة الاستيراد',
+    action: AppButton('اعتماد الاختيار', to: '/import/approve'),
+    children: [
+      RowList(ImportBalancesDemo.rows, height: 72),
+      const Gap(10),
+      RowList(ImportBalancesDemo.rows2, height: 54),
+      const Gap(10),
+      FieldLabel('معالجة الرصيد', line: 28),
+      const Gap(6),
+      ChoiceGroup([Choice('الإبقاء'), Choice('تسوية موثقة')], gap: 8),
+      const Gap(12),
+      InfoNote(
+        'أي تعديل للرصيد يحتاج تأكيداً وحركة تسوية مستقلة.',
+        minHeight: 66,
+      ),
+    ],
+  );
+}

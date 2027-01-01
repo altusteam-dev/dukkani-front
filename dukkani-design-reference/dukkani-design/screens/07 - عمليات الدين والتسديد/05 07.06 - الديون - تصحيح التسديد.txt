@@ -1,0 +1,33 @@
+F 54:22806 "07.06 | الديون / تصحيح التسديد" 48,48 390x891 fill=#f7f6f2 clip
+ F 54:22807 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:22815 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تصحيح التسديد"
+ F 54:22820 "Scrollable content" 24,116 342x670 clip
+  F 54:22821 "Content" 0,0 342x670
+   F 54:22822 "Row / التسديد السابق" 0,0 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "التسديد السابق"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "1,500"
+   T ~ 0,64 342x25 fill=#292c30 ts/Medium 14 RC N "التسديد الصحيح"
+   F 54:22826 "Input / التسديد الصحيح" 0,94 342x50 fill=#ffffff rad13
+    T ~ 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "1,200"
+   F 54:22828 "Row / فرق رصيد القبض" 0,156 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "فرق رصيد القبض"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "−300"
+   F 54:22831 "Row / فرق الدين" 0,220 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "فرق الدين"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "+300"
+   F 54:22834 "Summary" 0,284 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "الدين بعد التصحيح"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "7,200 ل.س"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N ""
+   F 54:22838 "Notice" 0,422 342x66 fill=#e8e3d8 rad14
+    T ~ 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "يحتفظ النظام بالحركة الأصلية ومرجع التصحيح."
+ F 54:22840 "Action / اعتماد التصحيح" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=29:1969] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد التصحيح"
+ F 54:22842 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

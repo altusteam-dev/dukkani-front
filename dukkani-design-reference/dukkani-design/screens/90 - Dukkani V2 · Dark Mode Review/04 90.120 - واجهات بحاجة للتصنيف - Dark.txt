@@ -1,0 +1,98 @@
+F 59:29874 "90.120 | واجهات بحاجة للتصنيف / Dark" 470,48 390x891 fill=#111111 clip
+ F 59:29875 "iPhone-status-bar(upper)" 24,7 342x34 HIDDEN
+ F 59:29883 "Debtors header" 24,52 342x54
+  T ~ 174,0 168x54 fill=#f5f5f5 ts/Black 32 RC N "الديـون"
+  F 59:29885 "إضافة مدين" 0,7 136x42 ACT[ON_CLICK>NODE:NAVIGATE=29:2273] fill=#fcd24f rad14
+   F 59:29886 "Icon / userPlus" 105,11 20x20 ICON=f9lf3x
+   T ~ 8,0 90x42 fill=#171717 ts/Medium 14 CC N "إضافة مدين"
+ F 59:29891 "Debtor search" 24,118 342x48 fill=#1d1d1d stroke=#707070/1I rad15
+  F ~ "Icon / search" 307,14 20x20 ICON=gfiazl
+  T ~ 55,0 242x48 fill=#b8b8b8 ts/Regular 14 RC N "ابحث عن مدين"
+  F 59:29896 "Debtor filters" 6,5 42x38 fill=#111111 rad11
+   F 59:29897 "Icon / filter" 11,9 20x20 ICON=jujvya
+ F 59:29901 "Debts overview" 24,182 342x132 fill=#1d1d1d rad20
+  F 59:29902 "Wallet icon tile" 14,14 48x48 fill=#262626 rad14
+   F 59:29903 "Icon / wallet" 11,11 26x26 ICON=w7gqrp
+  T ~ 82,10 244x22 fill=#f5f5f5 ts/Medium 13 RC N "إجمالي الديون المستحقة"
+  T ~ 111,32 215x37 fill=#fcd24f ts/Bold 30 RC N "24,850"
+  T ~ 77,39 30x24 fill=#f5f5f5 ts/Medium 13 RC N "ل.س"
+  R ~ "Divider" 14,77 314x1 fill=#303030
+  R ~ "Divider" 171,87 1x33 fill=#303030
+  T ~ 182,83 144x19 fill=#b8b8b8 ts/Regular 11 RC N "عدد المديونين"
+  T ~ 182,100 144x25 fill=#b8b8b8 ts/Bold 20 RC N "6"
+  T ~ 14,83 143x19 fill=#b8b8b8 ts/Regular 11 RC N "تسديدات اليوم"
+  T ~ 14,100 143x25 fill=#f5f5f5 ts/Bold 17 RC N "2,350 ل.س"
+ F 59:29917 "Debt quick actions" 24,326 342x52
+  F 59:29918 "Register payment" 0,0 165x52 fill=#1d1d1d rad15
+   F 59:29919 "Icon / payment" 125,14 24x24 ICON=1y2kcx7
+   T ~ 8,0 108x52 fill=#f5f5f5 ts/Medium 14 CC N "تسجيل تسديد"
+  F 59:29923 "Register debt" 177,0 165x52 fill=#1d1d1d rad15
+   F 59:29924 "Icon / debt" 125,14 24x24 ICON=lvg9vx
+   T ~ 8,0 108x52 fill=#f5f5f5 ts/Medium 14 CC N "تسجيل دين"
+ F 59:29928 "Debtors list header" 24,394 342x38
+  T ~ 142,0 200x38 fill=#f5f5f5 ts/Bold 22 RC N "المديونـون"
+  F 59:29930 "Account status filter" 0,3 91x32 fill=#1d1d1d rad10
+   F 59:29931 "Icon / down" 9,9 14x14 ICON=1e5ikrx
+   T ~ 27,0 57x32 fill=#b8b8b8 ts/Medium 12 RC N "النشطون"
+ F 59:29934 "Scrollable debtors" 0,436 390x357 clip scrollVERTICAL
+  F 59:29935 "Debtors list content" 24,0 342x456
+   F 59:29936 "Debtor / أبو سامر الحلبي" 0,0 342x74 ACT[ON_CLICK>NODE:NAVIGATE=29:1969]
+    F 59:29937 "Debtor avatar" 300,15 42x42 fill=#262626 rad13
+     F 59:29938 "Icon / user" 10,10 22x22 ICON=js6pcg
+    T ~ 119,8 169x28 fill=#f5f5f5 ts/Medium 16 RC N "أبو سامر الحلبي"
+    T ~ 113,37 175x22 fill=#b8b8b8 ts/Regular 11 RC N "بيع بالدين · اليوم"
+    T ~ 0,9 109x28 fill=#f5f5f5 ts/Bold 16 LC N "8,400 ل.س"
+    T ~ 0,38 109x19 fill=#b8b8b8 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#303030
+   F 59:29946 "Debtor / خالد المنجد" 0,74 342x74
+    F 59:29947 "Debtor avatar" 300,15 42x42 fill=#262626 rad13
+     F ~ "Icon / user" 10,10 22x22 ICON=js6pcg
+    T ~ 119,8 169x28 fill=#f5f5f5 ts/Medium 16 RC N "خالد المنجد"
+    T ~ 113,37 175x22 fill=#b8b8b8 ts/Regular 11 RC N "تسديد · اليوم"
+    T ~ 0,9 109x28 fill=#f5f5f5 ts/Bold 16 LC N "6,250 ل.س"
+    T ~ 0,38 109x19 fill=#b8b8b8 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#303030
+   F 59:29956 "Debtor / محمد العلي" 0,148 342x74
+    F 59:29957 "Debtor avatar" 300,15 42x42 fill=#262626 rad13
+     F ~ "Icon / user" 10,10 22x22 ICON=js6pcg
+    T ~ 119,8 169x28 fill=#f5f5f5 ts/Medium 16 RC N "محمد العلي"
+    T ~ 113,37 175x22 fill=#b8b8b8 ts/Regular 11 RC N "بيع بالدين · الأمس"
+    T ~ 0,9 109x28 fill=#f5f5f5 ts/Bold 16 LC N "4,750 ل.س"
+    T ~ 0,38 109x19 fill=#b8b8b8 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#303030
+   F 59:29966 "Debtor / أحمد الحسن" 0,222 342x74
+    F 59:29967 "Debtor avatar" 300,15 42x42 fill=#262626 rad13
+     F ~ "Icon / user" 10,10 22x22 ICON=js6pcg
+    T ~ 119,8 169x28 fill=#f5f5f5 ts/Medium 16 RC N "أحمد الحسن"
+    T ~ 113,37 175x22 fill=#b8b8b8 ts/Regular 11 RC N "دين يدوي · الأمس"
+    T ~ 0,9 109x28 fill=#f5f5f5 ts/Bold 16 LC N "3,100 ل.س"
+    T ~ 0,38 109x19 fill=#b8b8b8 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#303030
+   F 59:29976 "Debtor / عمر الخطيب" 0,296 342x74
+    F 59:29977 "Debtor avatar" 300,15 42x42 fill=#262626 rad13
+     F ~ "Icon / user" 10,10 22x22 ICON=js6pcg
+    T ~ 119,8 169x28 fill=#f5f5f5 ts/Medium 16 RC N "عمر الخطيب"
+    T ~ 113,37 175x22 fill=#b8b8b8 ts/Regular 11 RC N "تسديد · 8 ديسمبر"
+    T ~ 0,9 109x28 fill=#f5f5f5 ts/Bold 16 LC N "1,850 ل.س"
+    T ~ 0,38 109x19 fill=#b8b8b8 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#303030
+   F 59:29986 "Debtor / محمود إبراهيم" 0,370 342x74
+    F 59:29987 "Debtor avatar" 300,15 42x42 fill=#262626 rad13
+     F ~ "Icon / user" 10,10 22x22 ICON=js6pcg
+    T ~ 119,8 169x28 fill=#f5f5f5 ts/Medium 16 RC N "محمود إبراهيم"
+    T ~ 113,37 175x22 fill=#b8b8b8 ts/Regular 11 RC N "رصيد افتتاحي · 7 ديسمبر"
+    T ~ 0,9 109x28 fill=#f5f5f5 ts/Bold 16 LC N "500 ل.س"
+    T ~ 0,38 109x19 fill=#b8b8b8 ts/Regular 11 LC N "الرصيد المستحق"
+    R ~ "Divider" 0,73 342x1 fill=#303030
+ F 59:29996 "Bottom navigation area" 0,801 390x64 col gap0 pad0/0/0/0 MIN/CENTER
+  F 59:29997 "Floating bottom navigation" 24,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER szFF fill=#1d1d1d stroke=#303030/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+   F ~ "المزيد" 9,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=59:30051] ICON=z7ea2u
+   F 59:30003 "الديون · Active" 75,4 62x48 ICON=1yo7nx5
+   F ~ "الفواتير" 141,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=59:29679] ICON=u4h5h5
+   F ~ "المنتجات" 207,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=59:29383] ICON=1xfbsp7
+   F ~ "الرئيسية" 273,4 62x48 ACT[ON_CLICK>NODE:NAVIGATE=59:29229] ICON=7t1as0
+ F 59:30023 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#f5f5f5 rad2
+ F 60:30325 "DK31 · Dark status bar" 24,7 342x34 clip
+  T ~ 0,7 31x18 fill=#f5f5f3 ts/Black 14 LT WH "9:41"
+  F 60:30288 "Frame" 273,10 69x16 ICON=5llx7s

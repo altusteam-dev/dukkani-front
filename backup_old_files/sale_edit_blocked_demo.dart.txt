@@ -1,0 +1,13 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class SaleEditBlockedDemo {
+  static const summary = SummaryData(
+    'الفاتورة #1042',
+    'توجد روابط',
+    'مرتجعات أو تسديدات لاحقة',
+  );
+  static const rows = [RowData('مرتجع بيع', value: '#87')];
+}

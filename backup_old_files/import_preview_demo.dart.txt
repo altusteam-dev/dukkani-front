@@ -1,0 +1,28 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ImportPreviewDemo {
+  static const summary = SummaryData(
+    'صفوف الملف',
+    '120',
+    '110 صالحة · 10 مرفوضة',
+  );
+  static const rows = [
+    RowData('حليب كامل الدسم', subtitle: 'صالح', value: '35 ل.س'),
+    RowData('أرز 1 كغ', subtitle: 'تطابق مع منتج موجود', value: '55 ل.س'),
+    RowData(
+      'الصف 18',
+      subtitle: 'اسم المنتج فارغ',
+      value: 'مرفوض',
+      tone: Tone.critical,
+    ),
+    RowData(
+      'الصف 32',
+      subtitle: 'تكلفة غير صالحة',
+      value: 'مرفوض',
+      tone: Tone.critical,
+    ),
+  ];
+}

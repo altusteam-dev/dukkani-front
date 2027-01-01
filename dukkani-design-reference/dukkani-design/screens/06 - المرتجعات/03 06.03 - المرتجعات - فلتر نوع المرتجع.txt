@@ -1,0 +1,144 @@
+F 51:9071 "06.03 | المرتجعات / فلتر نوع المرتجع" 892,48 390x891 fill=#f7f6f2 clip
+ F 51:9072 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 51:9080 "Invoices header" 24,52 342x54
+  T ~ 166,0 176x54 fill=#292c30 ts/Black 32 RC N "الفـواتيـر"
+  F 51:8874 "مرتجع جديد" 0,7 136x42 fill=#fcd24f rad14
+   F 27:1444 "Icon / return" 105,11 20x20 ICON=fkoy16
+   T ~ 8,0 90x42 fill=#292c30 ts/Medium 14 CC N "مرتجع جديد"
+ F 51:9086 "Invoice type tabs" 24,118 342x44 fill=#e8e3d8 rad15
+  F 51:8879 "المرتجعات" 4,4 110x36 fill=#ffffff rad12
+   T ~ 0,0 110x36 fill=#292c30 ts/Bold 14 CC N "المرتجعات"
+  F 51:8881 "المشتريات" 116,4 110x36 rad12
+   T ~ 0,0 110x36 fill=#858580 ts/Medium 14 CC N "المشتريات"
+  F 51:8883 "المبيعات" 228,4 110x36 rad12
+   T ~ 0,0 110x36 fill=#858580 ts/Medium 14 CC N "المبيعات"
+ F 51:9093 "Returns search" 24,174 342x48 fill=#ffffff rad15
+  F ~ "Icon / search" 307,14 20x20 ICON=b1dwgx
+  T ~ 58,0 239x48 fill=#858580 ts/Regular 13 RC N "رقم المرتجع، الفاتورة أو المنتج"
+  F 27:1459 "البحث بباركود المنتج" 6,5 42x38 fill=#f7f6f2 rad11
+   F ~ "Icon / scan" 10,8 22x22 ICON=nz8ow1
+ F 51:9102 "Invoice filters" 24,234 342x38
+  F 51:8895 "New exchange" 0,0 103x38 fill=#f8ebc4 rad12
+   T ~ 8,0 61x38 fill=#292c30 ts/Medium 12 CC N "استبدال"
+   F 27:1627 "Icon / exchange" 76,11 16x16 ICON=1xrc3sx
+  F 51:8900 "Return type filter" 111,0 121x38 fill=#ffffff rad12
+   F ~ "Icon / filter" 94,11 16x16 ICON=1whr17b
+   T ~ 8,0 79x38 fill=#292c30 ts/Medium 12 CC N "كل الأنواع"
+  F 51:8906 "Date filter" 240,0 102x38 fill=#ffffff rad12
+   F 27:1275 "Icon / calendar" 75,11 16x16 ICON=eedhcj
+   T ~ 8,0 60x38 fill=#292c30 ts/Medium 12 CC N "اليوم"
+ F 51:9119 "Returns summary" 24,284 342x74 fill=#ffffff rad18
+  F 27:1481 "Summary icon tile" 280,14 46x46 fill=#fdf1cc rad14
+   F 27:1630 "Icon / returns" 12,12 22x22 ICON=63kjzl
+  T ~ 139,9 130x23 fill=#858580 ts/Regular 12 RC N "قيمة المرتجعات"
+  T ~ 119,31 150x34 fill=#292c30 ts/Bold 24 RC N "1,980"
+  T ~ 87,35 29x28 fill=#858580 ts/Medium 12 RC N "ل.س"
+  F 27:1488 "Vertical divider" 80,18 1x38 fill=#eae8e2
+  T ~ 8,9 65x34 fill=#292c30 ts/Bold 23 CC N "7"
+  T ~ 8,41 65x23 fill=#858580 ts/Regular 11 CC N "عمليات"
+ F 51:9130 "Scrollable returns" 0,374 390x419 clip scrollVERTICAL
+  F 51:9131 "Returns history content" 24,0 342x610
+   T ~ 130,0 212x32 fill=#292c30 ts/Bold 16 RC N "اليـوم"
+   T ~ 0,0 120x32 fill=#858580 ts/Regular 12 LC N "7 عمليات"
+   F 51:8926 "Return operation #87" 0,38 342x72
+    F 27:1496 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F 27:1634 "Icon / return" 11,11 20x20 ICON=1kk6hyb
+    T ~ 113,2 175x27 fill=#292c30 ts/Medium 16 RC N "مرتجع مواد غذائية"
+    T ~ 113,27 175x22 fill=#858580 ts/Regular 10 RC N "#87 · بيع #1042 · 10:40 ص"
+    T ~ 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "250 ل.س"
+    F 27:1503 "Return type" 0,39 84x22 fill=#e8e3d8 rad7
+     T ~ 0,0 84x22 fill=#292c30 ts/Medium 11 CC N "مرتجع بيع"
+    R ~ "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8937 "Return operation #86" 0,110 342x72
+    F 27:1507 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / return" 11,11 20x20 ICON=1kk6hyb
+    T ~ 113,2 175x27 fill=#292c30 ts/Medium 16 RC N "مرتجع مشروبات"
+    T ~ 113,27 175x22 fill=#858580 ts/Regular 10 RC N "#86 · شراء #207 · 10:15 ص"
+    T ~ 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "800 ل.س"
+    F 27:1514 "Return type" 0,39 84x22 fill=#e8e3d8 rad7
+     T ~ 0,0 84x22 fill=#292c30 ts/Medium 11 CC N "مرتجع شراء"
+    R ~ "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8948 "Return operation #85" 0,182 342x72
+    F 27:1518 "Receipt icon tile" 300,14 42x42 fill=#e5efe5 rad13
+     F 27:1642 "Icon / exchange" 11,11 20x20 ICON=yr1szl
+    T ~ 113,2 175x27 fill=#292c30 ts/Medium 16 RC N "استبدال منتج"
+    T ~ 113,27 175x22 fill=#858580 ts/Regular 10 RC N "#85 · بيع #1040 · 09:50 ص"
+    T ~ 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "120 ل.س"
+    F 27:1525 "Return type" 0,39 65x22 fill=#e5efe5 rad7
+     T ~ 0,0 65x22 fill=#39734d ts/Medium 11 CC N "استبدال"
+    R ~ "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8959 "Return operation #84" 0,254 342x72
+    F 27:1529 "Receipt icon tile" 300,14 42x42 fill=#fbf1cf rad13
+     F ~ "Icon / return" 11,11 20x20 ICON=1kk6hyb
+    T ~ 113,2 175x27 fill=#292c30 ts/Medium 16 RC N "مرتجع حلويات"
+    T ~ 113,27 175x22 fill=#858580 ts/Regular 10 RC N "#84 · دون فاتورة · 09:30 ص"
+    T ~ 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "100 ل.س"
+    F 27:1536 "Return type" 0,39 94x22 fill=#fbf1cf rad7
+     T ~ 0,0 94x22 fill=#93701c ts/Medium 11 CC N "مرتجع مستقل"
+    R ~ "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8970 "Return operation #83" 0,326 342x72
+    F 27:1540 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / return" 11,11 20x20 ICON=1kk6hyb
+    T ~ 113,2 175x27 fill=#292c30 ts/Medium 16 RC N "مرتجع ألبان تالفة"
+    T ~ 113,27 175x22 fill=#858580 ts/Regular 10 RC N "#83 · بيع #1039 · 09:10 ص"
+    T ~ 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "180 ل.س"
+    F 27:1547 "Return type" 0,39 84x22 fill=#e8e3d8 rad7
+     T ~ 0,0 84x22 fill=#292c30 ts/Medium 11 CC N "مرتجع بيع"
+    R ~ "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8981 "Return operation #82" 0,398 342x72
+    F 27:1551 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / return" 11,11 20x20 ICON=1kk6hyb
+    T ~ 113,2 175x27 fill=#292c30 ts/Medium 16 RC N "مرتجع منظفات"
+    T ~ 113,27 175x22 fill=#858580 ts/Regular 10 RC N "#82 · شراء #206 · 08:40 ص"
+    T ~ 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "450 ل.س"
+    F 27:1558 "Return type" 0,39 84x22 fill=#e8e3d8 rad7
+     T ~ 0,0 84x22 fill=#292c30 ts/Medium 11 CC N "مرتجع شراء"
+    R ~ "Divider" 0,71 342x1 fill=#eae8e2
+   F 51:8992 "Return operation #81" 0,470 342x72
+    F 27:1562 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / return" 11,11 20x20 ICON=1kk6hyb
+    T ~ 113,2 175x27 fill=#292c30 ts/Medium 16 RC N "مرتجع مواد غذائية"
+    T ~ 113,27 175x22 fill=#858580 ts/Regular 10 RC N "#81 · بيع #1037 · 08:15 ص"
+    T ~ 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "80 ل.س"
+    F 27:1569 "Return type" 0,39 84x22 fill=#e8e3d8 rad7
+     T ~ 0,0 84x22 fill=#292c30 ts/Medium 11 CC N "مرتجع بيع"
+    R ~ "Divider" 0,71 342x1 fill=#eae8e2
+ F 51:9211 "Bottom navigation area" 0,801 390x64 col gap0 pad0/0/0/0 MIN/CENTER
+  F 51:9212 "Floating bottom navigation" 24,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER szFF fill=#ffffff stroke=#ffffff/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+   F ~ "المزيد" 9,4 62x48 ICON=k5rggu
+   F ~ "الديون" 75,4 62x48 ICON=aoiatg
+   F ~ "الفواتير · Active" 141,4 62x48 ICON=tp2js3
+   F ~ "المنتجات" 207,4 62x48 ICON=1bv8h03
+   F ~ "الرئيسية" 273,4 62x48 ICON=12qt0w8
+ F 51:9238 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 51:9240 "Modal backdrop" 0,44 390x847 fill=#000000@35
+ F 51:9241 "Bottom sheet" 0,382 390x509 fill=#f7f6f2 rad24/24/0/0
+  R ~ "Drag handle" 174,11 42x4 fill=#c5c1b5 rad2
+  F 51:9243 "Close filter" 24,28 44x44 fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 84,23 282x54 fill=#292c30 ts/Black 25 RC N "نوع المرتجع"
+  F 51:9248 "Apply filter" 24,419 342x52 ACT[ON_CLICK>NODE:NAVIGATE=27:1432] fill=#fcd24f rad14
+   T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "عرض النتائج"
+  F 51:9252 "Option / كل الأنواع" 24,80 342x54 fill=#ffffff rad13
+   T ~ 62,0 266x54 fill=#292c30 ts/Medium 15 RC N "كل الأنواع"
+   E ~ "Radio outline" 15,17 20x20 stroke=#fcd24f/1.5I
+   E ~ "Selected radio" 19,21 12x12 fill=#fcd24f
+  F 51:9256 "Option / مرتجع بيع" 24,144 342x54 fill=#ffffff rad13
+   T ~ 62,0 266x54 fill=#292c30 ts/Medium 15 RC N "مرتجع بيع"
+   E ~ "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+  F 51:9259 "Option / مرتجع شراء" 24,208 342x54 fill=#ffffff rad13
+   T ~ 62,0 266x54 fill=#292c30 ts/Medium 15 RC N "مرتجع شراء"
+   E ~ "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+  F 51:9262 "Option / مرتجع مستقل" 24,272 342x54 fill=#ffffff rad13
+   T ~ 62,0 266x54 fill=#8c5a12 ts/Medium 15 RC N "مرتجع مستقل"
+   E ~ "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+  F 51:9265 "Option / استبدال" 24,336 342x54 fill=#ffffff rad13
+   T ~ 62,0 266x54 fill=#1f6b43 ts/Medium 15 RC N "استبدال"
+   E ~ "Radio outline" 15,17 20x20 stroke=#d1cec5/1.5I
+ F 51:9250 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

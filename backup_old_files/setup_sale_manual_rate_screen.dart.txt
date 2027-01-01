@@ -1,0 +1,72 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/setup_sale_manual_rate_demo.dart';
+
+/// إعدادات البيع (90.08).
+class SetupSaleManualRateScreen extends StatelessWidget {
+  const SetupSaleManualRateScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'إعدادات البيع',
+    titleSize: 26,
+    gap: 6,
+    action: AppButton('إكمال الإعداد', to: '/setup/done', leaving: '/setup'),
+    children: [
+      BodyText('الخطوة 2 من 2', size: 12, line: 28),
+      const Gap(7),
+      StepBar(count: 2, current: 2, height: 5),
+      const Gap(20),
+      FieldLabel('عملات القبض', line: 28),
+      const Gap(6),
+      ChoiceGroup(
+        [Choice('الليرة فقط', to: '/setup/sale'), Choice('الليرة والدولار')],
+        selected: 1,
+        gap: 8,
+        height: 46,
+      ),
+      const Gap(12),
+      FieldLabel('سعر الصرف', line: 28),
+      const Gap(6),
+      ChoiceGroup(
+        [Choice('تلقائي', to: '/setup/sale-auto-rate'), Choice('يدوي')],
+        selected: 1,
+        gap: 8,
+        height: 46,
+      ),
+      const Gap(12),
+      AppField(
+        bordered: true,
+        label: 'ليرة لكل دولار',
+        value: SetupSaleManualRateDemo.rate,
+        height: 52,
+        number: true,
+      ),
+      const Gap(12),
+      SectionTitle('إعدادات المسح', size: 18, line: 34),
+      const Gap(8),
+      SwitchRow('المسح المتتابع'),
+      const Gap(8),
+      SwitchRow('صوت المسح'),
+      const Gap(8),
+      SwitchRow('الاهتزاز'),
+      const Gap(8),
+      SectionTitle('وسائل الدفع', size: 18, line: 34),
+      const Gap(8),
+      SwitchRow('الدفع النقدي'),
+      const Gap(8),
+      SwitchRow('شام كاش'),
+      const Gap(8),
+      SectionTitle('خيارات البيع', size: 18, line: 34),
+      const Gap(8),
+      SwitchRow('البيع بالدين'),
+      const Gap(8),
+      SwitchRow('تعديل سعر البيع'),
+      const Gap(8),
+      SwitchRow('الخصومات'),
+      const Gap(8),
+      SwitchRow('الإكرامية'),
+    ],
+  );
+}

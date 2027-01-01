@@ -1,0 +1,8 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../models/purchase_line.dart';
+
+abstract final class PurchaseItemsDemo {
+  static const line = PurchaseLine('عصير برتقال', quantity: 20, cost: 50);
+}

@@ -1,0 +1,47 @@
+F 64:33484 "90.86 | واجهات بحاجة للتصنيف / تسجيل دين" 48,3740 390x891 clip
+ F 64:33485 "iPhone-status-bar(upper)" 24,7 342x34 HIDDEN
+ F 64:33493 "Debtor details header" 24,52 342x48 HIDDEN
+ F 64:33503 "Debtor profile" 24,116 342x66 HIDDEN
+ F 64:33510 "Outstanding debt card" 24,194 342x98 HIDDEN
+ F 64:33520 "Debtor quick actions" 24,304 342x102 HIDDEN
+ F 64:33540 "Ledger section header" 24,422 342x38 HIDDEN
+ F 64:33548 "Scrollable account ledger" 0,470 390x389 HIDDEN
+ F 64:33620 "Android gesture area" 0,863 390x32 HIDDEN
+ F 64:33622 "Modal overlay" 0,0 390x891 ACT[ON_CLICK>CLOSE] fill=#000000@42
+ F 64:33623 "Bottom sheet / تسجيل دين" 0,311 390x580 fill=#f7f6f2 rad28/28/0/0 clip
+  F 64:33624 "Drag handle" 175,10 40x4 fill=#c4c1b8 rad2
+  F 64:33625 "Close sheet" 24,26 36x36 ACT[ON_CLICK>CLOSE] fill=#ffffff rad12
+   F ~ "Icon / close" 9,9 18x18 ICON=175jpwg
+  T ~ 70,20 253x48 fill=#292c30 ts/Bold 23 RC N "تسجيل دين"
+  F ~ "Icon / debt" 338,32 24x24 ICON=1m3cc83
+  F 64:33632 "Current debtor" 24,76 342x54 fill=#ffffff rad14
+   F 29:3133 "Debtor avatar" 298,9 36x36 fill=#e8e3d8 rad11
+    F 29:3134 "Icon / user" 9,9 18x18 ICON=4gicbi
+   T ~ 125,3 161x25 fill=#292c30 ts/Bold 14 RC N "أبو سامر الحلبي"
+   T ~ 125,28 161x20 fill=#858580 ts/Regular 11 RC N "الرصيد الحالي"
+   T ~ 10,0 112x54 fill=#292c30 ts/Bold 15 LC N "8,400 ل.س"
+  F 64:33640 "Android gesture handle" 141,565 108x4 fill=#292c30 rad2
+  T ~ 24,142 342x22 fill=#292c30 ts/Medium 13 RC N "نوع الدين"
+  F 64:33642 "Debt type" 24,166 342x44 fill=#e8e3d8 rad13
+   F 64:33643 "إقراض جديد" 4,4 165x36 rad10
+    T ~ 6,0 153x36 fill=#858580 ts/Regular 14 CC N "إقراض جديد"
+   F 64:33645 "دين سابق" 173,4 165x36 fill=#ffffff rad10
+    T ~ 9,0 123x36 fill=#292c30 ts/Bold 14 CC N "دين سابق"
+    F 29:3147 "Icon / check" 139,10 16x16 ICON=4silfk
+  F 64:33649 "Operation explanation" 24,214 342x38 rad10
+   F 29:3150 "Icon / info" 312,11 16x16 ICON=4kirm9
+   T ~ 10,0 292x38 fill=#858580 ts/Regular 11 RC N "الدين السابق لا يؤثر على المبيعات أو الصندوق."
+  T ~ 24,254 342x22 fill=#292c30 ts/Medium 13 RC N "مبلغ الدين"
+  F 64:33655 "Amount input" 24,280 342x56 fill=#ffffff stroke=#eae8e2/1I rad14
+   F 29:3156 "Currency selector" 8,8 54x40 fill=#f7f6f2 rad10
+    T ~ 0,0 54x40 fill=#292c30 ts/Medium 14 CC N "ل.س"
+   T ~ 76,0 250x56 fill=#292c30 ts/Bold 27 RC N "500"
+  T ~ 24,342 342x22 fill=#292c30 ts/Medium 13 RC N "الملاحظات (اختياري)"
+  F 64:33660 "Optional notes input" 24,368 342x46 fill=#ffffff stroke=#eae8e2/1I rad14
+   T ~ 14,0 314x46 fill=#858580 ts/Regular 13 RC N "أضف تفاصيل الدين..."
+  F 64:33662 "Resulting balance" 24,426 342x60 fill=#e8e3d8 rad14
+   T ~ 163,0 165x60 fill=#292c30 ts/Medium 13 RC N "الرصيد بعد العملية"
+   T ~ 14,0 145x60 fill=#292c30 ts/Bold 22 LC N "8,900 ل.س"
+  F 64:33665 "Confirm action" 24,500 342x54 ACT[ON_CLICK>NODE:NAVIGATE=29:1969] fill=#fcd24f rad16
+   F 29:3166 "Icon / check" 298,16 22x22 ICON=1yhljma
+   T ~ 42,0 248x54 fill=#292c30 ts/Bold 16 CC N "تسجيل الدين"

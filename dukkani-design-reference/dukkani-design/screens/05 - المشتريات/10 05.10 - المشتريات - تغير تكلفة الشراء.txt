@@ -1,0 +1,37 @@
+F 54:22033 "05.10 | المشتريات / تغير تكلفة الشراء" 48,971 390x891 fill=#f7f6f2 clip
+ F 54:22034 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:22042 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تغير تكلفة الشراء"
+ F 54:22047 "Scrollable content" 24,116 342x670 clip
+  F 54:22048 "Content" 0,0 342x670
+   F 54:22049 "Row / عصير برتقال" 0,0 342x54 fill=#ffffff rad14
+    T ~ 38,0 290x54 fill=#292c30 ts/Medium 15 RC N "عصير برتقال"
+    F 54:22051 "Icon / left" 12,18 18x18 ICON=1v1buni
+   F 54:22054 "Row / التكلفة السابقة" 0,64 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "التكلفة السابقة"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "48"
+   F 54:22057 "Row / التكلفة الجديدة" 0,128 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "التكلفة الجديدة"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "50"
+   F 54:22060 "Row / سعر البيع الحالي" 0,192 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "سعر البيع الحالي"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "65"
+   T ~ 0,256 342x28 fill=#292c30 ts/Medium 14 RC N "سعر البيع"
+   F 54:22064 "Action / إبقاء السابق" 175,290 167x44 fill=#fcd24f rad14
+    T ~ 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "إبقاء السابق"
+   F 54:22066 "Action / سعر جديد" 0,290 167x44 fill=#ffffff rad14
+    T ~ 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "سعر جديد"
+   F 54:22068 "Row / نسبة الربح الحالية" 0,346 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "نسبة الربح الحالية"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "30%"
+   F 54:22071 "Notice" 0,410 342x60 fill=#e8e3d8 rad14
+    T ~ 14,8 314x44 fill=#292c30 ts/Regular 13 RC N "يبقى سعر البيع مستقلاً عن تكلفة الشراء."
+ F 54:22073 "Action / اعتماد السعر المختار" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:22077] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد السعر المختار"
+ F 54:22075 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

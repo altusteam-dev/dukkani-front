@@ -1,0 +1,83 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+import '../../invoices/invoice_section.dart';
+
+const demoPurchases = InvoicesData(
+  summaryTitle: 'إجمالي المشتريات',
+  total: '11,000',
+  count: '7',
+  countUnit: 'فاتورة',
+  day: 'اليـوم',
+  dayCount: '7 فواتير',
+  entries: [
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'توريد أغذية',
+      subtitle: '#208  ·  10:45 ص',
+      value: '2,400 ل.س',
+      badge: 'مدفوع',
+      badgeTone: Tone.positive,
+      to: '/purchases/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'توريد مشروبات',
+      raised: true,
+      subtitle: '#207  ·  10:12 ص',
+      value: '1,750 ل.س',
+      badge: 'جزئي',
+      badgeTone: Tone.caution,
+      to: '/purchases/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'توريد منظفات',
+      raised: true,
+      subtitle: '#206  ·  09:30 ص',
+      value: '3,200 ل.س',
+      badge: 'آجل',
+      badgeTone: Tone.critical,
+      to: '/purchases/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'توريد ألبان',
+      subtitle: '#205  ·  09:15 ص',
+      value: '850 ل.س',
+      badge: 'مدفوع',
+      badgeTone: Tone.positive,
+      to: '/purchases/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'توريد حلويات',
+      raised: true,
+      subtitle: '#204  ·  08:40 ص',
+      value: '1,250 ل.س',
+      badge: 'جزئي',
+      badgeTone: Tone.caution,
+      to: '/purchases/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'توريد خضار وفواكه',
+      subtitle: '#203  ·  08:10 ص',
+      value: '560 ل.س',
+      badge: 'مدفوع',
+      badgeTone: Tone.positive,
+      to: '/purchases/invoice',
+    ),
+    ActivityData(
+      icon: AppIcons.receipt,
+      title: 'توريد بضائع متنوعة',
+      raised: true,
+      subtitle: '#202  ·  07:55 ص',
+      value: '990 ل.س',
+      badge: 'آجل',
+      badgeTone: Tone.critical,
+      to: '/purchases/invoice',
+    ),
+  ],
+);

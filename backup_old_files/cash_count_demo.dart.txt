@@ -1,0 +1,14 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CashCountDemo {
+  static const rows = [RowData('الرصيد المتوقع', value: '10,000 ل.س')];
+  static const actualBalance = '9,950';
+  static const rows2 = [RowData('الرصيد المتوقع', value: '\$40')];
+  static const actualBalance2 = '40';
+  static const rows3 = [RowData('الرصيد المتوقع', value: '1,300 ل.س')];
+  static const walletBalance = '1,350';
+  static const rate = '152.50';
+}

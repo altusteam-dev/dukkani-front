@@ -1,0 +1,71 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/import_columns_demo.dart';
+
+/// ربط أعمدة Excel (90.100).
+class ImportColumnsScreen extends StatelessWidget {
+  const ImportColumnsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'ربط أعمدة Excel',
+    action: AppButton('معاينة البيانات', to: '/import/preview'),
+    children: [
+      InfoNote('اربط أعمدة الملف بالحقول المطلوبة.', minHeight: 60),
+      const Gap(12),
+      AppField.picker(
+        label: 'اسم المنتج *',
+        options: FieldOptions.columns,
+        value: ImportColumnsDemo.name,
+      ),
+      const Gap(12),
+      AppField.picker(
+        label: 'تكلفة الشراء *',
+        options: FieldOptions.columns,
+        value: ImportColumnsDemo.cost,
+      ),
+      const Gap(12),
+      AppField.picker(
+        label: 'سعر البيع *',
+        options: FieldOptions.columns,
+        value: ImportColumnsDemo.salePrice,
+      ),
+      const Gap(12),
+      AppField.picker(
+        label: 'وحدة القياس *',
+        options: FieldOptions.columns,
+        value: ImportColumnsDemo.unit,
+      ),
+      const Gap(12),
+      AppField.picker(
+        label: 'الباركود',
+        options: FieldOptions.columns,
+        value: ImportColumnsDemo.barcode,
+      ),
+      const Gap(12),
+      AppField.picker(
+        label: 'الكمية',
+        options: FieldOptions.columns,
+        value: ImportColumnsDemo.quantity,
+      ),
+      const Gap(12),
+      AppField.picker(
+        label: 'التصنيف',
+        options: FieldOptions.columns,
+        value: ImportColumnsDemo.category,
+      ),
+      const Gap(12),
+      AppField.picker(
+        label: 'الحد الأدنى',
+        options: FieldOptions.columns,
+        value: ImportColumnsDemo.minimum,
+      ),
+      const Gap(12),
+      InfoNote(
+        'تحفظ الباركودات كنص، بما فيها الأصفار في البداية.',
+        minHeight: 66,
+      ),
+    ],
+  );
+}

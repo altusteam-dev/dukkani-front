@@ -1,0 +1,25 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ProductExpiryDemo {
+  static const rows = [
+    RowData(
+      'حليب كامل الدسم',
+      subtitle: 'ينتهي 20 ديسمبر',
+      value: '8',
+      to: '/stock/batches',
+    ),
+    RowData('لبن زبادي', subtitle: 'ينتهي 14 ديسمبر', value: '5'),
+    RowData('عصير برتقال', subtitle: 'ينتهي 25 ديسمبر', value: '12'),
+  ];
+  static const expired = [
+    RowData(
+      'جبنة بيضاء',
+      subtitle: 'انتهى 9 ديسمبر',
+      value: '3',
+      tone: Tone.critical,
+    ),
+  ];
+}

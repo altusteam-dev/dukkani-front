@@ -1,0 +1,20 @@
+F 56:27707 "90.37 | واجهات بحاجة للتصنيف / فعّل الكاميرا من الإعدادات" 892,48 390x891 fill=#f7f6f2 clip
+ F 56:27708 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:27716 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:27718 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=n8li8f
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 26 RC N "مسح الباركود"
+ F 56:27722 "Illustration" 141,195 108x108 fill=#f7efe0 rad28
+  F ~ "Icon / camera" 27,27 54x54 ICON=7xeucj
+ T ~ 24,329 342x48 fill=#292c30 ts/Black 24 CC N "فعّل الكاميرا من الإعدادات"
+ T ~ 32,383 326x94 fill=#77766f ts/Regular 14 CC N "إذن الكاميرا معطل. يمكنك السماح به من إعدادات الهاتف."
+ F 56:27727 "Action area" 0,730 390x133 fill=#f7f6f2
+ F 56:27728 "Action / فتح إعدادات الهاتف" 24,743 342x52 fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "فتح إعدادات الهاتف"
+ F 56:27730 "Action / الإدخال اليدوي" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=46:6837] fill=#ffffff rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "الإدخال اليدوي"

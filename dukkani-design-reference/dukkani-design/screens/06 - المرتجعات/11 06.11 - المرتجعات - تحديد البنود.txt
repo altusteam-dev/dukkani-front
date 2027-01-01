@@ -1,0 +1,41 @@
+F 52:11061 "06.11 | المرتجعات / تحديد البنود" 1736,1894 390x891 fill=#f7f6f2 clip
+ F 52:11062 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 52:11070 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x44 fill=#292c30 ts/Black 26 RC N "تحديد المنتجات"
+ F 52:11075 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ T ~ 24,104 342x24 fill=#77766f ts/Regular 12 RC N "الخطوة 2 من 3"
+ F 52:11078 "Step 1" 256,136 110x4 fill=#fcd24f rad2
+ F 52:11079 "Step 2" 140,136 110x4 fill=#fcd24f rad2
+ F 52:11080 "Step 3" 24,136 110x4 fill=#e8e3d8 rad2
+ T ~ 24,148 342x40 fill=#292c30 ts/Medium 14 RC N "حدّد الكمية القابلة للإرجاع."
+ F 52:11082 "Item / فاتورة #207" 24,194 342x72 fill=#ffffff rad14
+  T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "فاتورة #207"
+  T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "توريد مشروبات"
+  T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "1750 ل.س"
+ T ~ 24,278 342x32 fill=#292c30 ts/Black 19 RC N "المنتجات"
+ F 52:11087 "Return all eligible items" 24,316 342x44 fill=#ffffff rad14
+  T ~ 8,0 326x44 fill=#292c30 ts/Medium 15 CC N "إرجاع كل الكمية المتاحة"
+ F 52:11089 "Selected item" 24,372 342x178 fill=#ffffff stroke=#fcd24f/1I rad16
+  T ~ 14,8 314x26 fill=#292c30 ts/Medium 17 RC N "عصير برتقال"
+  T ~ 14,35 314x26 fill=#77766f ts/Regular 13 RC N "قابل للإرجاع: 20 قطعة · 50 ل.س"
+  F 52:11092 "Increase" 12,70 44x44 fill=#fcecc0 rad13
+   F ~ "Icon / plus" 11,11 22x22 ICON=1vz49rx
+  T ~ 56,70 44x44 fill=#292c30 ts/Bold 18 CC N "2"
+  F 52:11097 "Decrease" 100,70 44x44 fill=#e8e3d8 rad13
+   F ~ "Icon / minus" 11,11 22x22 ICON=1uyvgu0
+  T ~ 150,70 178x44 fill=#292c30 ts/Medium 14 RC N "الكمية المرتجعة"
+  T ~ 12,122 316x42 fill=#77766f ts/Regular 12 RC N "تُخصم الكمية من المخزون عند الاعتماد."
+ F 52:11103 "Item / عصير تفاح" 24,562 342x72 fill=#ffffff rad14
+  T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "عصير تفاح"
+  T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "15 قطعة قابلة للإرجاع"
+  T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "50 ل.س"
+ T ~ 24,741 140x44 fill=#292c30 ts/Bold 25 LC N "100 ل.س"
+ T ~ 170,741 196x44 fill=#292c30 ts/Medium 14 RC N "قيمة المرتجع"
+ F 52:11109 "Primary action" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:11111] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "متابعة التسوية"

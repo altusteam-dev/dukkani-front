@@ -1,0 +1,30 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PurchasePickProductDemo {
+  static const items = [
+    RowData(
+      'عصير برتقال',
+      subtitle: 'المشروبات · آخر تكلفة شراء',
+      value: '50 ل.س',
+    ),
+    RowData(
+      'عصير تفاح',
+      subtitle: 'المشروبات · آخر تكلفة شراء',
+      value: '50 ل.س',
+    ),
+    RowData(
+      'مياه معدنية',
+      subtitle: 'المشروبات · آخر تكلفة شراء',
+      value: '6 ل.س',
+    ),
+    RowData(
+      'حليب كامل الدسم',
+      subtitle: 'الألبان · آخر تكلفة شراء',
+      value: '28 ل.س',
+    ),
+    RowData('أرز 1 كغ', subtitle: 'الأغذية · آخر تكلفة شراء', value: '48 ل.س'),
+  ];
+}

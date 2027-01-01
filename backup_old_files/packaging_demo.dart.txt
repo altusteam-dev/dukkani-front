@@ -1,0 +1,18 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PackagingDemo {
+  static const rows = [RowData('الوحدة الأساسية', value: 'قطعة')];
+  static const rows2 = [
+    RowData('قطعة', subtitle: 'معامل التحويل: 1', value: '35 ل.س'),
+    RowData(
+      'باكيت',
+      subtitle: '6 قطع',
+      value: '200 ل.س',
+      to: '/products/packaging/edit',
+    ),
+    RowData('كرتونة', subtitle: '24 قطعة', value: '760 ل.س'),
+  ];
+}

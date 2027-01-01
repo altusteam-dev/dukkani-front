@@ -1,0 +1,39 @@
+F 51:9387 "06.06 | المرتجعات / تسوية الفرق" 1736,971 390x891 fill=#f7f6f2 clip
+ F 51:9388 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 51:9396 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x44 fill=#292c30 ts/Black 26 RC N "استبدال منتج"
+ T ~ 24,108 342x28 fill=#77766f ts/Regular 12 RC N "الخطوة 3 من 3"
+ R ~ "Progress / 1" 256,144 110x5 fill=#fcd24f rad2
+ R ~ "Progress / 2" 140,144 110x5 fill=#fcd24f rad2
+ R ~ "Progress / 3" 24,144 110x5 fill=#fcd24f rad2
+ T ~ 24,162 342x32 fill=#292c30 ts/Medium 19 RC N "المنتج المرتجع"
+ F 51:9406 "Returned product summary" 24,201 342x78 fill=#ffffff rad15
+  T ~ 112,8 216x28 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+  T ~ 112,36 216x28 fill=#77766f ts/Regular 12 RC N "قطعة واحدة · سليم"
+  T ~ 14,12 94x52 fill=#292c30 ts/Bold 18 LC N "35 ل.س"
+ F 51:9410 "Exchange direction" 173,287 44x44 fill=#e8e3d8 rad13
+  F 51:9411 "Icon / exchange" 11,11 22x22 ICON=1te3bzw
+ T ~ 24,331 342x30 fill=#292c30 ts/Medium 19 RC N "المنتج البديل"
+ F 51:9416 "Replacement product" 24,361 342x78 fill=#ffffff rad15
+  T ~ 112,8 216x28 fill=#292c30 ts/Medium 15 RC N "حليب خالي الدسم"
+  T ~ 112,36 216x28 fill=#77766f ts/Regular 12 RC N "قطعة واحدة"
+  T ~ 14,12 94x52 fill=#292c30 ts/Bold 18 LC N "40 ل.س"
+ F 51:9420 "Choose replacement product" 24,451 342x44 fill=#e8e3d8 rad14
+  T ~ 8,0 326x44 fill=#292c30 ts/Medium 15 CC N "تغيير المنتج البديل"
+ F 51:9422 "Settlement difference" 24,511 342x108 fill=#fcd24f rad18
+  T ~ 16,10 310x30 fill=#292c30 ts/Regular 14 RC N "الفرق المستحق على الزبون"
+  T ~ 16,40 310x57 fill=#292c30 ts/Bold 32 RC N "5 ل.س"
+ T ~ 24,638 342x34 fill=#292c30 ts/Medium 17 RC N "طريقة التسوية"
+ F 51:9426 "Select settlement method" 24,680 342x48 fill=#ffffff rad14
+  F 51:9427 "Icon / down" 14,14 20x20 ICON=ytrdup
+  T ~ 46,0 282x48 fill=#292c30 ts/Medium 15 RC N "نقداً — ليرة سورية"
+ T ~ 24,735 342x42 fill=#77766f ts/Regular 12 RC N "تُحفظ العملية كمرتجع مرتبط ببيع جديد."
+ F 51:9432 "Confirm exchange" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:22480] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "تأكيد الاستبدال"
+ F 51:9434 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

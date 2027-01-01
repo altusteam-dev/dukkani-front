@@ -1,0 +1,34 @@
+F 64:33056 "90.83 | واجهات بحاجة للتصنيف / إلغاء المرتجع" 1314,3740 390x891 clip
+ F 64:33057 "Shared status bar" 24,7 342x34 HIDDEN
+ F 64:33065 "Back" 322,52 44x44 HIDDEN
+ T ~ 76,52 231x44 HIDDEN
+ F 64:33070 "Shared Android gesture area" 0,863 390x32 HIDDEN
+ F 64:33072 "Options" 24,52 44x44 HIDDEN
+ F 64:33076 "Summary / #87 · 11/12/2026" 24,116 342x140 HIDDEN
+ T ~ 24,270 342x32 HIDDEN
+ F 64:33083 "Item / حليب كامل الدسم" 24,310 342x72 HIDDEN
+ F 64:33087 "Item / أرز 1 كغ" 24,388 342x72 HIDDEN
+ T ~ 24,474 342x32 HIDDEN
+ F 64:33092 "Financial details" 24,512 342x176 HIDDEN
+ F 64:33104 "Secondary action" 24,740 342x46 HIDDEN
+ F 64:33106 "Primary action" 24,801 342x52 HIDDEN
+ F 64:33108 "Modal backdrop" 0,44 390x847 ACT[ON_CLICK>CLOSE] fill=#000000@35
+ F 64:33109 "Bottom sheet" 0,471 390x420 fill=#f7f6f2 rad24/24/0/0
+  F 64:33110 "Drag handle" 174,11 42x4 fill=#e8e3d8 rad2
+  F 64:33111 "Button / close" 24,28 44x44 ACT[ON_CLICK>CLOSE] fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 82,28 284x44 fill=#292c30 ts/Black 24 RC N "إلغاء المرتجع"
+  F 64:33116 "Scrollable content" 24,88 342x232 clip
+   F 64:33117 "Content" 0,0 342x232
+    F 64:33118 "Row / المرتجع" 0,0 342x54 fill=#ffffff rad14
+     T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المرتجع"
+     T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "#87"
+    F 64:33121 "Row / قيمة المرتجع" 0,64 342x54 fill=#ffffff rad14
+     T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "قيمة المرتجع"
+     T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "250 ل.س"
+    F 64:33124 "Notice" 0,128 342x66 fill=#f9e6e6 rad14
+     T ~ 14,8 314x50 fill=#9e2a2b ts/Regular 13 RC N "يعكس الإلغاء أثر الرد والمخزون والتسوية بعد التحقق من العمليات المرتبطة."
+ F 64:33126 "Action / تأكيد الإلغاء" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=27:1432] fill=#f9e6e6 rad14
+  T ~ 8,0 326x52 fill=#9e2a2b ts/Medium 15 CC N "تأكيد الإلغاء"
+ F 64:33128 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

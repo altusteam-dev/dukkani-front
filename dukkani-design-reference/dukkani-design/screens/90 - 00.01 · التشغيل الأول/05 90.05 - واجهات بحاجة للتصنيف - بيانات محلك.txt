@@ -1,0 +1,33 @@
+F 56:25993 "90.05 | واجهات بحاجة للتصنيف / بيانات محلك" 48,48 390x891 fill=#f7f6f2 clip
+ F 56:25994 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:26002 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:26004 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=n8li8f
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 26 RC N "بيانات محلك"
+ T ~ 24,106 342x28 fill=#77766f ts/Regular 12 RC N "الخطوة 1 من 2"
+ F 56:26009 "Step 1" 201,141 165x5 fill=#fcd24f rad2
+ F 56:26010 "Step 2" 24,141 165x5 fill=#e8e3d8 rad2
+ F 56:26011 "Scrollable form" 24,166 342x609 clip
+  F 56:26012 "Content" 0,0 342x609
+   T ~ 0,0 342x26 fill=#292c30 ts/Medium 14 RC N "اسم المحل *"
+   F 56:26014 "Input / اسم المحل *" 0,30 342x52 fill=#ffffff stroke=#e8e3d8/1I rad14
+    T ~ 14,0 314x52 fill=#292c30 ts/Regular 15 RC N "محل النمر"
+   T ~ 0,94 342x26 fill=#292c30 ts/Medium 14 RC N "اسم المالك — اختياري"
+   F 56:26017 "Input / اسم المالك — اختياري" 0,124 342x52 fill=#ffffff stroke=#e8e3d8/1I rad14
+    T ~ 14,0 314x52 fill=#292c30 ts/Regular 15 RC N "قصي خضرة"
+   T ~ 0,188 342x26 fill=#292c30 ts/Medium 14 RC N "رقم الهاتف — اختياري"
+   F 56:26020 "Input / رقم الهاتف — اختياري" 0,218 342x52 fill=#ffffff stroke=#e8e3d8/1I rad14
+    T ~ 14,0 314x52 fill=#292c30 ts/Regular 15 RC N "09XX XXX XXX"
+   T ~ 0,282 342x26 fill=#292c30 ts/Medium 14 RC N "العنوان — اختياري"
+   F 56:26023 "Input / العنوان — اختياري" 0,312 342x52 fill=#ffffff stroke=#e8e3d8/1I rad14
+    T ~ 14,0 314x52 fill=#292c30 ts/Regular 15 RC N "حمص"
+   F 56:26025 "Notice" 0,376 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "يمكن تعديل هذه البيانات لاحقاً."
+ F 56:26027 "Action area" 0,787 390x76 fill=#f7f6f2
+ F 56:26028 "Action / متابعة" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=56:26030] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "متابعة"

@@ -1,0 +1,15 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PersonalCategoriesDemo {
+  static const rows = [
+    RowData('المنزل'),
+    RowData('الطعام'),
+    RowData('المواصلات', to: '/expenses/categories/edit'),
+    RowData('الصحة'),
+    RowData('الملابس'),
+    RowData('التعليم'),
+  ];
+}

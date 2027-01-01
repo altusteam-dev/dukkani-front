@@ -1,0 +1,7 @@
+/// Sample content only. Replace with real data later.
+library;
+
+abstract final class PayDebtUsdDemo {
+  static const receivedUsd = '10';
+  static const rate = '152.50';
+}

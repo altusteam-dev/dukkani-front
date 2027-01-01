@@ -1,0 +1,27 @@
+F 53:14721 "08.15 | التقارير / تقرير المبيعات" 48,1894 390x891 fill=#f7f6f2 clip
+ F 53:14722 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:14730 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تقرير المبيعات"
+ F 53:14735 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:14736 "Content" 0,0 342x741
+   F 53:14739 "Report period" 0,0 342x44 ACT[ON_CLICK>NODE:NAVIGATE=53:14620] fill=#ffffff rad13
+    F ~ "Icon / calendar" 304,12 20x20 ICON=8rgkzf
+    F ~ "Icon / down" 12,12 20x20 ICON=ytrdup
+    T ~ 48,0 245x44 fill=#292c30 ts/Medium 14 RC N "يوم العمل الحالي"
+   F 53:14748 "Summary card" 0,56 342x126 fill=#fcd24f rad20
+    F 53:14749 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "صافي المبيعات"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "0 ل.س"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "لا توجد فواتير في الفترة"
+   F 53:14757 "Information note" 0,194 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "اختر فترة أخرى لعرض بيانات التقرير."
+   F 53:14759 "Action / تغيير الفترة" 0,270 342x48 ACT[ON_CLICK>NODE:NAVIGATE=53:14620] fill=#fcd24f rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "تغيير الفترة"
+ F 53:14737 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

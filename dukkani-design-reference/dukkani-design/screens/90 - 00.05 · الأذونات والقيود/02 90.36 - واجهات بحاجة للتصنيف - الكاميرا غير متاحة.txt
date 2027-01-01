@@ -1,0 +1,20 @@
+F 56:27682 "90.36 | واجهات بحاجة للتصنيف / الكاميرا غير متاحة" 1314,48 390x891 fill=#f7f6f2 clip
+ F 56:27683 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:27691 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:27693 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=n8li8f
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 26 RC N "مسح الباركود"
+ F 56:27697 "Illustration" 141,195 108x108 fill=#f7efe0 rad28
+  F 56:27698 "Icon / camera" 27,27 54x54 ICON=7xeucj
+ T ~ 24,329 342x48 fill=#292c30 ts/Black 24 CC N "الكاميرا غير متاحة"
+ T ~ 32,383 326x94 fill=#77766f ts/Regular 14 CC N "لم يتم منح الإذن. أعد الطلب أو تابع الإدخال اليدوي."
+ F 56:27702 "Action area" 0,730 390x133 fill=#f7f6f2
+ F 56:27703 "Action / إعادة طلب الإذن" 24,743 342x52 ACT[ON_CLICK>NODE:NAVIGATE=56:27657] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "إعادة طلب الإذن"
+ F 56:27705 "Action / إدخال الباركود يدوياً" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=46:6837] fill=#ffffff rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "إدخال الباركود يدوياً"

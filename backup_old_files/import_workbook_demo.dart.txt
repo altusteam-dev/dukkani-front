@@ -1,0 +1,11 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ImportWorkbookDemo {
+  static const rows = [RowData('الملف', value: 'products.xlsx')];
+  static const sheet = 'Products';
+  static const headerRow = '1';
+  static const rows2 = [RowData('عدد صفوف البيانات', value: '120')];
+}

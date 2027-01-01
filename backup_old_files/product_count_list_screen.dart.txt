@@ -1,0 +1,26 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/product_count_list_demo.dart';
+
+/// عد المنتجات (09.35).
+class ProductCountListScreen extends StatelessWidget {
+  const ProductCountListScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'عد المنتجات',
+    action: AppButton('مراجعة الجرد', to: '/inventory/products-review'),
+    children: [
+      SummaryCard(ProductCountListDemo.summary, icon: AppIcons.inventory),
+      const Gap(12),
+      SearchField('اسم المنتج أو الباركود'),
+      const Gap(12),
+      AppButton.card('مسح الباركود', to: '/sale/lookup'),
+      const Gap(12),
+      RowList(ProductCountListDemo.rows, height: 66),
+      const Gap(8),
+      AppButton.card('تعليق الجلسة', to: '/inventory/pending'),
+    ],
+  );
+}

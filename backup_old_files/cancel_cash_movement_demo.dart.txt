@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CancelCashMovementDemo {
+  static const summary = SummaryData(
+    'إيداع #C-015',
+    '1,000 ل.س',
+    'الحركة المحددة',
+  );
+}

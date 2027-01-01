@@ -1,0 +1,21 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CategoriesReportDemo {
+  static const chart = [
+    ChartBar('غذاء', 0.9),
+    ChartBar('شراب', 0.66),
+    ChartBar('ألبان', 0.54),
+    ChartBar('حلوى', 0.27),
+    ChartBar('أخرى', 0.18),
+  ];
+  static const rows = [
+    RowData('الأغذية', value: '3,000'),
+    RowData('المشروبات', value: '2,200'),
+    RowData('الألبان', value: '1,800'),
+    RowData('الحلويات', value: '900'),
+    RowData('أخرى', value: '600'),
+  ];
+}

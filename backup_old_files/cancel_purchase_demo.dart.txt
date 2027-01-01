@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CancelPurchaseDemo {
+  static const rows = [
+    RowData('الفاتورة', value: '#207'),
+    RowData('المبلغ المدفوع', value: '750 ل.س'),
+    RowData('المستحق', value: '1,000 ل.س'),
+  ];
+}

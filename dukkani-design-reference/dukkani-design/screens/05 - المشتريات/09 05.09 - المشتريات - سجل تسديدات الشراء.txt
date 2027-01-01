@@ -1,0 +1,33 @@
+F 54:21956 "05.09 | المشتريات / سجل تسديدات الشراء" 470,971 390x891 fill=#f7f6f2 clip
+ F 54:21957 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21965 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "سجل تسديدات الشراء"
+ F 54:21970 "Scrollable content" 24,116 342x670 clip
+  F 54:21971 "Content" 0,0 342x670
+   F 54:21972 "Row / الفاتورة" 0,0 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الفاتورة"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "#207"
+   F 54:21975 "Summary" 0,64 342x126 fill=#fcd24f rad20
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "المستحق الحالي"
+    T ~ 16,35 310x48 fill=#292c30 ts/Bold 30 RC N "1,000 ل.س"
+    T ~ 16,85 310x31 fill=#292c30 ts/Regular 12 RC N "الإجمالي: 1,750 ل.س"
+   F 54:21979 "Row / الدفعة الأولى" 0,202 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "الدفعة الأولى"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "11 ديسمبر · نقد"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "500 ل.س"
+   F 54:21983 "Row / تسديد لاحق" 0,284 342x72 ACT[ON_CLICK>NODE:NAVIGATE=54:21994] fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "تسديد لاحق"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "11 ديسمبر · شام كاش"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "250 ل.س"
+   F 54:21987 "Row / إجمالي المدفوع" 0,366 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "إجمالي المدفوع"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "750 ل.س"
+ F 54:21990 "Action / تسجيل تسديد" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:10762] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "تسجيل تسديد"
+ F 54:21992 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,2 @@
+C 59:29196 "Dukkani / List Row" 438,1590 342x68 fill=#ffffff rad14
+ T ~ 12,0 318x68 fill=#292c30 ts/Medium 15 RC N "اسم المنتج"

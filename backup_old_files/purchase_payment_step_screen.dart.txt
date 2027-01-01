@@ -1,0 +1,77 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/purchase_payment_step_demo.dart';
+
+/// الدفع (05.16).
+class PurchasePaymentStepScreen extends StatelessWidget {
+  const PurchasePaymentStepScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'اعتماد الشراء',
+    titleSize: 26,
+    gap: 4,
+    action: AppButton(
+      'اعتماد فاتورة الشراء',
+      to: '/purchases/done',
+      leaving: '/purchases',
+    ),
+    children: [
+      BodyText('الخطوة 2 من 2', size: 12, line: 24),
+      const Gap(8),
+      StepBar(count: 2, current: 2),
+      const Gap(8),
+      FieldLabel('راجع المبلغ وطريقة الدفع.', line: 40),
+      const Gap(12),
+      SummaryCard(PurchasePaymentStepDemo.summary, large: true),
+      const Gap(12),
+      SectionTitle('حالة الدفع'),
+      const Gap(10),
+      ChoiceGroup(
+        [Choice('كامل'), Choice('جزئي'), Choice('آجل')],
+        selected: 1,
+        columns: 3,
+        gap: 8,
+      ),
+      const Gap(16),
+      AppField(
+        bordered: true,
+        label: 'المبلغ المدفوع',
+        value: PurchasePaymentStepDemo.paid,
+        height: 48,
+        dense: true,
+        number: true,
+      ),
+      const Gap(11),
+      Halves(
+        AppField.picker(
+          bordered: true,
+          label: 'وسيلة الدفع',
+          options: FieldOptions.methods,
+          value: PurchasePaymentStepDemo.method,
+          height: 48,
+          dense: true,
+        ),
+        AppField.picker(
+          bordered: true,
+          label: 'عملة الدفع',
+          options: FieldOptions.currencies,
+          value: PurchasePaymentStepDemo.currency,
+          height: 48,
+          dense: true,
+        ),
+        gap: 12,
+      ),
+      const Gap(23),
+      DetailsCard(PurchasePaymentStepDemo.details),
+      const Gap(23),
+      InfoNote(
+        'تُضاف الكميات وتُحدّث تكلفة الشراء عند الاعتماد.',
+        tone: Tone.caution,
+        size: 12,
+        minHeight: 52,
+      ),
+    ],
+  );
+}

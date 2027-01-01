@@ -1,0 +1,17 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ProductCountDemo {
+  static const category = 'المشروبات';
+  static const product = 'مياه معدنية';
+  static const products = ['مياه معدنية', 'عصير برتقال', 'عصير تفاح'];
+
+  /// All products, a category, or one product.
+  static const scopes = [
+    SummaryData('عدد المنتجات ضمن النطاق', '126', 'جميع المنتجات'),
+    SummaryData('عدد المنتجات ضمن النطاق', '30', 'تصنيف المشروبات'),
+    SummaryData('عدد المنتجات ضمن النطاق', '1', 'منتج محدد'),
+  ];
+}

@@ -1,0 +1,33 @@
+F 53:15064 "09.54 | الإعدادات والمزيد / استعادة البيانات" 1314,971 390x891 ACT[AFTER_TIMEOUT>NODE:NAVIGATE=53:15106] fill=#f7f6f2 clip
+ F 53:15065 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15073 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "استعادة البيانات"
+ F 53:15078 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:15079 "Content" 0,0 342x741
+   F 53:15082 "Summary card" 0,0 342x126 fill=#fcd24f rad20
+    F 53:15083 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / backup" 10,10 22x22 ICON=13nsdkf
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "جاري استعادة النسخة"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "60%"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "يرجى عدم إغلاق التطبيق"
+   F 53:15092 "Progress track" 0,138 342x10 fill=#e8e3d8 rad5
+    R ~ "Progress" 0,0 205x10 fill=#fcd24f rad5
+   F 53:15094 "Row / التحقق من الملف" 0,168 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "التحقق من الملف"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "تم"
+   F 53:15097 "Row / نسخ البيانات الحالية" 0,228 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "نسخ البيانات الحالية"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "تم"
+   F 53:15100 "Row / استعادة قاعدة البيانات" 0,288 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "استعادة قاعدة البيانات"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "جارٍ"
+   F 53:15103 "Row / التحقق النهائي" 0,348 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "التحقق النهائي"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "بانتظار"
+ F 53:15080 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

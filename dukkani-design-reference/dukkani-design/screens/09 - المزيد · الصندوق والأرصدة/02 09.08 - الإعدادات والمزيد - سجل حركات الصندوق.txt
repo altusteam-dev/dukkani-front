@@ -1,0 +1,50 @@
+F 53:12101 "09.08 | الإعدادات والمزيد / سجل حركات الصندوق" 1314,48 390x891 fill=#f7f6f2 clip
+ F 53:12102 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:12110 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "سجل حركات الصندوق"
+ F 53:12115 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:12116 "Content" 0,0 342x741
+   F 53:12119 "Report period" 0,0 342x44 fill=#ffffff rad13
+    F ~ "Icon / calendar" 304,12 20x20 ICON=8rgkzf
+    F ~ "Icon / down" 12,12 20x20 ICON=ytrdup
+    T ~ 48,0 245x44 fill=#292c30 ts/Medium 14 RC N "يوم العمل الحالي"
+   F 53:12128 "Search field" 0,56 342x48 fill=#ffffff rad14
+    F ~ "Icon / search" 306,14 20x20 ICON=mdntx8
+    T ~ 14,0 280x48 fill=#77766f ts/Regular 13 RC N "ابحث عن حركة أو مرجع"
+   F 53:12134 "Option / الكل" 232,116 110x44 fill=#fcd24f rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "الكل"
+   F 53:12136 "Option / مقبوض" 116,116 110x44 fill=#ffffff rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "مقبوض"
+   F 53:12138 "Option / مدفوع" 0,116 110x44 fill=#ffffff rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "مدفوع"
+   F 53:12140 "Row / بيع مباشر" 0,172 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "بيع مباشر"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "#1042 · نقد ليرة"
+    T ~ 12,0 116x66 fill=#1f6b43 ts/Medium 16 LC N "+450"
+   F 53:12144 "Row / فاتورة شراء" 0,246 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "فاتورة شراء"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "#208 · نقد ليرة"
+    T ~ 12,0 116x66 fill=#9e2a2b ts/Medium 16 LC N "−2,400"
+   F 53:12148 "Row / إيداع فراطة" 0,320 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:12164] fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "إيداع فراطة"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "10:00 ص"
+    T ~ 12,0 116x66 fill=#1f6b43 ts/Medium 16 LC N "+1,000"
+   F 53:12152 "Row / تسديد دين" 0,394 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "تسديد دين"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "شام كاش"
+    T ~ 12,0 116x66 fill=#1f6b43 ts/Medium 16 LC N "+300"
+   F 53:12156 "Row / سحب شخصي" 0,468 342x66 fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "سحب شخصي"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "09:15 ص"
+    T ~ 12,0 116x66 fill=#9e2a2b ts/Medium 16 LC N "−200"
+   F 53:12160 "Row / تحويل عملة" 0,542 342x66 ACT[ON_CLICK>NODE:NAVIGATE=53:12366] fill=#ffffff rad14
+    T ~ 132,6 196x29 fill=#292c30 ts/Medium 15 RC N "تحويل عملة"
+    T ~ 132,34 196x23 fill=#77766f ts/Regular 11 RC N "مرجع TX-12"
+    T ~ 12,0 116x66 fill=#292c30 ts/Medium 16 LC N "$20"
+ F 53:12117 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

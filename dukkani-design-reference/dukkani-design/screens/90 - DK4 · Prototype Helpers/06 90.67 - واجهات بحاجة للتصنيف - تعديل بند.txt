@@ -1,0 +1,48 @@
+F 64:30839 "90.67 | واجهات بحاجة للتصنيف / تعديل بند" 1736,971 390x891 clip
+ F 64:30840 "Shared status bar" 24,7 342x34 HIDDEN
+ F 64:30848 "Manual sale header" 24,52 342x44 HIDDEN
+ F 64:30860 "Product search" 24,112 342x52 HIDDEN
+ F 64:30870 "Category filter" 24,180 342x36 HIDDEN
+ T ~ 190,228 176x34 HIDDEN
+ F 64:30880 "Show added products only" 24,230 112x32 HIDDEN
+ F 64:30882 "Scrollable product catalog" 24,270 342x456 HIDDEN
+ F 64:30950 "Fixed invoice summary" 0,736 390x155 HIDDEN
+ F 64:30960 "Shared Android gesture area" 0,863 390x32 HIDDEN
+ F 64:30962 "Modal backdrop" 0,44 390x847 ACT[ON_CLICK>CLOSE] fill=#000000@35
+ F 64:30963 "Bottom sheet" 0,201 390x690 fill=#f7f6f2 rad24/24/0/0
+  F 64:30964 "Drag handle" 174,11 42x4 fill=#e8e3d8 rad2
+  F 64:30965 "Button / close" 24,28 44x44 ACT[ON_CLICK>CLOSE] fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 82,28 284x44 fill=#292c30 ts/Black 24 RC N "تعديل بند"
+  F 64:30970 "Scrollable content" 24,88 342x502 clip scrollVERTICAL
+   F 64:30971 "Content" 0,0 342x572
+    F 64:30972 "Row / حليب كامل الدسم" 0,0 342x72 fill=#ffffff rad14
+     T ~ 38,6 290x28 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+     T ~ 38,33 290x32 fill=#77766f ts/Regular 11 RC N "35 ل.س / قطعة"
+     F ~ "Icon / left" 12,27 18x18 ICON=1v1buni
+    T ~ 0,82 342x25 fill=#292c30 ts/Medium 14 RC N "الكمية"
+    F 64:30979 "Input / الكمية" 0,112 342x50 fill=#ffffff rad13
+     T ~ 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "2"
+    T ~ 0,174 342x25 fill=#292c30 ts/Medium 14 RC N "الوحدة"
+    F 64:30982 "Input / الوحدة" 0,204 342x50 fill=#ffffff rad13
+     F ~ "Icon / down" 12,15 20x20 ICON=13bls95
+     T ~ 42,4 286x42 fill=#292c30 ts/Regular 15 RC N "قطعة"
+    T ~ 0,266 342x25 fill=#292c30 ts/Medium 14 RC N "سعر البيع لهذا البند"
+    F 64:30988 "Input / سعر البيع لهذا البند" 0,296 342x50 fill=#ffffff rad13
+     T ~ 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "35"
+    T ~ 0,358 342x28 fill=#292c30 ts/Medium 14 RC N "نوع الخصم"
+    F 64:30991 "Action / بدون" 233.3,392 108.7x44 fill=#fcd24f rad14
+     T ~ 8,0 92.7x44 fill=#292c30 ts/Medium 15 CC N "بدون"
+    F 64:30993 "Action / مبلغ" 116.7,392 108.7x44 fill=#ffffff rad14
+     T ~ 8,0 92.7x44 fill=#292c30 ts/Medium 15 CC N "مبلغ"
+    F 64:30995 "Action / نسبة" 0,392 108.7x44 fill=#ffffff rad14
+     T ~ 8,0 92.7x44 fill=#292c30 ts/Medium 15 CC N "نسبة"
+    F 64:30997 "Row / إجمالي البند" 0,448 342x54 fill=#ffffff rad14
+     T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "إجمالي البند"
+     T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "70 ل.س"
+    F 64:31000 "Action / حذف البند" 0,512 342x48 fill=#f9e6e6 rad14
+     T ~ 8,0 326x48 fill=#9e2a2b ts/Medium 15 CC N "حذف البند"
+ F 64:31002 "Action / حفظ التعديل" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:18351] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "حفظ التعديل"
+ F 64:31004 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

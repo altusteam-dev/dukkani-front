@@ -1,0 +1,37 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CashCountReviewDemo {
+  static const summary = SummaryData(
+    'حالة الجلسة',
+    'غير مطابق',
+    'رغم أن صافي الفرق الكلي يساوي صفراً',
+  );
+  static const rows = [
+    RowData(
+      'نقد الليرة',
+      subtitle: 'المتوقع 10,000 · الفعلي 9,950',
+      value: '−50',
+      tone: Tone.critical,
+    ),
+    RowData(
+      'نقد الدولار',
+      subtitle: 'المتوقع \$40 · الفعلي \$40',
+      value: '\$0',
+    ),
+    RowData(
+      'شام كاش',
+      subtitle: 'المتوقع 1,300 · الفعلي 1,350',
+      value: '+50',
+      tone: Tone.positive,
+    ),
+  ];
+  static const rows2 = [
+    RowData('إجمالي المتوقع', value: '17,400 ل.س'),
+    RowData('إجمالي الفعلي', value: '17,400 ل.س'),
+    RowData('صافي الفرق', value: '0 ل.س'),
+    RowData('سعر التقييم', value: '152.50'),
+  ];
+}

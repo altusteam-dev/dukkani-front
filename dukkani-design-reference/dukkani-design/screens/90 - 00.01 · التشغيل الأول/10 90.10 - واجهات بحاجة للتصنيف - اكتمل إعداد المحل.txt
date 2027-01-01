@@ -1,0 +1,25 @@
+F 56:26267 "90.10 | واجهات بحاجة للتصنيف / اكتمل إعداد المحل" 48,971 390x891 fill=#f7f6f2 clip
+ F 56:26268 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:26276 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:26278 "Illustration" 141,146 108x108 fill=#e3f2ea rad28
+  F 56:26279 "Icon / check" 27,27 54x54 ICON=1qkilxs
+ T ~ 24,278 342x48 fill=#292c30 ts/Black 24 CC N "محلك جاهز!"
+ T ~ 32,332 326x94 fill=#77766f ts/Regular 14 CC N "تم حفظ إعداداتك محلياً."
+ F 56:26283 "Scrollable form" 24,446 342x329 clip
+  F 56:26284 "Content" 0,0 342x329
+   F 56:26285 "Row / اسم المحل" 0,0 342x58 fill=#ffffff rad14
+    T ~ 136,0 192x58 fill=#292c30 ts/Medium 14 RC N "اسم المحل"
+    T ~ 12,0 116x58 fill=#292c30 ts/Medium 14 LC N "محل النمر"
+   F 56:26288 "Summary" 0,66 342x110 fill=#fcd24f rad18
+    T ~ 16,8 310x28 fill=#292c30 ts/Regular 14 RC N "حالة الإعداد"
+    T ~ 16,38 310x58 fill=#292c30 ts/Bold 30 RC N "جاهز للعمل"
+   F 56:26291 "Notice" 0,188 342x72 fill=#e8e3d8 rad14
+    T ~ 14,8 314x56 fill=#292c30 ts/Regular 13 RC N "يمكنك تعديل بيانات المحل وإعداداته في أي وقت من قسم المزيد."
+ F 56:26293 "Action area" 0,787 390x76 fill=#f7f6f2
+ F 56:26294 "Action / ابدأ باستخدام دكاني" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=40:4917] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "ابدأ باستخدام دكاني"

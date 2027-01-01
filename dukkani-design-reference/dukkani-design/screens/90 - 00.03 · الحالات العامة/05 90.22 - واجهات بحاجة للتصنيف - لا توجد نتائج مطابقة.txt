@@ -1,0 +1,18 @@
+F 56:26576 "90.22 | واجهات بحاجة للتصنيف / لا توجد نتائج مطابقة" 48,48 390x891 fill=#f7f6f2 clip
+ F 56:26577 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:26585 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:26587 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=n8li8f
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 26 RC N "نتائج التصفية"
+ F 56:26591 "Illustration" 141,195 108x108 fill=#fcecc0 rad28
+  F ~ "Icon / search" 27,27 54x54 ICON=1ocy2yy
+ T ~ 24,329 342x48 fill=#292c30 ts/Black 24 CC N "لا توجد نتائج مطابقة"
+ T ~ 32,383 326x94 fill=#77766f ts/Regular 14 CC N "غيّر الفترة أو الفلاتر المحددة."
+ F 56:26596 "Action area" 0,787 390x76 fill=#f7f6f2
+ F 56:26597 "Action / إعادة ضبط الفلاتر" 24,801 342x52 ACT[ON_CLICK>BACK] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "إعادة ضبط الفلاتر"

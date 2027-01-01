@@ -1,0 +1,20 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class StockReportDemo {
+  static const summary = SummaryData(
+    'قيمة المخزون التقديرية',
+    '125,000 ل.س',
+    'حسب آخر تكلفة شراء',
+  );
+  static const rows = [
+    RowData('الأصناف المسجلة', value: '480'),
+    RowData('الأصناف منخفضة المخزون', value: '7'),
+    RowData('الأصناف النافدة', value: '5'),
+    RowData('الأرصدة السالبة', value: '1', to: '/stock/negative'),
+    RowData('خسائر التالف', value: '200 ل.س'),
+    RowData('دفعات قريبة الانتهاء', value: '8'),
+  ];
+}

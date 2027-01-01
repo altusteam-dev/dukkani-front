@@ -1,0 +1,38 @@
+F 52:11013 "06.10 | المرتجعات / اختيار الفاتورة" 48,971 390x891 fill=#f7f6f2 clip
+ F 52:11014 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 52:11022 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x44 fill=#292c30 ts/Black 26 RC N "مرتجع جديد"
+ F 52:11027 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ T ~ 24,104 342x24 fill=#77766f ts/Regular 12 RC N "الخطوة 1 من 3"
+ F 52:11030 "Step 1" 256,136 110x4 fill=#fcd24f rad2
+ F 52:11031 "Step 2" 140,136 110x4 fill=#e8e3d8 rad2
+ F 52:11032 "Step 3" 24,136 110x4 fill=#e8e3d8 rad2
+ T ~ 24,148 342x40 fill=#292c30 ts/Medium 14 RC N "اختر فاتورة الشراء الأصلية."
+ F 52:11034 "Search" 24,198 342x48 fill=#ffffff stroke=#e8e3d8/1I rad14
+  F ~ "Icon / search" 306,14 20x20 ICON=2iz3wc
+  T ~ 56,0 240x48 fill=#77766f ts/Regular 13 RC N "رقم الفاتورة أو المنتج / الباركود"
+  F 52:10884 "Barcode" 6,5 42x38 fill=#fcecc0 rad11
+   F ~ "Icon / scan" 10,8 22x22 ICON=1d31g9p
+ T ~ 24,260 342x32 fill=#292c30 ts/Black 19 RC N "الفواتير المطابقة"
+ F 52:11045 "Scroll viewport" 24,300 342x440 clip scrollVERTICAL
+  F 52:11046 "Content" 0,0 342x440
+   F 52:11047 "Item / #208 · توريد أغذية" 0,0 342x72 fill=#ffffff rad14
+    T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "#208 · توريد أغذية"
+    T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "مدفوع · 10:45"
+    T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "2400 ل.س"
+   F 52:11051 "Item / #207 · توريد مشروبات" 0,80 342x72 ACT[ON_CLICK>NODE:NAVIGATE=52:11061] fill=#ffffff stroke=#fcd24f/1I rad14
+    T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "#207 · توريد مشروبات"
+    T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "جزئي · 10:12"
+    T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "1750 ل.س"
+   F 52:11055 "Item / #206 · توريد منظفات" 0,160 342x72 fill=#ffffff rad14
+    T ~ 110,7 218x27 fill=#292c30 ts/Medium 15 RC N "#206 · توريد منظفات"
+    T ~ 110,35 218x24 fill=#77766f ts/Regular 12 RC N "آجل · 09:30"
+    T ~ 12,8 96x56 fill=#292c30 ts/Bold 16 LC N "3200 ل.س"
+ F 52:11059 "Primary action" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:11061] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "متابعة"

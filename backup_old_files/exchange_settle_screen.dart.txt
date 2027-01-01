@@ -1,0 +1,86 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/exchange_demo.dart';
+import '../widgets/exchange_page.dart';
+
+/// تسوية فرق الاستبدال (06.06).
+class ExchangeSettleScreen extends StatelessWidget {
+  const ExchangeSettleScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => const ExchangePage(
+    step: 3,
+    action: AppButton('تأكيد الاستبدال', to: '/returns/done'),
+    children: [
+      Gap(2),
+      FieldLabel('المنتج المرتجع', size: 19, line: 32),
+      Gap(7),
+      _ExchangedProduct(ExchangeDemo.returned),
+      Gap(8),
+      Center(child: IconTile(AppIcons.exchange, size: 44, iconSize: 22)),
+      FieldLabel('المنتج البديل', size: 19, line: 30),
+      _ExchangedProduct(ExchangeDemo.replacement),
+      Gap(12),
+      AppButton.neutral(
+        'تغيير المنتج البديل',
+        height: 44,
+        to: '/returns/exchange/replacement',
+      ),
+      Gap(16),
+      _Difference(),
+      Gap(19),
+      FieldLabel('طريقة التسوية', size: 17, line: 34),
+      Gap(8),
+      AppField.picker(
+        value: ExchangeDemo.method,
+        height: 48,
+        to: '/returns/exchange/debt',
+      ),
+      Gap(7),
+      BodyText('تُحفظ العملية كمرتجع مرتبط ببيع جديد.', size: 12, line: 42),
+    ],
+  );
+}
+
+class _ExchangedProduct extends StatelessWidget {
+  const _ExchangedProduct(this.product);
+
+  final RowData product;
+
+  @override
+  Widget build(BuildContext context) => PickRow(
+    title: product.title,
+    subtitle: product.subtitle!,
+    value: product.value!,
+  );
+}
+
+class _Difference extends StatelessWidget {
+  const _Difference();
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = context.colors;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(16, 10, 16, 11),
+      decoration: BoxDecoration(
+        color: colors.summary,
+        borderRadius: BorderRadius.circular(18),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            'الفرق المستحق على الزبون',
+            style: AppText.regular(14, line: 30, color: colors.onSummary),
+          ),
+          Text(
+            ExchangeDemo.difference,
+            style: AppText.bold(32, line: 57, color: colors.summaryValue),
+          ),
+        ],
+      ),
+    );
+  }
+}

@@ -1,0 +1,18 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class DebtsReportDemo {
+  static const summary = SummaryData(
+    'إجمالي الدين المستحق',
+    '12,450 ل.س',
+    '24 مديناً',
+  );
+  static const rows = [
+    RowData('الديون الافتتاحية', value: '9,000'),
+    RowData('الديون الجديدة', value: '5,000'),
+    RowData('التسديدات', value: '1,400'),
+    RowData('الإعفاءات', value: '150'),
+  ];
+}

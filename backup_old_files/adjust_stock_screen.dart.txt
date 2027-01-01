@@ -1,0 +1,34 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/adjust_stock_demo.dart';
+
+/// تسوية المخزون (04.20).
+class AdjustStockScreen extends StatelessWidget {
+  const AdjustStockScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'تسوية المخزون',
+    action: AppButton('مراجعة التسوية', to: '/stock/adjust-review'),
+    children: [
+      RowList(AdjustStockDemo.rows, height: 72),
+      const Gap(10),
+      AppField(
+        label: 'الكمية الصحيحة',
+        value: AdjustStockDemo.correctQuantity,
+        number: true,
+      ),
+      const Gap(12),
+      RowList(AdjustStockDemo.rows2, height: 54),
+      const Gap(10),
+      AppField(
+        label: 'سبب التسوية *',
+        value: AdjustStockDemo.reason,
+        height: 82,
+      ),
+      const Gap(12),
+      InfoNote('تسوية الكمية ليست شراءً أو بيعاً.', minHeight: 60),
+    ],
+  );
+}

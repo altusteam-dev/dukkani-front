@@ -1,0 +1,8 @@
+/// Sample content only. Replace with real data later.
+library;
+
+abstract final class EditPackagingDemo {
+  static const name = 'باكيت';
+  static const factor = '6';
+  static const salePrice = '200';
+}

@@ -1,0 +1,13 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class EditSaleDemo {
+  static const rows = [RowData('الفاتورة الأصلية', value: '#1042')];
+  static const rows2 = [
+    RowData('حليب كامل الدسم', subtitle: '6 × 35', value: '210 ل.س'),
+    RowData('أرز 1 كغ', subtitle: '4 × 60', value: '240 ل.س'),
+  ];
+  static const correctedAmount = '390';
+}

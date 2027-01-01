@@ -1,0 +1,26 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class SalesReportDemo {
+  static const summary = SummaryData(
+    'صافي المبيعات',
+    '8,500 ل.س',
+    '18 فاتورة بيع',
+  );
+  static const chart = [
+    ChartBar('07', 0.72),
+    ChartBar('08', 0.855),
+    ChartBar('09', 0.54),
+    ChartBar('10', 0.81),
+    ChartBar('11', 0.9),
+  ];
+  static const rows = [
+    RowData('إجمالي المبيعات', value: '9,000'),
+    RowData('الخصومات', value: '200'),
+    RowData('مرتجعات البيع', value: '300'),
+    RowData('متوسط قيمة الفاتورة', value: '472.22'),
+    RowData('الإكراميات · دخل مستقل', value: '50'),
+  ];
+}

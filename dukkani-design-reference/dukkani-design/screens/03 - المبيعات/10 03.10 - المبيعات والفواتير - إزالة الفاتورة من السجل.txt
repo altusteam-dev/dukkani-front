@@ -1,0 +1,20 @@
+F 54:21710 "03.10 | المبيعات والفواتير / إزالة الفاتورة من السجل" 48,971 390x891 fill=#f7f6f2 clip
+ F 54:21711 "Shared status bar" 24,7 342x34 clip
+  I 54:21712 "Notch" 0,0 342x30
+  F 54:21713 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 54:21717 "Indicator" 265,8 6x6
+  I 54:21718 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21719 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:21720 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:21723 24,52 283x48 fill=#292c30 ts/Black 27 RC N "إزالة الفاتورة من السجل"
+ F 54:21724 "Scrollable content" 24,116 342x670 clip
+  F 54:21725 "Content" 0,0 342x670
+   F 54:21726 "Row / الفاتورة المحددة" 0,0 342x54 fill=#ffffff rad14
+    T 54:21727 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الفاتورة المحددة"
+    T 54:21728 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "#1042"
+   F 54:21729 "Notice" 0,64 342x66 fill=#f9e6e6 rad14
+    T 54:21730 14,8 314x50 fill=#9e2a2b ts/Regular 13 RC N "تزال من العرض المعتاد بعد معالجة روابطها، ويبقى أصلها وأثرها في سجل التدقيق."
+ F 54:21731 "Action / تأكيد الإزالة" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=26:928] fill=#f9e6e6 rad14
+  T 54:21732 8,0 326x52 fill=#9e2a2b ts/Medium 15 CC N "تأكيد الإزالة"
+ F 54:21733 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:21734 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

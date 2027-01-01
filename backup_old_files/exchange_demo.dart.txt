@@ -1,0 +1,30 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ExchangeDemo {
+  static const invoices = [
+    RowData('#1042 · بيع مباشر', subtitle: '10:45 ص', value: '450 ل.س'),
+    RowData('#1041 · أبو سامر الحلبي', subtitle: '10:12 ص', value: '1285 ل.س'),
+    RowData('#1040 · خالد المنجد', subtitle: '09:30 ص', value: '820 ل.س'),
+    RowData('#1039 · بيع مباشر', subtitle: '09:15 ص', value: '350 ل.س'),
+    RowData('#1038 · بيع مباشر', subtitle: '08:40 ص', value: '625 ل.س'),
+  ];
+
+  static const product = 'حليب كامل الدسم';
+  static const productPrice = '35 ل.س / قطعة';
+  static const returnable = 'الكمية القابلة للإرجاع: 2';
+  static const otherItems = [
+    RowData('سكر أبيض 1 كغ', subtitle: '3 قطع قابلة للإرجاع', value: '42 ل.س'),
+    RowData('أرز 1 كغ', subtitle: '4 قطع قابلة للإرجاع', value: '55 ل.س'),
+  ];
+  static const returnedValue = '35 ل.س';
+
+  static const returned = RowData(
+    product,
+    subtitle: 'قطعة واحدة · سليم',
+    value: '35 ل.س',
+  );
+  static const method = 'نقداً — ليرة سورية';
+}

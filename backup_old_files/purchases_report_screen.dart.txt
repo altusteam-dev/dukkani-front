@@ -1,0 +1,24 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/purchases_report_demo.dart';
+
+/// تقرير المشتريات (08.04).
+class PurchasesReportScreen extends StatelessWidget {
+  const PurchasesReportScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'تقرير المشتريات',
+    action: AppButton('تصدير التقرير', to: '/reports/export'),
+    children: [
+      PeriodField('يوم العمل الحالي', to: '/reports/period'),
+      const Gap(12),
+      SummaryCard(PurchasesReportDemo.summary, icon: AppIcons.settings),
+      const Gap(12),
+      SectionTitle('تفاصيل التقرير', line: 34, bold: true),
+      const Gap(6),
+      RowList(PurchasesReportDemo.rows),
+    ],
+  );
+}

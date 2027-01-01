@@ -1,0 +1,55 @@
+F 46:6921 "04.13 | المنتجات / تفاصيل المنتج" 1314,48 390x891 fill=#f7f6f2 clip
+ F 46:6922 "Status bar background" 0,0 390x44 fill=#f7f6f2
+  F 46:6923 "Shared status bar" 24,7 342x34 clip
+   I 102:7727 "Notch" 0,0 342x30
+   F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+   I 102:7732 "Indicator" 265,8 6x6
+   I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 46:6931 "Page header" 24,52 342x44
+  F 46:6932 "Back" 298,0 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+   F 46:6933 "Icon / back" 11,11 22x22 ICON=xyw01a
+  T 46:6936 0,0 283x44 fill=#292c30 ts/Black 27 RC N "تفاصيل المنتج"
+ F 46:6937 "Product identity" 24,116 342x100 fill=#ffffff rad18
+  F 46:6938 "Product image placeholder" 262,17 64x64 fill=#e8e3d8 rad15
+   F 46:6939 "Icon / box" 15,15 34x34 ICON=nd6rgh
+  T 46:6943 14,13 234x34 fill=#292c30 ts/Black 20 RC N "حليب كامل الدسم"
+  T 46:6944 14,47 234x23 fill=#77766f ts/Regular 13 RC N "الألبان · 1 لتر"
+  T 46:6945 14,70 234x21 fill=#77766f ts/Regular 12 RC N "6291041500213"
+ F 46:6946 "Current stock overview" 24,232 342x104 ACT[ON_CLICK>NODE:OVERLAY=64:31288] fill=#fcd24f rad18
+  F 46:6947 "Stock icon tile" 14,25 48x48 fill=#ffffff rad14
+   F 46:6948 "Icon / box" 11,11 26x26 ICON=1hk3zt1
+  T 46:6952 82,8 244x24 fill=#292c30 ts/Regular 14 RC N "الكمية المتوفرة"
+  T 46:6953 226,31 100x42 fill=#292c30 ts/Bold 32 RC N "24"
+  T 46:6954 172,37 100x32 fill=#292c30 ts/Regular 14 RC N "قطعة"
+  T 46:6955 82,75 244x22 fill=#292c30 ts/Regular 12 RC N "الحد الأدنى: 5 قطع"
+ F 46:6956 "Purchase cost" 24,352 165x84 fill=#ffffff rad16
+  T 46:6957 12,8 141x24 fill=#77766f ts/Regular 13 RC N "آخر تكلفة شراء"
+  T 46:6958 12,31 141x44 fill=#292c30 ts/Bold 25 RC N "28 ل.س"
+ F 46:6959 "Sale price" 201,352 165x84 ACT[ON_CLICK>NODE:NAVIGATE=54:20208] fill=#ffffff rad16
+  T 46:6960 12,8 141x24 fill=#77766f ts/Regular 13 RC N "سعر البيع"
+  T 46:6961 12,31 141x44 fill=#292c30 ts/Bold 25 RC N "35 ل.س"
+ F 46:6962 "Edit product" 24,448 165x48 ACT[ON_CLICK>NODE:NAVIGATE=54:19949] fill=#ffffff rad14
+  T 46:6963 30,0 105x48 fill=#292c30 ts/Bold 15 CC N "تعديل المنتج"
+  F 46:6964 "Icon / edit" 131,14 20x20 ICON=1yqnvw7
+ F 46:6967 "Replenish inventory" 201,448 165x48 ACT[ON_CLICK>NODE:NAVIGATE=54:20159] fill=#fcd24f rad14
+  T 46:6968 30,0 105x48 fill=#292c30 ts/Bold 15 CC N "تزويد المخزون"
+  F 46:6969 "Icon / plus" 131,14 20x20 ICON=1hquby5
+ T 46:6972 24,510 342x40 fill=#292c30 ts/Black 20 RC N "بيانات المنتج"
+ F 46:6973 "Product information card" 24,554 342x166 fill=#ffffff rad16
+  T 46:6974 188,5 138x50 fill=#77766f ts/Regular 13 RC N "وحدة القياس"
+  T 46:6975 16,5 164x50 fill=#292c30 ts/Bold 14 LC N "قطعة"
+  R 46:6976 "Divider" 16,56 310x1 fill=#e8e3d8
+  T 46:6977 188,57 138x50 fill=#77766f ts/Regular 13 RC N "الربح التقديري"
+  T 46:6978 16,57 164x50 fill=#292c30 ts/Bold 14 LC N "7 ل.س"
+  R 46:6979 "Divider" 16,108 310x1 fill=#e8e3d8
+  T 46:6980 188,109 138x50 fill=#77766f ts/Regular 13 RC N "الباركود"
+  T 46:6981 16,109 164x50 fill=#292c30 ts/Bold 14 LC N "6291041500213"
+ F 46:6982 "Open stock and price history" 24,736 342x48 ACT[ON_CLICK>NODE:NAVIGATE=54:20287] fill=#ffffff rad14
+  F 46:6983 "Icon / history" 306,13 22x22 ICON=1k11wzj
+  F 46:6987 "Icon / left" 12,14 20x20 ICON=3pgp9g
+  T 46:6990 46,0 250x48 fill=#292c30 ts/Bold 14 RC N "سجل الحركات والأسعار"
+ F 46:6991 "Scan another product" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=46:6771] fill=#e8e3d8 rad14
+  T 46:6992 30,0 282x52 fill=#292c30 ts/Bold 15 CC N "مسح منتج آخر"
+  F 46:6993 "Icon / scan" 308,16 20x20 ICON=1tyxnzx
+ F 46:6996 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 46:6997 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

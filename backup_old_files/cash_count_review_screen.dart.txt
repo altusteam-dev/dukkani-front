@@ -1,0 +1,39 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/cash_count_review_demo.dart';
+
+/// مراجعة الجرد المالي (09.31).
+class CashCountReviewScreen extends StatelessWidget {
+  const CashCountReviewScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'مراجعة الجرد المالي',
+    action: AppButton(
+      'اعتماد التسوية',
+      to: '/inventory/cash-done',
+      leaving: '/inventory/cash',
+    ),
+    children: [
+      SummaryCard(
+        CashCountReviewDemo.summary,
+        icon: AppIcons.inventory,
+        tone: Tone.critical,
+      ),
+      const Gap(12),
+      RowList(CashCountReviewDemo.rows, height: 66),
+      const Gap(8),
+      SectionTitle('الإجمالي بالمعادل', line: 34, bold: true),
+      const Gap(6),
+      RowList(CashCountReviewDemo.rows2),
+      const Gap(8),
+      AppField(label: 'ملاحظات', hint: 'أدخل القيمة', height: 86),
+      const Gap(12),
+      InfoNote(
+        'تسجل فروق كل رصيد مستقلة، ولا تعد أرباح بيع أو مرتجعات.',
+        minHeight: 64,
+      ),
+    ],
+  );
+}

@@ -1,0 +1,26 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../../invoices/invoices_page.dart';
+import '../demo/returns_demo.dart';
+
+/// المرتجعات (06.01).
+class ReturnsScreen extends StatelessWidget {
+  const ReturnsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => const InvoicesPage(
+    tab: 2,
+    data: demoReturns,
+    newLabel: 'مرتجع جديد',
+    newIcon: AppIcons.returns,
+    newTo: '/returns/new',
+    searchHint: 'رقم المرتجع، الفاتورة أو المنتج',
+    summaryIcon: AppIcons.returns,
+    filters: [
+      InvoiceFilter('اليوم', AppIcons.calendarLine, '/returns/filter-date'),
+      InvoiceFilter('كل الأنواع', AppIcons.filter, '/returns/filter-type'),
+      InvoiceFilter('استبدال', AppIcons.exchange, '/returns/exchange/invoice'),
+    ],
+  );
+}

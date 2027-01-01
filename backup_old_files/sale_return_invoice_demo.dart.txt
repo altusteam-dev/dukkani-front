@@ -1,0 +1,16 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class SaleReturnInvoiceDemo {
+  static const items = [
+    RowData('#1042 · بيع مباشر', subtitle: 'مدفوع · 10:45', value: '450 ل.س'),
+    RowData(
+      '#1041 · أبو سامر الحلبي',
+      subtitle: 'جزئي · 10:12',
+      value: '1285 ل.س',
+    ),
+    RowData('#1040 · خالد المنجد', subtitle: 'دين · 09:30', value: '820 ل.س'),
+  ];
+}

@@ -1,0 +1,82 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/add_purchase_item_demo.dart';
+
+/// إضافة بند (05.14).
+class AddPurchaseItemSheet extends StatelessWidget {
+  const AddPurchaseItemSheet({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppSheet(
+    minHeight: 524,
+    title: 'إضافة بند',
+    titleSize: 23,
+    gap: 10,
+    action: AppButton('حفظ البند · 1,000 ل.س', to: '/purchases/items'),
+    children: [
+      AppField.picker(
+        bordered: true,
+        label: 'المنتج',
+        to: '/purchases/pick-product',
+        picks: true,
+        // The product picked on the screen under this sheet.
+        value: switch (ModalRoute.of(context)?.settings.arguments) {
+          RowData(:final title) => title,
+          _ => AddPurchaseItemDemo.product,
+        },
+        height: 48,
+        dense: true,
+      ),
+      const Gap(11),
+      Halves(
+        AppField(
+          bordered: true,
+          label: 'الكمية',
+          value: AddPurchaseItemDemo.quantity,
+          height: 48,
+          dense: true,
+          number: true,
+        ),
+        AppField.picker(
+          bordered: true,
+          label: 'وحدة الشراء',
+          options: FieldOptions.units,
+          value: AddPurchaseItemDemo.unit,
+          height: 48,
+          dense: true,
+        ),
+        gap: 12,
+      ),
+      const Gap(11),
+      Halves(
+        AppField(
+          bordered: true,
+          label: 'تكلفة الوحدة',
+          value: AddPurchaseItemDemo.unitCost,
+          height: 48,
+          dense: true,
+        ),
+        AppField.picker(
+          bordered: true,
+          label: 'عملة التكلفة',
+          options: FieldOptions.currencies,
+          value: AddPurchaseItemDemo.currency,
+          height: 48,
+          dense: true,
+        ),
+        gap: 12,
+      ),
+      const Gap(11),
+      AppField.picker(
+        bordered: true,
+        label: 'الدفعة / الصلاحية (عند التتبع)',
+        options: FieldOptions.batches,
+        value: AddPurchaseItemDemo.batch,
+        height: 48,
+        dense: true,
+      ),
+      const Gap(3),
+    ],
+  );
+}

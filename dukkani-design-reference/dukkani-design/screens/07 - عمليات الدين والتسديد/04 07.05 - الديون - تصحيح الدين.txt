@@ -1,0 +1,30 @@
+F 54:22771 "07.05 | الديون / تصحيح الدين" 470,48 390x891 fill=#f7f6f2 clip
+ F 54:22772 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:22780 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تصحيح الدين"
+ F 54:22785 "Scrollable content" 24,116 342x670 clip
+  F 54:22786 "Content" 0,0 342x670
+   F 54:22787 "Row / الدين الأصلي" 0,0 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "الدين الأصلي"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "دين سابق"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "500 ل.س"
+   T ~ 0,82 342x25 fill=#292c30 ts/Medium 14 RC N "القيمة الصحيحة"
+   F 54:22792 "Input / القيمة الصحيحة" 0,112 342x50 fill=#ffffff rad13
+    T ~ 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "400"
+   T ~ 0,174 342x25 fill=#292c30 ts/Medium 14 RC N "ملاحظات"
+   F 54:22795 "Input / ملاحظات" 0,204 342x82 fill=#ffffff rad13
+    T ~ 14,4 314x74 fill=#77766f ts/Regular 15 RC N "أدخل القيمة"
+   F 54:22797 "Row / فرق الدين" 0,298 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "فرق الدين"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "−100 ل.س"
+   F 54:22800 "Notice" 0,362 342x66 fill=#e8e3d8 rad14
+    T ~ 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "يتم التصحيح من صفحة المدين دون اشتراط تعديل فاتورة البيع الأصلية."
+ F 54:22802 "Action / اعتماد التصحيح" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=29:1969] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد التصحيح"
+ F 54:22804 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

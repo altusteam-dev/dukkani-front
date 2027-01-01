@@ -1,0 +1,32 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/exchange_refund_demo.dart';
+
+/// رد فرق الاستبدال (06.16).
+class ExchangeRefundScreen extends StatelessWidget {
+  const ExchangeRefundScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'رد فرق الاستبدال',
+    action: FinishFlowButton(
+      'اعتماد الاستبدال',
+      to: '/returns/done',
+      leaving: '/returns',
+    ),
+    children: [
+      RowList(ExchangeRefundDemo.rows, height: 54, gap: 10),
+      const Gap(10),
+      SummaryCard(ExchangeRefundDemo.summary),
+      const Gap(12),
+      AppField.picker(
+        label: 'وسيلة الرد',
+        options: FieldOptions.methodsWithCurrency,
+        value: ExchangeRefundDemo.method,
+      ),
+      const Gap(12),
+      InfoNote('يحفظ الاستبدال كمرتجع مرتبط ببيع جديد.', minHeight: 60),
+    ],
+  );
+}

@@ -1,0 +1,26 @@
+F 54:20256 "04.27 | المنتجات / مراجعة تعديل السعر" 1736,1894 390x891 fill=#f7f6f2 clip
+ F 54:20257 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20265 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:20266 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:20269 24,52 283x48 fill=#292c30 ts/Black 27 RC N "مراجعة تعديل السعر"
+ F 54:20270 "Scrollable content" 24,116 342x670 clip
+  F 54:20271 "Content" 0,0 342x670
+   F 54:20272 "Row / السعر السابق" 0,0 342x54 fill=#ffffff rad14
+    T 54:20273 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "السعر السابق"
+    T 54:20274 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "35 ل.س"
+   F 54:20275 "Row / السعر الجديد" 0,64 342x54 fill=#ffffff rad14
+    T 54:20276 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "السعر الجديد"
+    T 54:20277 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "38 ل.س"
+   F 54:20278 "Row / الفرق" 0,128 342x54 fill=#ffffff rad14
+    T 54:20279 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الفرق"
+    T 54:20280 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "+3 ل.س"
+   F 54:20281 "Notice" 0,192 342x66 fill=#e8e3d8 rad14
+    T 54:20282 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "تتحدث المسودات وفق السعر الجديد، بينما تبقى الفواتير المعتمدة بقيمها الأصلية."
+ F 54:20283 "Action / اعتماد السعر" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=46:6921] fill=#fcd24f rad14
+  T 54:20284 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد السعر"
+ F 54:20285 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:20286 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

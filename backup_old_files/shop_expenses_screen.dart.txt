@@ -1,0 +1,31 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/shop_expenses_demo.dart';
+
+/// المصروفات (09.17).
+class ShopExpensesScreen extends StatelessWidget {
+  const ShopExpensesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'المصروفات',
+    action: AppButton('مصروف جديد', to: '/expenses/add'),
+    children: [
+      ChoiceGroup([
+        Choice('مصروفات المحل'),
+        Choice('شخصية', to: '/expenses/personal'),
+      ]),
+      const Gap(12),
+      PeriodField('يوم العمل الحالي', to: '/reports/period'),
+      const Gap(12),
+      SummaryCard(ShopExpensesDemo.summary, icon: AppIcons.settings),
+      const Gap(12),
+      SearchField('ابحث عن مصروف'),
+      const Gap(12),
+      AppButton.card('تصفية المصروفات', to: '/expenses/filter'),
+      const Gap(12),
+      RowList(ShopExpensesDemo.rows, height: 66),
+    ],
+  );
+}

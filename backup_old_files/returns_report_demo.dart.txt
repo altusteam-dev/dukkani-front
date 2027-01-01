@@ -1,0 +1,14 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ReturnsReportDemo {
+  static const summary = SummaryData('قيمة المرتجعات', '1,980 ل.س', '7 عمليات');
+  static const rows = [
+    RowData('مرتجعات البيع', value: '900'),
+    RowData('مرتجعات الشراء', value: '800'),
+    RowData('مرتجعات مستقلة', value: '160'),
+    RowData('قيمة المنتجات المستبدلة', value: '120'),
+  ];
+}

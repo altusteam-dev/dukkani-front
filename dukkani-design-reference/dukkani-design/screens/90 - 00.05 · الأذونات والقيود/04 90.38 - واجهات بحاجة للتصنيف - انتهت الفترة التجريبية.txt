@@ -1,0 +1,101 @@
+F 56:27732 "90.38 | واجهات بحاجة للتصنيف / انتهت الفترة التجريبية" 470,48 390x891 fill=#f7f6f2 clip
+ F 56:27733 "Home header" 24,52 342x54
+  T ~ 176,0 166x54 fill=#292c30 ts/Black 32 RC N "الرئيسية"
+  F 44:6149 "Date indicator" 0,11 115x30 fill=#ffffff rad10
+   T ~ 8,8 75x14 fill=#292c30 ts/Regular 11 LT WH "الأربعاء، 9 ديسمبر"
+   F 44:5989 "Calendar" 93.5,7.5 15x15 ICON=56la5a
+  F 44:6155 "Notifications" 124,11 30x30 fill=#ffffff rad10
+   V 44:5994 "Bell" 8.8,8 12.3x14 ICON=nggf5y
+   E ~ "Unread indicator" 22,2 7x7 fill=#ff0004
+ F 56:27744 "Primary sales card" 24,116 342x160 fill=#fcd24f rad20
+  T ~ 16,10 310x25 fill=#292c30 ts/Regular 14 RC N "مـرحـبًـا  ، قصي خضرة"
+  T ~ 16,34 310x39 fill=#292c30 ts/Bold 26 RC N "محل الـنمر"
+  F 44:6161 "Primary action / Scan barcode" 12,77 318x70 fill=#ffffff rad15
+   F 44:6000 "Barcode icon tile" 263,10 45x50 fill=#ffffff rad13
+    F 44:6001 "Barcode scanner" 7.5,10 30x30 ICON=uwyuqf
+   T ~ 45,8 206x29 fill=#292c30 ts/Bold 18 lh28 RC N "مسح الباركود"
+   T ~ 45,36 206x24 fill=#292c30 ts/Regular 12 lh19 RC N "ابدأ عملية بيع جديدة"
+   F 44:6005 "Open scanner" 10,26 18x18 ICON=102dlrh
+ F 56:27755 "Quick actions" 0,280 390x124 col gap0 pad12/24/0/24 MIN/MIN
+  F 56:27756 "Two-column action row" 24,12 342x112 row gap12 pad0/0/0/0 MIN/MIN szFF clip
+   F 56:27757 "USD exchange rate" 0,0 165x112 col gap0 pad10/14/10/14 SPACE_BETWEEN/MAX szFF fill=#ffffff rad18 clip
+    F 44:6172 "Rate heading row" 14,10 137x24 row gap0 pad0/0/0/0 SPACE_BETWEEN/CENTER szFH clip
+     F 44:6011 "Exchange arrows" 0,3.5 17x17 op70 ICON=1cubq9i
+     T ~ 57,0 80x24 szHH fill=#292c30 ts/Medium 13 lh24 RT WH "سعر الدولار الآن"
+    F 44:6176 "Rate value" 36,41.5 115x34 row gap4 pad0/0/0/0 MIN/BASELINE szHH clip
+     T ~ 0,10 27x22 szHH fill=#292c30 ts/Medium 12 lh22 RT WH "ل.س"
+     T ~ 31,0 84x34 szHH fill=#292c30 ts/Bold 25 lh34 RT WH "152.50"
+    F 44:6179 "Rate update" 60,83 91x19 row gap5 pad0/0/0/0 MIN/CENTER szHH clip
+     T ~ 0,0 81x19 szHH fill=#292c30 ts/Regular 11 lh19 RT WH "آخر تحديث  10:40"
+     E ~ "Rate update dot" 86,7 5x5 szFF fill=#d9b65d
+   F 56:27768 "Manual invoice action" 177,0 165x112 col gap0 pad10/14/10/14 SPACE_BETWEEN/MAX szFF fill=#ffffff rad18 clip
+    F 44:6183 "Manual action symbols" 14,10 137x34 row gap0 pad0/0/0/0 SPACE_BETWEEN/CENTER szFH clip
+     F 44:6022 "Open manual invoice" 0,8 18x18 op66 ICON=1iqrq69
+     F 44:6024 "Receipt-plus tile" 103,0 34x34 row gap0 pad0/0/0/0 CENTER/CENTER szFF fill=#fcd24f rad10 clip
+      F 44:6025 "Receipt plus" 6.5,6.5 21x21 ICON=4v3dws
+    F 44:6189 "Manual action copy" 63,57 88x45 col gap0 pad0/0/0/0 MIN/MAX szHH clip
+     T ~ 9,0 79x26 szHH fill=#292c30 ts/Bold 16 lh26 RT WH "فاتورة يدوية"
+     T ~ 0,26 88x19 szHH fill=#292c30 ts/Regular 11 lh19 RT WH "إدخال الأصناف يدويًا"
+ F 56:27778 "Recent invoices header" 24,424 342x48 clip
+  F 44:6193 "View all invoices" 0,0 92x48 row gap5 pad0/0/0/0 MIN/CENTER clip
+   F 44:6032 "Left chevron" 0,16.5 15x15 op73 ICON=1ykdck7
+   T ~ 20,12 54x24 szHH fill=#292c30 ts/Medium 13 lh24 RT WH "عرض الكل"
+  T ~ 160,4 182x40 fill=#292c30 ts/Black 24 lh40 RC N "آخر الفواتير"
+ F 56:27784 "Invoice search" 24,480 342x48 fill=#ffffff rad15
+  F ~ "Icon / search" 307,14 20x20 ICON=b1dwgx
+  T ~ 14,0 283x48 fill=#858580 ts/Regular 13 RC N "ابحث عن فاتورة"
+ F 56:27789 "Latest invoices / 3 items" 24,540 342x216
+  F 44:6204 "Invoice #1042" 0,0 342x72
+   F 44:6043 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+    F ~ "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+   T ~ 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "بيع مباشر"
+   T ~ 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1042  ·  10:45 ص"
+   T ~ 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "450 ل.س"
+   F 44:6050 "Payment status" 0,39 61x22 fill=#e5efe5 rad7
+    T ~ 0,0 61x22 fill=#39734d ts/Medium 11 CC N "مدفوع"
+   R ~ "Divider" 0,71 342x1 fill=#eae8e2
+  F 44:6215 "Invoice #1041" 0,72 342x72
+   F 44:6054 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+    F ~ "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+   T ~ 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "أبو سامر الحلبي"
+   T ~ 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1041  ·  10:12 ص"
+   T ~ 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "1,285 ل.س"
+   F 44:6061 "Payment status" 0,39 44x22 fill=#fbf1cf rad7
+    T ~ 0,0 44x22 fill=#93701c ts/Medium 11 CC N "جزئي"
+   R ~ "Divider" 0,71 342x1 fill=#eae8e2
+  F 44:6226 "Invoice #1040" 0,144 342x72
+   F 44:6065 "Receipt icon tile" 300,14 42x42 fill=#e8e3d8 rad13
+    F ~ "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+   T ~ 113,9 175x27 fill=#292c30 ts/Medium 16 RC N "خالد المنجد"
+   T ~ 113,36 175x22 fill=#858580 ts/Regular 11 RC N "#1040  ·  09:30 ص"
+   T ~ 0,8 111x28 fill=#292c30 ts/Bold 15 LC N "820 ل.س"
+   F 44:6072 "Payment status" 0,39 44x22 fill=#f8e7e5 rad7
+    T ~ 0,0 44x22 fill=#a94d49 ts/Medium 11 CC N "دين"
+   R ~ "Divider" 0,71 342x1 fill=#eae8e2
+ F 56:27823 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 56:27831 "Bottom navigation area" 0,801 390x64 col gap0 pad0/0/0/0 MIN/CENTER
+  F 56:27832 "Floating bottom navigation" 24,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER szFF fill=#ffffff stroke=#ffffff/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+   F ~ "المزيد" 9,4 62x48 ICON=k5rggu
+   F ~ "الديون" 75,4 62x48 ICON=aoiatg
+   F ~ "الفواتير" 141,4 62x48 ICON=193ddr5
+   F ~ "المنتجات" 207,4 62x48 ICON=1bv8h03
+   F ~ "الرئيسية · Active" 273,4 62x48 ICON=12sdefe
+ F 56:27858 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2
+ F 56:27860 "Backdrop" 0,0 390x891 fill=#000000@40
+ F 56:27861 "Bottom sheet" 0,493 390x398 fill=#f7f6f2 rad24/24/0/0
+  F 56:27862 "Handle" 174,10 42x4 fill=#e8e3d8 rad2
+  F 56:27863 "Icon" 167,31 56x56 fill=#fcecc0 rad16
+   F 56:27864 "Icon / lock" 14,14 28x28 ICON=t3rkzx
+  T ~ 24,101 342x49 fill=#292c30 ts/Black 23 CC N "انتهت الفترة التجريبية"
+  T ~ 32,151 326x98 fill=#77766f ts/Regular 14 CC N "يمكن قراءة البيانات والتقارير والتصدير والنسخ الاحتياطي. فعّل الترخيص لإجراء العمليات الجديدة."
+  F 56:27868 "Action / تفعيل دكاني" 24,258 342x50 ACT[ON_CLICK>NODE:NAVIGATE=53:15682] fill=#fcd24f rad14
+   T ~ 8,0 326x50 fill=#292c30 ts/Medium 15 CC N "تفعيل دكاني"
+  F 56:27870 "Action / متابعة القراءة" 24,318 342x50 ACT[ON_CLICK>NODE:NAVIGATE=40:4917] fill=#ffffff rad14
+   T ~ 8,0 326x50 fill=#292c30 ts/Medium 15 CC N "متابعة القراءة"
+ F 56:27872 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

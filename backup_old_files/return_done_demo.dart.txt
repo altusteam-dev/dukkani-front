@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ReturnDoneDemo {
+  static const rows = [
+    RowData('قيمة الرد', value: '35 ل.س'),
+    RowData('الكمية المرتجعة', value: '1 قطعة'),
+    RowData('وسيلة الرد', value: 'نقداً'),
+  ];
+}

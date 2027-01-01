@@ -1,0 +1,44 @@
+F 51:8814 "05.04 | المشتريات / المستحقات" 470,48 390x891 fill=#f7f6f2 clip
+ F 51:8815 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 51:8823 "Back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 51:8824 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x44 fill=#292c30 ts/Black 26 RC N "المستحقات"
+ F 51:8828 "Outstanding summary" 24,116 342x112 fill=#fcd24f rad18
+  T ~ 16,8 310x30 fill=#292c30 ts/Regular 14 RC N "إجمالي المبالغ المستحقة"
+  T ~ 16,35 310x48 fill=#292c30 ts/Bold 32 RC N "4700 ل.س"
+  T ~ 16,82 310x22 fill=#292c30 ts/Regular 12 RC N "3 فواتير شراء"
+ F 51:8832 "Scrollable list" 24,248 342x605 clip scrollVERTICAL
+  F 51:8833 "List content" 0,0 342x605
+   F 51:8834 "Outstanding invoice #207" 0,0 342x155 fill=#ffffff rad16
+    T ~ 14,5 314x28 fill=#292c30 ts/Medium 16 RC N "توريد مشروبات"
+    T ~ 14,32 314x20 ACT[ON_CLICK>NODE:NAVIGATE=52:9803] fill=#77766f ts/Regular 12 RC N "فاتورة #207"
+    T ~ 130,58 198x24 fill=#292c30 ts/Regular 12 RC N "إجمالي الفاتورة: 1750"
+    T ~ 130,81 198x24 fill=#292c30 ts/Regular 12 RC N "المدفوع: 750"
+    T ~ 14,53 105x18 fill=#77766f ts/Regular 11 LC N "المتبقي"
+    T ~ 14,69 112x36 fill=#9e2a2b ts/Bold 23 LC N "1000"
+    F 51:8841 "Pay invoice balance" 14,111 314x34 ACT[ON_CLICK>NODE:NAVIGATE=52:10762] fill=#fcecc0 rad14
+     T ~ 8,0 298x34 fill=#292c30 ts/Medium 15 CC N "تسديد المستحق"
+   F 51:8843 "Outstanding invoice #206" 0,169 342x155 fill=#ffffff rad16
+    T ~ 14,5 314x28 fill=#292c30 ts/Medium 16 RC N "توريد منظفات"
+    T ~ 14,32 314x20 fill=#77766f ts/Regular 12 RC N "فاتورة #206"
+    T ~ 130,58 198x24 fill=#292c30 ts/Regular 12 RC N "إجمالي الفاتورة: 3200"
+    T ~ 130,81 198x24 fill=#292c30 ts/Regular 12 RC N "المدفوع: 0"
+    T ~ 14,53 105x18 fill=#77766f ts/Regular 11 LC N "المتبقي"
+    T ~ 14,69 112x36 fill=#9e2a2b ts/Bold 23 LC N "3200"
+    F 51:8850 "Pay invoice balance" 14,111 314x34 fill=#fcecc0 rad14
+     T ~ 8,0 298x34 fill=#292c30 ts/Medium 15 CC N "تسديد المستحق"
+   F 51:8852 "Outstanding invoice #204" 0,338 342x155 fill=#ffffff rad16
+    T ~ 14,5 314x28 fill=#292c30 ts/Medium 16 RC N "توريد حلويات"
+    T ~ 14,32 314x20 fill=#77766f ts/Regular 12 RC N "فاتورة #204"
+    T ~ 130,58 198x24 fill=#292c30 ts/Regular 12 RC N "إجمالي الفاتورة: 1250"
+    T ~ 130,81 198x24 fill=#292c30 ts/Regular 12 RC N "المدفوع: 750"
+    T ~ 14,53 105x18 fill=#77766f ts/Regular 11 LC N "المتبقي"
+    T ~ 14,69 112x36 fill=#9e2a2b ts/Bold 23 LC N "500"
+    F 51:8859 "Pay invoice balance" 14,111 314x34 fill=#fcecc0 rad14
+     T ~ 8,0 298x34 fill=#292c30 ts/Medium 15 CC N "تسديد المستحق"
+ F 51:8861 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

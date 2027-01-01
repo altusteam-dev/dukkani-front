@@ -1,0 +1,29 @@
+F 53:15961 "10.18 | النظام والترخيص / الدعم والمساعدة" 892,2817 390x891 fill=#f7f6f2 clip
+ F 53:15962 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15970 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "الدعم والمساعدة"
+ F 53:15975 "Scrollable page content" 24,116 342x741 clip scrollVERTICAL
+  F 53:15976 "Content" 0,0 342x741
+   F 53:15979 "Row / التفعيل والترخيص" 0,0 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "التفعيل والترخيص"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:15984 "Row / النسخ الاحتياطي والاستعادة" 0,60 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "النسخ الاحتياطي والاستعادة"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:15989 "Row / تحديث التطبيق" 0,120 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "تحديث التطبيق"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:15994 "Row / المشكلات الفنية" 0,180 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "المشكلات الفنية"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:15999 "Information note" 0,240 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "عند الإبلاغ عن مشكلة، أرفق إصدار التطبيق ووصف المشكلة. لا تشارك بيانات المحل المالية دون حاجة."
+   F 53:16001 "Action / التواصل مع فريق الدعم" 0,338 342x48 fill=#ffffff rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "التواصل مع فريق الدعم"
+ F 53:15977 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

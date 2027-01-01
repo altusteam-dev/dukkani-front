@@ -1,0 +1,40 @@
+F 54:20598 "90.90 | واجهات بحاجة للتصنيف / وحدة القياس" 1314,48 390x891 fill=#f7f6f2 clip
+ F 54:20599 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20607 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "وحدة القياس"
+ F 54:20612 "Scrollable content" 24,116 342x670 clip
+  F 54:20613 "Content" 0,0 342x670
+   T ~ 0,0 342x28 fill=#292c30 ts/Medium 14 RC N "نوع المنتج"
+   F 54:20615 "Action / عددي" 233.3,34 108.7x44 fill=#fcd24f rad14
+    T ~ 8,0 92.7x44 fill=#292c30 ts/Medium 15 CC N "عددي"
+   F 54:20617 "Action / وزن" 116.7,34 108.7x44 fill=#ffffff rad14
+    T ~ 8,0 92.7x44 fill=#292c30 ts/Medium 15 CC N "وزن"
+   F 54:20619 "Action / حجم" 0,34 108.7x44 fill=#ffffff rad14
+    T ~ 8,0 92.7x44 fill=#292c30 ts/Medium 15 CC N "حجم"
+   F 54:20621 "Row / قطعة" 0,90 342x72 fill=#ffffff rad14
+    T ~ 38,6 290x28 fill=#292c30 ts/Medium 15 RC N "قطعة"
+    T ~ 38,33 290x32 fill=#77766f ts/Regular 11 RC N "وحدة أساسية"
+    F ~ "Icon / left" 12,27 18x18 ICON=1v1buni
+   F 54:20627 "Row / غرام" 0,172 342x72 fill=#ffffff rad14
+    T ~ 38,6 290x28 fill=#292c30 ts/Medium 15 RC N "غرام"
+    T ~ 38,33 290x32 fill=#77766f ts/Regular 11 RC N "للوزن"
+    F ~ "Icon / left" 12,27 18x18 ICON=1v1buni
+   F 54:20633 "Row / ملليلتر" 0,254 342x72 fill=#ffffff rad14
+    T ~ 38,6 290x28 fill=#292c30 ts/Medium 15 RC N "ملليلتر"
+    T ~ 38,33 290x32 fill=#77766f ts/Regular 11 RC N "للحجم"
+    F ~ "Icon / left" 12,27 18x18 ICON=1v1buni
+   F 54:20639 "Row / سنتيمتر" 0,336 342x72 fill=#ffffff rad14
+    T ~ 38,6 290x28 fill=#292c30 ts/Medium 15 RC N "سنتيمتر"
+    T ~ 38,33 290x32 fill=#77766f ts/Regular 11 RC N "للطول"
+    F ~ "Icon / left" 12,27 18x18 ICON=1v1buni
+   F 54:20645 "Notice" 0,418 342x66 fill=#e8e3d8 rad14
+    T ~ 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "تخزن الكميات وفق الوحدة الأساسية، وتعرض بوحدات ملائمة للبيع."
+ F 54:20647 "Action / اعتماد الوحدة" 24,801 342x52 ACT[ON_CLICK>BACK] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد الوحدة"
+ F 54:20649 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,48 @@
+import '../../../core/format.dart';
+import '../../../core/widgets/kit.dart';
+import '../demo/purchase_pick_product_demo.dart';
+
+/// One product of a purchase.
+class PurchaseLine {
+  const PurchaseLine(this.product, {this.quantity = 1, required this.cost});
+
+  final String product;
+  final int quantity;
+
+  /// Cost of one unit.
+  final int cost;
+
+  int get total => quantity * cost;
+
+  /// What the product cost last time.
+  int get lastCost {
+    for (final item in PurchasePickProductDemo.items) {
+      if (item.title == product) return amountIn(item.value!);
+    }
+    return cost;
+  }
+
+  RowData get row =>
+      RowData(product, subtitle: '$quantity قطعة × $cost', value: '$total ل.س');
+}
+
+/// What a finished purchase came to.
+class PurchaseResult {
+  const PurchaseResult({
+    required this.total,
+    required this.quantity,
+    required this.paid,
+  });
+
+  final int total;
+  final int quantity;
+  final int paid;
+}
+
+/// A product whose cost changed in a purchase, and the [result] of it.
+class PurchaseCostChange {
+  const PurchaseCostChange(this.line, this.result);
+
+  final PurchaseLine line;
+  final PurchaseResult result;
+}

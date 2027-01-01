@@ -1,0 +1,42 @@
+F 53:13118 "09.30 | الإعدادات والمزيد / جرد الصندوق" 1314,48 390x891 fill=#f7f6f2 clip
+ F 53:13119 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13127 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "جرد الصندوق"
+ F 53:13132 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:13133 "Content" 0,0 342x744
+   F 53:13139 "Information note" 0,0 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "أدخل الأرصدة الفعلية لكل عملة ووسيلة بصورة مستقلة."
+   T ~ 0,76 342x34 fill=#292c30 ts/Bold 19 RC N "نقد الليرة"
+   F 53:13142 "Row / الرصيد المتوقع" 0,116 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الرصيد المتوقع"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "10,000 ل.س"
+   T ~ 0,176 342x25 fill=#292c30 ts/Medium 14 RC N "الرصيد الفعلي"
+   F 53:13146 "Input / الرصيد الفعلي" 0,206 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "9,950"
+   T ~ 0,268 342x34 fill=#292c30 ts/Bold 19 RC N "نقد الدولار"
+   F 53:13149 "Row / الرصيد المتوقع" 0,308 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الرصيد المتوقع"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "$40"
+   T ~ 0,368 342x25 fill=#292c30 ts/Medium 14 RC N "الرصيد الفعلي"
+   F 53:13153 "Input / الرصيد الفعلي" 0,398 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "40"
+   T ~ 0,460 342x34 fill=#292c30 ts/Bold 19 RC N "شام كاش"
+   F 53:13156 "Row / الرصيد المتوقع" 0,500 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الرصيد المتوقع"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "1,300 ل.س"
+   T ~ 0,560 342x25 fill=#292c30 ts/Medium 14 RC N "رصيد المحفظة الفعلي"
+   F 53:13160 "Input / رصيد المحفظة الفعلي" 0,590 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "1,350"
+   T ~ 0,652 342x25 fill=#292c30 ts/Medium 14 RC N "سعر التقييم"
+   F 53:13163 "Input / سعر التقييم" 0,682 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "152.50"
+ F 53:13134 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13135 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:13165] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "مراجعة الفروق"
+ F 53:13137 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

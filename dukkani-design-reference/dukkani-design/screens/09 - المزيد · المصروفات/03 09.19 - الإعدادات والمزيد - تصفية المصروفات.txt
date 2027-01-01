@@ -1,0 +1,44 @@
+F 53:12855 "09.19 | الإعدادات والمزيد / تصفية المصروفات" 892,48 390x891 fill=#f7f6f2 clip
+ F 53:12856 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:12864 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تصفية المصروفات"
+ F 53:12869 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:12870 "Content" 0,0 342x670
+   T ~ 0,0 342x25 fill=#292c30 ts/Medium 14 RC N "من تاريخ"
+   F 53:12877 "Input / من تاريخ" 0,30 342x50 fill=#ffffff rad13
+    F 53:14669 "Icon / calendar" 14,15 20x20 ICON=84a3ej
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "01/12/2026"
+   T ~ 0,92 342x25 fill=#292c30 ts/Medium 14 RC N "إلى تاريخ"
+   F 53:12884 "Input / إلى تاريخ" 0,122 342x50 fill=#ffffff rad13
+    F ~ "Icon / calendar" 14,15 20x20 ICON=84a3ej
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "11/12/2026"
+   T ~ 0,184 342x28 fill=#292c30 ts/Medium 14 RC N "النوع"
+   F 53:12891 "Option / الكل" 232,218 110x44 fill=#fcd24f rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "الكل"
+   F 53:12893 "Option / محل" 116,218 110x44 fill=#ffffff rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "محل"
+   F 53:12895 "Option / شخصي" 0,218 110x44 fill=#ffffff rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "شخصي"
+   T ~ 0,274 342x25 fill=#292c30 ts/Medium 14 RC N "التصنيف"
+   F 53:12898 "Input / التصنيف" 0,304 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 14,15 20x20 ICON=13bls95
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "كل التصنيفات"
+   T ~ 0,366 342x28 fill=#292c30 ts/Medium 14 RC N "الوسيلة"
+   F 53:12904 "Option / الكل" 232,400 110x44 fill=#fcd24f rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "الكل"
+   F 53:12906 "Option / نقد" 116,400 110x44 fill=#ffffff rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "نقد"
+   F 53:12908 "Option / شام كاش" 0,400 110x44 fill=#ffffff rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "شام كاش"
+   F 53:12910 "Action / إعادة ضبط الفلاتر" 0,456 342x48 fill=#ffffff rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "إعادة ضبط الفلاتر"
+ F 53:12871 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:12872 "Primary action" 24,13 342x52 ACT[ON_CLICK>BACK] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "عرض النتائج"
+ F 53:12874 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,14 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class PurchaseCostChangeDemo {
+  static const rows = [
+    RowData('عصير برتقال', to: '/products/details'),
+    RowData('التكلفة السابقة', value: '48'),
+    RowData('التكلفة الجديدة', value: '50'),
+    RowData('سعر البيع الحالي', value: '65'),
+  ];
+  static const rows2 = [RowData('نسبة الربح الحالية', value: '30%')];
+}

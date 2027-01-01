@@ -1,0 +1,35 @@
+F 53:13357 "09.34 | الإعدادات والمزيد / جرد المنتجات" 1736,971 390x891 fill=#f7f6f2 clip
+ F 53:13358 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13366 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "جرد المنتجات"
+ F 53:13371 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:13372 "Content" 0,0 342x670
+   T ~ 0,0 342x34 fill=#292c30 ts/Bold 19 RC N "حدد نطاق الجرد"
+   F 53:13379 "Option / جميع المنتجات" 232,40 110x44 fill=#ffffff rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "جميع المنتجات"
+   F 53:13381 "Option / تصنيف" 116,40 110x44 fill=#fcd24f rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "تصنيف"
+   F 53:13383 "Option / منتج" 0,40 110x44 fill=#ffffff rad14
+    T ~ 12,0 86x44 fill=#292c30 ts/Medium 15 CC N "منتج"
+   T ~ 0,96 342x25 fill=#292c30 ts/Medium 14 RC N "التصنيف"
+   F 53:13386 "Input / التصنيف" 0,126 342x50 fill=#ffffff rad13
+    F ~ "Icon / down" 14,15 20x20 ICON=13bls95
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "المشروبات"
+   F 53:13391 "Summary card" 0,188 342x126 fill=#fcd24f rad20
+    F 53:13392 "Module icon" 14,18 42x42 fill=#f8ebc4 rad13
+     F ~ "Icon / inventory" 10,10 22x22 ICON=19y0f8t
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "عدد المنتجات ضمن النطاق"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "30"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "تصنيف المشروبات"
+   F 53:13400 "Information note" 0,326 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "يمكن متابعة البيع أثناء الجرد. تؤخذ الحركات اللاحقة لزمن العد في الحسبان عند المراجعة."
+ F 53:13373 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13374 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:13402] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "بدء الجرد"
+ F 53:13376 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

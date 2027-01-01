@@ -1,0 +1,9 @@
+/// Sample content only. Replace with real data later.
+library;
+
+abstract final class AddBatchDemo {
+  static const reference = 'B-016';
+  static const quantity = '12';
+  static const expiry = '15/01/2027';
+  static const unitCost = '30';
+}

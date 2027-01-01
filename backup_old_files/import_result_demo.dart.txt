@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ImportResultDemo {
+  static const rows = [
+    RowData('منتجات مضافة', value: '104'),
+    RowData('منتجات محدثة', value: '6'),
+    RowData('صفوف مرفوضة', value: '10'),
+  ];
+}

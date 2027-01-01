@@ -1,0 +1,18 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class RestoringDemo {
+  static const summary = SummaryData(
+    'جاري استعادة النسخة',
+    '60%',
+    'يرجى عدم إغلاق التطبيق',
+  );
+  static const rows = [
+    RowData('التحقق من الملف', value: 'تم'),
+    RowData('نسخ البيانات الحالية', value: 'تم'),
+    RowData('استعادة قاعدة البيانات', value: 'جارٍ'),
+    RowData('التحقق النهائي', value: 'بانتظار'),
+  ];
+}

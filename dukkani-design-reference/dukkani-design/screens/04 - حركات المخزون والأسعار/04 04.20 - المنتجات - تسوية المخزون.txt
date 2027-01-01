@@ -1,0 +1,30 @@
+F 54:20409 "04.20 | المنتجات / تسوية المخزون" 470,48 390x891 fill=#f7f6f2 clip
+ F 54:20410 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20418 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:20419 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:20422 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تسوية المخزون"
+ F 54:20423 "Scrollable content" 24,116 342x670 clip
+  F 54:20424 "Content" 0,0 342x670
+   F 54:20425 "Row / حليب كامل الدسم" 0,0 342x72 fill=#ffffff rad14
+    T 54:20426 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T 54:20427 118,33 210x32 fill=#77766f ts/Regular 11 RC N "الرصيد المسجل"
+    T 54:20428 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "24"
+   T 54:20429 0,82 342x25 fill=#292c30 ts/Medium 14 RC N "الكمية الصحيحة"
+   F 54:20430 "Input / الكمية الصحيحة" 0,112 342x50 fill=#ffffff rad13
+    T 54:20431 14,4 314x42 fill=#292c30 ts/Regular 15 RC N "22"
+   F 54:20432 "Row / فرق التسوية" 0,174 342x54 fill=#ffffff rad14
+    T 54:20433 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "فرق التسوية"
+    T 54:20434 12,0 102x54 fill=#9e2a2b ts/Medium 16 LC N "−2"
+   T 54:20435 0,238 342x25 fill=#292c30 ts/Medium 14 RC N "سبب التسوية *"
+   F 54:20436 "Input / سبب التسوية *" 0,268 342x82 fill=#ffffff rad13
+    T 54:20437 14,4 314x74 fill=#292c30 ts/Regular 15 RC N "فرق عد فعلي"
+   F 54:20438 "Notice" 0,362 342x60 fill=#e8e3d8 rad14
+    T 54:20439 14,8 314x44 fill=#292c30 ts/Regular 13 RC N "تسوية الكمية ليست شراءً أو بيعاً."
+ F 54:20440 "Action / مراجعة التسوية" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:20444] fill=#fcd24f rad14
+  T 54:20441 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "مراجعة التسوية"
+ F 54:20442 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:20443 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

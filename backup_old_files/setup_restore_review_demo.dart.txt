@@ -1,0 +1,14 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class SetupRestoreReviewDemo {
+  static const rows = [
+    RowData('اسم المحل', value: 'محل النمر'),
+    RowData('تاريخ النسخة', value: '11/12/2026'),
+    RowData('حجم الملف', value: '8.4 MB'),
+    RowData('توافق البيانات', value: 'متوافق'),
+    RowData('الترخيص', value: 'صالح'),
+  ];
+}

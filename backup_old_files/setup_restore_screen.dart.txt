@@ -1,0 +1,46 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+
+/// استعادة محل سابق (90.11).
+class SetupRestoreScreen extends StatelessWidget {
+  const SetupRestoreScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'استعادة محل سابق',
+    titleSize: 26,
+    action: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        AppButton('اختيار ملف النسخة', to: '/setup/restore-review'),
+        const Gap(6),
+        AppButton.card(
+          'نقل الترخيص',
+          height: 52,
+          to: '/setup/transfer-license',
+        ),
+      ],
+    ),
+    children: [
+      InfoNote(
+        'اختر نسخة احتياطية لاستعادة منتجات وفواتير وإعدادات محلك.',
+        minHeight: 72,
+      ),
+      const Gap(12),
+      FieldLabel('الجهاز', line: 28),
+      const Gap(6),
+      ChoiceGroup(
+        [Choice('نفس الجهاز'), Choice('جهاز بديل')],
+        gap: 8,
+        height: 46,
+      ),
+      const Gap(12),
+      InfoNote(
+        'لنقل محل مرخص إلى جهاز بديل، أكمل نقل الترخيص عند الحاجة.',
+        tone: Tone.caution,
+        minHeight: 72,
+      ),
+    ],
+  );
+}

@@ -1,0 +1,40 @@
+F 53:14620 "08.13 | التقارير / الفترة الزمنية" 892,1894 390x891 fill=#f7f6f2 clip
+ F 53:14621 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:14629 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "الفترة الزمنية"
+ F 53:14634 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:14635 "Content" 0,0 342x670
+   F 53:14641 "Row / يوم العمل الحالي" 0,0 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "يوم العمل الحالي"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:14646 "Row / يوم العمل السابق" 0,60 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "يوم العمل السابق"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:14651 "Row / هذا الأسبوع" 0,120 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "هذا الأسبوع"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:14656 "Row / هذا الشهر" 0,180 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "هذا الشهر"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   F 53:14661 "Row / هذه السنة" 0,240 342x52 fill=#ffffff rad14
+    T ~ 36,0 292x52 fill=#292c30 ts/Medium 15 RC N "هذه السنة"
+    F ~ "Icon / left" 14,17 18x18 ICON=1v1buni
+   T ~ 0,300 342x34 fill=#292c30 ts/Bold 19 RC N "فترة مخصصة"
+   T ~ 0,340 342x25 fill=#292c30 ts/Medium 14 RC N "من تاريخ"
+   F 53:14668 "Input / من تاريخ" 0,370 342x50 fill=#ffffff rad13
+    F 53:14669 "Icon / calendar" 14,15 20x20 ICON=84a3ej
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "01/12/2026"
+   T ~ 0,432 342x25 fill=#292c30 ts/Medium 14 RC N "إلى تاريخ"
+   F 53:14675 "Input / إلى تاريخ" 0,462 342x50 fill=#ffffff rad13
+    F ~ "Icon / calendar" 14,15 20x20 ICON=84a3ej
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "11/12/2026"
+ F 53:14636 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:14637 "Primary action" 24,13 342x52 ACT[ON_CLICK>BACK] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "عرض التقرير"
+ F 53:14639 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

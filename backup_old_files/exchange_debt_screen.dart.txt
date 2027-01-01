@@ -1,0 +1,30 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/exchange_debt_demo.dart';
+
+/// تسوية فرق الاستبدال بالدين (06.18).
+class ExchangeDebtScreen extends StatelessWidget {
+  const ExchangeDebtScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'تسوية فرق الاستبدال بالدين',
+    titleSize: 23,
+    action: FinishFlowButton(
+      'اعتماد التسوية',
+      to: '/returns/done',
+      leaving: '/returns',
+    ),
+    children: [
+      RowList(ExchangeDebtDemo.rows, height: 54, gap: 10),
+      const Gap(10),
+      SummaryCard(ExchangeDebtDemo.summary),
+      const Gap(12),
+      InfoNote(
+        'يراجع أثر المرتجع على الدين الأصلي قبل إضافة الفرق.',
+        minHeight: 66,
+      ),
+    ],
+  );
+}

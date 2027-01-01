@@ -1,0 +1,78 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/edit_purchase_item_demo.dart';
+
+/// تعديل بند (05.19).
+class EditPurchaseItemSheet extends StatelessWidget {
+  const EditPurchaseItemSheet({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppSheet(
+    minHeight: 524,
+    title: 'تعديل بند',
+    titleSize: 23,
+    gap: 10,
+    action: AppButton('حفظ البند · 1,000 ل.س', onTap: context.back),
+    children: [
+      AppField.picker(
+        bordered: true,
+        label: 'المنتج',
+        to: '/purchases/pick-product',
+        picks: true,
+        value: EditPurchaseItemDemo.product,
+        height: 48,
+        dense: true,
+      ),
+      const Gap(11),
+      Halves(
+        AppField(
+          bordered: true,
+          label: 'الكمية',
+          value: EditPurchaseItemDemo.quantity,
+          height: 48,
+          dense: true,
+          number: true,
+        ),
+        AppField.picker(
+          bordered: true,
+          label: 'وحدة الشراء',
+          options: FieldOptions.units,
+          value: EditPurchaseItemDemo.unit,
+          height: 48,
+          dense: true,
+        ),
+        gap: 12,
+      ),
+      const Gap(11),
+      Halves(
+        AppField(
+          bordered: true,
+          label: 'تكلفة الوحدة',
+          value: EditPurchaseItemDemo.unitCost,
+          height: 48,
+          dense: true,
+        ),
+        AppField.picker(
+          bordered: true,
+          label: 'عملة التكلفة',
+          options: FieldOptions.currencies,
+          value: EditPurchaseItemDemo.currency,
+          height: 48,
+          dense: true,
+        ),
+        gap: 12,
+      ),
+      const Gap(11),
+      AppField.picker(
+        bordered: true,
+        label: 'الدفعة / الصلاحية (عند التتبع)',
+        options: FieldOptions.batches,
+        value: EditPurchaseItemDemo.batch,
+        height: 48,
+        dense: true,
+      ),
+      const Gap(3),
+    ],
+  );
+}

@@ -1,0 +1,26 @@
+F 54:21094 "04.30 | المنتجات / المنتجات المؤرشفة" 892,48 390x891 fill=#f7f6f2 clip
+ F 54:21095 "Shared status bar" 24,7 342x34 clip
+  I 102:7727 "Notch" 0,0 342x30
+  F 102:7728 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 102:7732 "Indicator" 265,8 6x6
+  I 102:7733 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21103 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F 54:21104 "Icon / back" 11,11 22x22 ICON=xyw01a
+ T 54:21107 24,52 283x48 fill=#292c30 ts/Black 27 RC N "المنتجات المؤرشفة"
+ F 54:21108 "Scrollable content" 24,116 342x741 clip
+  F 54:21109 "Content" 0,0 342x741
+   F 54:21110 "Search" 0,0 342x48 fill=#ffffff rad14
+    F 54:21111 "Icon / search" 306,14 20x20 ICON=mdntx8
+    T 54:21115 14,0 280x48 fill=#77766f ts/Regular 13 RC N "ابحث في الأرشيف"
+   F 54:21116 "Row / سكر أبيض 1 كغ" 0,60 342x72 fill=#ffffff rad14
+    T 54:21117 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "سكر أبيض 1 كغ"
+    T 54:21118 118,33 210x32 fill=#77766f ts/Regular 11 RC N "تمت الأرشفة 11 ديسمبر"
+    T 54:21119 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "0"
+   F 54:21120 "Action / استعادة المنتج" 0,142 342x48 ACT[ON_CLICK>NODE:NAVIGATE=21:5] fill=#ffffff rad14
+    T 54:21121 8,0 326x48 fill=#292c30 ts/Medium 15 CC N "استعادة المنتج"
+   F 54:21122 "Row / عصير تفاح قديم" 0,202 342x72 fill=#ffffff rad14
+    T 54:21123 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "عصير تفاح قديم"
+    T 54:21124 118,33 210x32 fill=#77766f ts/Regular 11 RC N "تمت الأرشفة 9 ديسمبر"
+    T 54:21125 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "0"
+ F 54:21126 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R 54:21127 "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

@@ -1,0 +1,29 @@
+F 54:21845 "05.07 | المشتريات / مراجعة تصحيح الشراء" 1314,971 390x891 fill=#f7f6f2 clip
+ F 54:21846 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:21854 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "مراجعة تصحيح الشراء"
+ F 54:21859 "Scrollable content" 24,116 342x670 clip
+  F 54:21860 "Content" 0,0 342x670
+   F 54:21861 "Row / الإجمالي السابق" 0,0 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الإجمالي السابق"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "1,750"
+   F 54:21864 "Row / الإجمالي المصحح" 0,64 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "الإجمالي المصحح"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "1,650"
+   F 54:21867 "Row / المبلغ المدفوع" 0,128 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المبلغ المدفوع"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "750"
+   F 54:21870 "Row / المستحق الجديد" 0,192 342x54 fill=#ffffff rad14
+    T ~ 118,0 210x54 fill=#292c30 ts/Medium 15 RC N "المستحق الجديد"
+    T ~ 12,0 102x54 fill=#292c30 ts/Medium 16 LC N "900"
+   F 54:21873 "Notice" 0,256 342x66 fill=#e8e3d8 rad14
+    T ~ 14,8 314x50 fill=#292c30 ts/Regular 13 RC N "تعدل الحركات الناتجة عن التصحيح دون تكرار زيادة المخزون."
+ F 54:21875 "Action / اعتماد التصحيح" 24,801 342x52 ACT[ON_CLICK>NODE:NAVIGATE=52:9803] fill=#fcd24f rad14
+  T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "اعتماد التصحيح"
+ F 54:21877 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

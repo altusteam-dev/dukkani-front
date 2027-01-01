@@ -1,0 +1,72 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/exchange_demo.dart';
+import '../widgets/exchange_page.dart';
+import '../widgets/return_item_card.dart';
+
+/// المنتجات المرتجعة في الاستبدال (06.05).
+class ExchangeItemsScreen extends StatelessWidget {
+  const ExchangeItemsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => ExchangePage(
+    step: 2,
+    action: const Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        TotalRow('قيمة المنتجات المرتجعة', ExchangeDemo.returnedValue),
+        Gap(20),
+        AppButton('اختيار المنتج البديل', to: '/returns/exchange/replacement'),
+      ],
+    ),
+    children: [
+      const BodyText('حدّد المنتجات التي سيتم استبدالها.', line: 34),
+      const Gap(8),
+      const _InvoiceReference(),
+      const Gap(12),
+      const FieldLabel('منتجات الفاتورة', size: 18, line: 34),
+      const Gap(8),
+      const ReturnItemCard(
+        name: ExchangeDemo.product,
+        detail: ExchangeDemo.productPrice,
+        quantityLabel: ExchangeDemo.returnable,
+        quantity: 1,
+        damagedLabel: 'تالف',
+        checkbox: true,
+      ),
+      for (final item in ExchangeDemo.otherItems) ...[
+        const Gap(10),
+        PickRow(
+          title: item.title,
+          subtitle: item.subtitle!,
+          value: item.value!,
+        ),
+      ],
+    ],
+  );
+}
+
+class _InvoiceReference extends StatelessWidget {
+  const _InvoiceReference();
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = context.colors;
+    return Container(
+      constraints: const BoxConstraints(minHeight: 58),
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      decoration: BoxDecoration(
+        color: colors.card,
+        borderRadius: BorderRadius.circular(14),
+      ),
+      child: Row(
+        spacing: 12,
+        children: [
+          AppIcon(AppIcons.receipt, size: 22, color: colors.icon),
+          const Expanded(child: FieldLabel(ExchangeDemo.invoice, size: 15)),
+        ],
+      ),
+    );
+  }
+}

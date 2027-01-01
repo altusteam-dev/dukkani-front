@@ -1,0 +1,12 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ActivationFailedDemo {
+  static const summary = SummaryData(
+    'التحقق من الترخيص',
+    'ملف غير صالح',
+    'الترخيص غير مطابق لهذا الجهاز',
+  );
+}

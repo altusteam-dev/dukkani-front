@@ -1,0 +1,31 @@
+F 53:15682 "10.11 | النظام والترخيص / طلب تفعيل دكاني" 1736,1894 390x891 fill=#f7f6f2 clip
+ F 53:15683 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:15691 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "طلب تفعيل دكاني"
+ F 53:15696 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:15697 "Content" 0,0 342x670
+   F 53:15703 "Summary card" 0,0 342x126 fill=#fcd24f rad20
+    F 53:15704 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "تفعيل محلي"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "رمز الطلب"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "يرتبط الترخيص بهذا الجهاز"
+   T ~ 0,138 342x25 fill=#292c30 ts/Medium 14 RC N "رمز طلب التفعيل"
+   F 53:15713 "Input / رمز طلب التفعيل" 0,168 342x50 fill=#ffffff rad13
+    T ~ 44,5 284x40 fill=#292c30 ts/Regular 15 RC N "DK-DEMO-82F4-A19C"
+   F 53:15715 "Action / نسخ رمز الطلب" 0,230 342x48 fill=#ffffff rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "نسخ رمز الطلب"
+   F 53:15717 "Action / مشاركة رمز الطلب" 0,290 342x48 fill=#ffffff rad14
+    T ~ 12,0 318x48 fill=#292c30 ts/Medium 15 CC N "مشاركة رمز الطلب"
+   F 53:15719 "Information note" 0,350 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "أرسل رمز الطلب إلى فريق دكاني للحصول على ملف ترخيص موقع، ثم استورده من هاتفك."
+ F 53:15698 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:15699 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=54:23214] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "استيراد ملف الترخيص"
+ F 53:15701 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

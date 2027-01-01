@@ -1,0 +1,109 @@
+F 26:54 "90.123 | واجهات بحاجة للتصنيف / الرئيسية" 48,48 390x891 fill=#f7f6f2 clip
+ F 26:55 "Storefront watermark" 13.4,50.2 136.8x118.2 op16 rot-30 abs clip
+  G 26:56 "Group" 50.8,77.7 38.4x13.5 ICON=3exvah
+ R ~ "Modern Supermarket Wave Template 1" 0,-10 392x267 fill=IMG(fe2d031384ecb9a1357a18f60b544a812e63354d,FILL)
+ F 26:59 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ T ~ 266,79 100x29 abs fill=#292c30@88 ts/Medium 12 lh29 RT WH "مـرحـبًـا  ، قصي خضرة"
+ T ~ 226,98 140x56 abs fill=#292c30 ts/Black 32 lh56 RT WH "محل الـنمر"
+ F 26:69 "Scan button" 151,173 88x88 abs fill=#ffffff stroke=#fcd24f/3I rad44 clip fx=DROP_SHADOW#292c30@9:0,3 r8
+  E ~ "Ellipse 3" 10,10 68x68 fill=#ffffff fx=DROP_SHADOW#fcd24f@100:0,0 r4
+  F 26:71 "coolicons:scan-barcode-duotone-round" 19,19 50x50 ICON=l40pz7
+ T ~ 152.5,264 85x28 fill=#292c30 ts/Bold 16 lh28 CT WH "مسح الباركود"
+ F 26:74 "Quick actions" 0,298 390x124 col gap0 pad12/24/0/24 MIN/MIN
+  F 26:75 "Two-column action row" 24,12 342x112 row gap12 pad0/0/0/0 MIN/MIN szFF clip
+   F 26:76 "USD exchange rate" 0,0 165x112 col gap0 pad10/14/10/14 SPACE_BETWEEN/MAX szFF fill=#ffffff rad18 clip
+    F 26:77 "Rate heading row" 14,10 137x24 row gap0 pad0/0/0/0 SPACE_BETWEEN/CENTER szFH clip
+     F 44:6011 "Exchange arrows" 0,3.5 17x17 op70 ICON=1cubq9i
+     T ~ 57,0 80x24 szHH fill=#292c30 ts/Medium 13 lh24 RT WH "سعر الدولار الآن"
+    F 26:81 "Rate value" 36,41.5 115x34 row gap4 pad0/0/0/0 MIN/BASELINE szHH clip
+     T ~ 0,10 27x22 szHH fill=#292c30@82 ts/Medium 12 lh22 RT WH "ل.س"
+     T ~ 31,0 84x34 szHH fill=#292c30 ts/Bold 25 lh34 RT WH "152.50"
+    F 26:84 "Rate update" 60,83 91x19 row gap5 pad0/0/0/0 MIN/CENTER szHH clip
+     T ~ 0,0 81x19 szHH fill=#292c30@69 ts/Regular 11 lh19 RT WH "آخر تحديث  10:40"
+     E ~ "Rate update dot" 86,7 5x5 szFF fill=#d9b65d
+   F 26:87 "Manual invoice action" 177,0 165x112 col gap0 pad10/14/10/14 SPACE_BETWEEN/MAX szFF fill=#ffffff rad18 clip
+    F 26:88 "Manual action symbols" 14,10 137x34 row gap0 pad0/0/0/0 SPACE_BETWEEN/CENTER szFH clip
+     F ~ "Open manual invoice" 0,8 18x18 op66 ICON=1iqrq69
+     F 26:91 "Receipt-plus tile" 103,0 34x34 row gap0 pad0/0/0/0 CENTER/CENTER szFF fill=#fcd24f@38 rad10 clip
+      F ~ "Receipt plus" 6.5,6.5 21x21 ICON=4v3dws
+    F 26:94 "Manual action copy" 63,57 88x45 col gap0 pad0/0/0/0 MIN/MAX szHH clip
+     T ~ 9,0 79x26 szHH fill=#292c30 ts/Bold 16 lh26 RT WH "فاتورة يدوية"
+     T ~ 0,26 88x19 szHH fill=#292c30@69 ts/Regular 11 lh19 RT WH "إدخال الأصناف يدويًا"
+ F 26:97 "Latest invoices" 0,447 390x360 col gap8 pad12/24/0/24 MIN/MIN
+  F 26:98 "Invoice section header" 24,12 342x48 row gap0 pad0/0/0/0 SPACE_BETWEEN/CENTER szFF clip
+   F 26:99 "View all invoices" 0,0 92x48 row gap5 pad0/0/0/0 MIN/CENTER szFF clip
+    F ~ "Left chevron" 0,16.5 15x15 op73 ICON=1ykdck7
+    T ~ 20,12 54x24 szHH fill=#292c30@79 ts/Medium 13 lh24 RT WH "عرض الكل"
+   T ~ 262,4 80x40 szHH fill=#292c30 ts/Black 25 lh40 RT WH "الفـواتيـر"
+  F 26:104 "Invoice search field" 24,68 342x48 row gap9 pad0/14/0/0 MAX/CENTER szFF fill=#ffffff stroke=#e8e3d8/1I rad16 clip
+   T ~ 219,12 80x24 szHH fill=#292c30@70 ts/Regular 13 lh24 RT WH "ابحث عن فاتورة"
+   F ~ "Search icon" 308,14.5 19x19 op74 ICON=vhfpby
+  F 26:108 "Latest invoice list" 24,124 342x227 col gap0 pad0/0/0/0 MIN/MIN szFH clip
+   F 26:109 "Invoice #1042" 0,0 342x75 row gap12 pad0/0/0/0 MIN/CENTER szFF clip
+    F 26:110 "Amount and status" 0,14 64x47 col gap2 pad0/0/0/0 MIN/MIN szHH clip
+     F 26:111 "Invoice amount" 0,0 64x26 row gap4 pad0/0/0/0 MIN/BASELINE szHH clip
+      T ~ 0,7 24x18 szHH fill=#292c30@77 ts/Medium 11 lh18 RT WH "ل.س"
+      T ~ 28,0 36x26 szHH fill=#292c30 ts/Bold 18 lh26 RT WH "450"
+     F 26:114 "Invoice status" 0,28 58x19 row gap4 pad0/8/0/8 MIN/CENTER szHH fill=#d8e8d8 rad10 clip
+      T ~ 8,0 28x19 szHH fill=#292c30 ts/Medium 10 lh19 RT WH "مدفوع"
+      F 26:116 "Paid check" 40,4.5 10x10 op76 ICON=1hwha1e
+    F 26:118 "Invoice name and metadata" 76,14.5 212x46 col gap1 pad0/0/0/0 MIN/MAX szFH clip
+     T ~ 155,0 57x26 szHH fill=#292c30 ts/Bold 15 lh26 RT WH "بيع نقدي"
+     F 26:120 "Invoice number and time" 134,27 78x19 row gap6 pad0/0/0/0 MIN/CENTER szHH clip
+      T ~ 0,0 29x19 szHH fill=#292c30@73 ts/Regular 11 lh19 RT WH "10:45"
+      T ~ 35,0 4x19 szHH fill=#292c30@65 Inter/Regular 11 lh19 RT WH "·"
+      T ~ 45,0 33x19 szHH fill=#292c30@73 ts/Regular 11 lh19 RT WH "#1042"
+    F 26:124 "Receipt icon tile" 300,16.5 42x42 row gap0 pad0/0/0/0 CENTER/CENTER szFF fill=#e8e3d8@76 rad12 clip
+     F 26:125 "Receipt icon" 11,11 20x20 ICON=13qufek
+   R ~ "Invoice divider" 0,75 342x1 szFF fill=#e8e3d8
+   F 26:128 "Invoice #1041" 0,76 342x75 row gap12 pad0/0/0/0 MIN/CENTER szFF clip
+    F 26:129 "Amount and status" 0,14 75x47 col gap2 pad0/0/0/0 MIN/MIN szHH clip
+     F 26:130 "Invoice amount" 0,0 75x26 row gap4 pad0/0/0/0 MIN/BASELINE szHH clip
+      T ~ 0,7 24x18 szHH fill=#292c30@77 ts/Medium 11 lh18 RT WH "ل.س"
+      T ~ 28,0 47x26 szHH fill=#292c30 ts/Bold 18 lh26 RT WH "1,285"
+     F 26:133 "Invoice status" 0,28 34x19 row gap4 pad0/8/0/8 MIN/CENTER szHH fill=#fce059@30 rad10 clip
+      T ~ 8,0 18x19 szHH fill=#292c30 ts/Medium 10 lh19 RT WH "جزئي"
+    F 26:135 "Invoice name and metadata" 87,14.5 201x46 col gap1 pad0/0/0/0 MIN/MAX szFH clip
+     T ~ 134,0 67x26 szHH fill=#292c30 ts/Bold 15 lh26 RT WH "رائد الجلاب"
+     F 26:137 "Invoice number and time" 129,27 72x19 row gap6 pad0/0/0/0 MIN/CENTER szHH clip
+      T ~ 0,0 26x19 szHH fill=#292c30@73 ts/Regular 11 lh19 RT WH "10:12"
+      T ~ 32,0 4x19 szHH fill=#292c30@65 Inter/Regular 11 lh19 RT WH "·"
+      T ~ 42,0 30x19 szHH fill=#292c30@73 ts/Regular 11 lh19 RT WH "#1041"
+    F 26:141 "Receipt icon tile" 300,16.5 42x42 row gap0 pad0/0/0/0 CENTER/CENTER szFF fill=#e8e3d8@76 rad12 clip
+     F ~ "Receipt icon" 11,11 20x20 ICON=13qufek
+   R ~ "Invoice divider" 0,151 342x1 szFF fill=#e8e3d8
+   F 26:145 "Invoice #1040" 0,152 342x75 row gap12 pad0/0/0/0 MIN/CENTER szFF clip
+    F 26:146 "Amount and status" 0,13 64x49 col gap2 pad0/0/0/0 MIN/MIN szHH clip
+     F 26:147 "Invoice amount" 0,0 64x26 row gap4 pad0/0/0/0 MIN/BASELINE szHH clip
+      T ~ 0,7 24x18 szHH fill=#292c30@77 ts/Medium 11 lh18 RT WH "ل.س"
+      T ~ 28,0 36x26 szHH fill=#292c30 ts/Bold 18 lh26 RT WH "820"
+     F 26:150 "Invoice status" 0,28 34x21 row gap4 pad0/8/0/8 MIN/CENTER szHH fill=#ffffff stroke=#e8e3d8/1I rad10 clip
+      T ~ 9,1 16x19 szHH fill=#292c30@87 ts/Medium 10 lh19 RT WH "دين"
+    F 26:152 "Invoice name and metadata" 76,14.5 212x46 col gap1 pad0/0/0/0 MIN/MAX szFH clip
+     T ~ 133,0 79x26 szHH fill=#292c30 ts/Bold 15 lh26 RT WH "محمد الصاج"
+     F 26:154 "Invoice number and time" 131,27 81x19 row gap6 pad0/0/0/0 MIN/CENTER szHH clip
+      T ~ 0,0 32x19 szHH fill=#292c30@73 ts/Regular 11 lh19 RT WH "09:30"
+      T ~ 38,0 4x19 szHH fill=#292c30@65 Inter/Regular 11 lh19 RT WH "·"
+      T ~ 48,0 33x19 szHH fill=#292c30@73 ts/Regular 11 lh19 RT WH "#1040"
+    F 26:158 "Receipt icon tile" 300,16.5 42x42 row gap0 pad0/0/0/0 CENTER/CENTER szFF fill=#e8e3d8@76 rad12 clip
+     F ~ "Receipt icon" 11,11 20x20 ICON=13qufek
+ F 26:161 "Bottom navigation area" 0,801 390x64 col gap0 pad0/0/0/0 MIN/CENTER
+  F 26:162 "Floating bottom navigation" 24,0 342x56 row gap4 pad0/8/0/8 MIN/CENTER szFF fill=#ffffff@96 stroke=#ffffff@95/1I rad28 fx=DROP_SHADOW#292c30@9:0,5 r16 s-1+DROP_SHADOW#292c30@5:0,1 r4
+   F ~ "المزيد" 9,4 62x48 ICON=k5rggu
+   F ~ "الديون" 75,4 62x48 ICON=aoiatg
+   F ~ "الفواتير" 141,4 62x48 ICON=193ddr5
+   F ~ "المنتجات" 207,4 62x48 ICON=1bv8h03
+   F 26:183 "الرئيسية · Active" 273,4 62x48 ICON=r244iy
+ F 26:188 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30@86 rad2
+ R ~ "Rectangle 1" 251,46 115x28 fill=#ffffff@68 rad15
+ F 26:191 "andrsrxn:calendar" 341,51.5 18x18 ICON=9y790k
+ T ~ 266,53 75x14 fill=#000000 ts/Regular 11 LT WH "الأربعاء، 9 ديسمبر"
+ E ~ "Ellipse 1" 24,46 28x28 fill=#ffffff@68
+ V 26:197 "Vector" 33,54.9 10x11.4 ICON=chztb3
+ E ~ "Ellipse 2" 43,46 9x9 fill=#ff0004
+ LINE ~ "Line 1" 24,446 342x0 rot0 stroke=#000000@18/1C

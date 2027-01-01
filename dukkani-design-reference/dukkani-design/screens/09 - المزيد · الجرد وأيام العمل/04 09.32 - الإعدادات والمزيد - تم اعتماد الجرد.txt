@@ -1,0 +1,33 @@
+F 53:13225 "09.32 | الإعدادات والمزيد / تم اعتماد الجرد" 470,48 390x891 fill=#f7f6f2 clip
+ F 53:13226 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:13234 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تم اعتماد الجرد"
+ F 53:13239 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:13240 "Content" 0,0 342x670
+   F 53:13246 "Summary card" 0,0 342x126 fill=#e3f2ea rad20
+    F 53:13247 "Module icon" 14,18 42x42 fill=#f8ebc4 rad13
+     F ~ "Icon / inventory" 10,10 22x22 ICON=19y0f8t
+    T ~ 74,10 252x29 fill=#1f6b43 ts/Regular 14 RC N "الجرد المالي"
+    T ~ 74,36 252x48 fill=#1f6b43 ts/Bold 30 RC N "تم الاعتماد"
+    T ~ 14,90 312x25 fill=#1f6b43 ts/Regular 12 RC N "الجلسة #A-012"
+   F 53:13255 "Row / تسوية نقد الليرة" 0,138 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "تسوية نقد الليرة"
+    T ~ 12,0 116x52 fill=#9e2a2b ts/Medium 16 LC N "−50"
+   F 53:13258 "Row / تسوية شام كاش" 0,198 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "تسوية شام كاش"
+    T ~ 12,0 116x52 fill=#1f6b43 ts/Medium 16 LC N "+50"
+   F 53:13261 "Row / صافي التسوية" 0,258 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "صافي التسوية"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "0 ل.س"
+   F 53:13264 "Information note" 0,318 342x64 fill=#e8e3d8 rad14
+    T ~ 14,8 314x48 fill=#292c30 ts/Regular 13 RC N "تم حفظ الفروق وترحيل الأرصدة الفعلية."
+ F 53:13241 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13242 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:13266] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "عرض سجل الجرد"
+ F 53:13244 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

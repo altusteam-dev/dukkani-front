@@ -1,0 +1,101 @@
+F 29:1969 "90.111 | واجهات بحاجة للتصنيف / تفاصيل المدين" 48,48 390x891 fill=#f7f6f2 clip
+ F 29:1970 "iPhone-status-bar(upper)" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 29:2120 "Debtor details header" 24,52 342x48
+  F 29:2121 "Back to debtors" 298,2 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad14
+   F ~ "Icon / back" 12,12 20x20 ICON=3gx2g2
+  T ~ 58,0 226x48 fill=#292c30 ts/Bold 23 CC N "تفاصيل المدين"
+  F 29:2125 "Debtor options" 0,2 44x44 ACT[ON_CLICK>NODE:OVERLAY=64:33130] fill=#ffffff rad14
+   F ~ "Icon / more" 11,11 22x22 ICON=pl2e2y
+ F 29:2130 "Debtor profile" 24,116 342x66
+  F 29:3004 "Debtor avatar" 282,2 60x60 fill=#e8e3d8 rad18
+   F 29:3005 "Icon / user" 15,15 30x30 ICON=1ayveup
+  T ~ 0,2 268x35 fill=#292c30 ts/Bold 24 RC N "أبو سامر الحلبي"
+  T ~ 0,37 268x22 fill=#858580 ts/Regular 13 RC N "مدين منذ 7 ديسمبر"
+ F 29:2137 "Outstanding debt card" 24,194 342x98 fill=#fcd24f rad20
+  F 29:3011 "Wallet icon tile" 14,22 54x54 fill=#ffffff rad16
+   F 29:3012 "Icon / wallet" 13,13 28x28 ICON=1fjo7gv
+  T ~ 90,12 236x24 fill=#292c30 ts/Medium 14 RC N "الرصيد المستحق"
+  T ~ 224,42 102x43 fill=#292c30 ts/Bold 34 RC WH "8,400"
+  T ~ 189,55 32x24 fill=#292c30 ts/Medium 14 CC N "ل.س"
+ F 29:2147 "Debtor quick actions" 24,304 342x102
+  F 29:2148 "Register payment" 177,0 165x46 ACT[ON_CLICK>NODE:OVERLAY=64:33286] fill=#fcd24f rad14
+   F 29:3022 "Icon / payment" 128,13 20x20 ICON=1ivtc1f
+   T ~ 8,0 113x46 fill=#292c30 ts/Bold 14 CC N "تسجيل تسديد"
+  F 29:2153 "Register debt" 0,0 165x46 ACT[ON_CLICK>NODE:OVERLAY=64:33484] fill=#ffffff rad14
+   F 29:3027 "Icon / debt" 128,13 20x20 ICON=1887mvr
+   T ~ 8,0 113x46 fill=#292c30 ts/Medium 14 CC N "تسجيل دين"
+  F 29:2158 "Account statement" 177,56 165x46 ACT[ON_CLICK>NODE:NAVIGATE=29:2705] fill=#ffffff rad14
+   F 29:3032 "Icon / statement" 128,13 20x20 ICON=y7qtzg
+   T ~ 8,0 113x46 fill=#292c30 ts/Medium 14 CC N "كشف الحساب"
+  F 29:2163 "Debt waiver" 0,56 165x46 ACT[ON_CLICK>NODE:OVERLAY=64:33669] fill=#ffffff rad14
+   F 29:3037 "Icon / waiver" 128,13 20x20 ICON=16qosep
+   T ~ 8,0 113x46 fill=#292c30 ts/Medium 14 CC N "إعفاء من الدين"
+ F 29:2167 "Ledger section header" 24,422 342x38
+  T ~ 140,0 202x38 fill=#292c30 ts/Bold 22 RC N "سجل الحركـات"
+  F 29:2169 "Transaction type filter" 0,3 124x32 ACT[ON_CLICK>NODE:NAVIGATE=54:22673] fill=#ffffff rad10
+   F ~ "Icon / filter" 9,8 16x16 ICON=1whr17b
+   T ~ 30,0 84x32 fill=#292c30 ts/Medium 12 RC N "كل الحركات"
+ F 29:2175 "Scrollable account ledger" 0,470 390x389 clip scrollVERTICAL
+  F 29:2176 "Ledger content" 24,0 342x537
+   F 29:2177 "Transaction / فاتورة بيع #1050" 0,0 342x75
+    F 29:3051 "Transaction icon tile" 300,16 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T ~ 126,8 162x28 fill=#292c30 ts/Medium 15 RC N "فاتورة بيع #1050"
+    T ~ 118,37 170x22 fill=#858580 ts/Regular 11 RC N "10 ديسمبر · 10:12"
+    T ~ 0,8 116x28 fill=#a94d49 ts/Bold 16 LC N "⁦+3,100⁩ ل.س"
+    T ~ 0,38 116x20 fill=#858580 ts/Regular 11 LC N "الرصيد: 8,400"
+    R ~ "Divider" 0,74 342x1 fill=#eae8e2
+   F 29:2187 "Transaction / مرتجع بيع" 0,75 342x75
+    F 29:3061 "Transaction icon tile" 300,16 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / return" 11,11 20x20 ICON=fkoy16
+    T ~ 126,8 162x28 fill=#292c30 ts/Medium 15 RC N "مرتجع بيع"
+    T ~ 118,37 170x22 fill=#858580 ts/Regular 11 RC N "10 ديسمبر · 09:45"
+    T ~ 0,8 116x28 fill=#39734d ts/Bold 16 LC N "⁦−300⁩ ل.س"
+    T ~ 0,38 116x20 fill=#858580 ts/Regular 11 LC N "الرصيد: 5,300"
+    R ~ "Divider" 0,74 342x1 fill=#eae8e2
+   F 29:2196 "Transaction / إعفاء جزئي" 0,150 342x75
+    F 29:3070 "Transaction icon tile" 300,16 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / waiver" 11,11 20x20 ICON=16qosep
+    T ~ 126,8 162x28 fill=#292c30 ts/Medium 15 RC N "إعفاء جزئي"
+    T ~ 118,37 170x22 fill=#858580 ts/Regular 11 RC N "9 ديسمبر · 17:20"
+    T ~ 0,8 116x28 fill=#39734d ts/Bold 16 LC N "⁦−200⁩ ل.س"
+    T ~ 0,38 116x20 fill=#858580 ts/Regular 11 LC N "الرصيد: 5,600"
+    R ~ "Divider" 0,74 342x1 fill=#eae8e2
+   F 29:2205 "Transaction / تسديد نقدي" 0,225 342x75 ACT[ON_CLICK>NODE:NAVIGATE=54:22730]
+    F 29:3079 "Transaction icon tile" 300,16 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / payment" 11,11 20x20 ICON=1ivtc1f
+    T ~ 126,8 162x28 fill=#292c30 ts/Medium 15 RC N "تسديد نقدي"
+    T ~ 118,37 170x22 fill=#858580 ts/Regular 11 RC N "9 ديسمبر · 14:15"
+    T ~ 0,8 116x28 fill=#39734d ts/Bold 16 LC N "⁦−1,000⁩ ل.س"
+    T ~ 0,38 116x20 fill=#858580 ts/Regular 11 LC N "الرصيد: 5,800"
+    R ~ "Divider" 0,74 342x1 fill=#eae8e2
+   F 29:2215 "Transaction / فاتورة بيع #1028" 0,300 342x75
+    F 29:3089 "Transaction icon tile" 300,16 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / receipt" 11,11 20x20 ICON=1pzmqkk
+    T ~ 126,8 162x28 fill=#292c30 ts/Medium 15 RC N "فاتورة بيع #1028"
+    T ~ 118,37 170x22 fill=#858580 ts/Regular 11 RC N "9 ديسمبر · 11:10"
+    T ~ 0,8 116x28 fill=#a94d49 ts/Bold 16 LC N "⁦+2,600⁩ ل.س"
+    T ~ 0,38 116x20 fill=#858580 ts/Regular 11 LC N "الرصيد: 6,800"
+    R ~ "Divider" 0,74 342x1 fill=#eae8e2
+   F 29:2225 "Transaction / دين يدوي" 0,375 342x75
+    F 29:3099 "Transaction icon tile" 300,16 42x42 fill=#e8e3d8 rad13
+     F 29:3100 "Icon / debt" 11,11 20x20 ICON=xb60el
+    T ~ 126,8 162x28 fill=#292c30 ts/Medium 15 RC N "دين يدوي"
+    T ~ 118,37 170x22 fill=#858580 ts/Regular 11 RC N "8 ديسمبر · 12:30"
+    T ~ 0,8 116x28 fill=#a94d49 ts/Bold 16 LC N "⁦+1200⁩ ل.س"
+    T ~ 0,38 116x20 fill=#858580 ts/Regular 11 LC N "الرصيد: 4200"
+    R ~ "Divider" 0,74 342x1 fill=#eae8e2
+   F 29:2235 "Transaction / رصيد افتتاحي" 0,450 342x75
+    F 29:3109 "Transaction icon tile" 300,16 42x42 fill=#e8e3d8 rad13
+     F 29:3110 "Icon / wallet" 11,11 20x20 ICON=dgjrb2
+    T ~ 126,8 162x28 fill=#292c30 ts/Medium 15 RC N "رصيد افتتاحي"
+    T ~ 118,37 170x22 fill=#858580 ts/Regular 11 RC N "7 ديسمبر · 09:00"
+    T ~ 0,8 116x28 fill=#292c30 ts/Bold 16 LC N "⁦+3000⁩ ل.س"
+    T ~ 0,38 116x20 fill=#858580 ts/Regular 11 LC N "الرصيد: 3000"
+    R ~ "Divider" 0,74 342x1 fill=#eae8e2
+ F 29:2118 "Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

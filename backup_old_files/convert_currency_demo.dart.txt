@@ -1,0 +1,28 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ConvertCurrencyDemo {
+  static const amountSyp = '3,050';
+  static const amountUsd = '20.00';
+  static const rate = '152.50';
+  static const summary = SummaryData(
+    'المبلغ المقابل',
+    '3,050 ل.س',
+    'تحويل نقدي بين رصيدَي العملات',
+  );
+  static const rows = [
+    RowData('رصيد الدولار بعد التحويل', value: '\$20'),
+    RowData('رصيد الليرة بعد التحويل', value: '13,050 ل.س'),
+  ];
+  static const toDollars = SummaryData(
+    'المبلغ المقابل',
+    r'$20.00',
+    'تحويل نقدي بين رصيدَي العملات',
+  );
+  static const rowsToDollars = [
+    RowData('رصيد الدولار بعد التحويل', value: r'$60'),
+    RowData('رصيد الليرة بعد التحويل', value: '6,950 ل.س'),
+  ];
+}

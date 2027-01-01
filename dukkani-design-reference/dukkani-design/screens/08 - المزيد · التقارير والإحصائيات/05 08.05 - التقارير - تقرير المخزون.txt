@@ -1,0 +1,47 @@
+F 53:14102 "08.05 | التقارير / تقرير المخزون" 48,48 390x891 fill=#f7f6f2 clip
+ F 53:14103 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 53:14111 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "تقرير المخزون"
+ F 53:14116 "Scrollable page content" 24,116 342x670 clip scrollVERTICAL
+  F 53:14117 "Content" 0,0 342x692
+   F 53:14123 "Report period" 0,0 342x44 ACT[ON_CLICK>NODE:NAVIGATE=53:14620] fill=#ffffff rad13
+    F ~ "Icon / calendar" 304,12 20x20 ICON=8rgkzf
+    F ~ "Icon / down" 12,12 20x20 ICON=ytrdup
+    T ~ 48,0 245x44 fill=#292c30 ts/Medium 14 RC N "يوم العمل الحالي"
+   F 53:14132 "Summary card" 0,56 342x126 fill=#fcd24f rad20
+    F 53:14133 "Module icon" 14,18 42x42 fill=#e8e3d8 rad13
+     F ~ "Icon / settings" 10,10 22x22 ICON=1gwtyet
+    T ~ 74,10 252x29 fill=#292c30 ts/Regular 14 RC N "قيمة المخزون التقديرية"
+    T ~ 74,36 252x48 fill=#292c30 ts/Bold 30 RC N "125,000 ل.س"
+    T ~ 14,90 312x25 fill=#292c30 ts/Regular 12 RC N "حسب آخر تكلفة شراء"
+   T ~ 0,194 342x34 fill=#292c30 ts/Bold 19 RC N "تفاصيل التقرير"
+   F 53:14142 "Row / الأصناف المسجلة" 0,234 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الأصناف المسجلة"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "480"
+   F 53:14145 "Row / الأصناف منخفضة المخزون" 0,294 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الأصناف منخفضة المخزون"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "7"
+   F 53:14148 "Row / الأصناف النافدة" 0,354 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الأصناف النافدة"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "5"
+   F 53:14151 "Row / الأرصدة السالبة" 0,414 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "الأرصدة السالبة"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "1"
+   F 53:14154 "Row / خسائر التالف" 0,474 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "خسائر التالف"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "200 ل.س"
+   F 53:14157 "Row / دفعات قريبة الانتهاء" 0,534 342x52 fill=#ffffff rad14
+    T ~ 132,0 196x52 fill=#292c30 ts/Medium 15 RC N "دفعات قريبة الانتهاء"
+    T ~ 12,0 116x52 fill=#292c30 ts/Medium 16 LC N "8"
+   F 53:14160 "Information note" 0,594 342x86 fill=#e8e3d8 rad14
+    T ~ 14,8 314x70 fill=#292c30 ts/Regular 13 RC N "قيمة المخزون تقديرية، وتراجع التسويات والتكاليف المؤقتة بصورة مستقلة."
+ F 53:14118 "Fixed action area" 0,788 390x75 fill=#f7f6f2
+  F 53:13936 "Primary action" 24,13 342x52 ACT[ON_CLICK>NODE:NAVIGATE=53:14681] fill=#fcd24f rad14
+   T ~ 12,0 318x52 fill=#292c30 ts/Medium 15 CC N "تصدير التقرير"
+ F 53:14121 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

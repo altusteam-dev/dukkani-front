@@ -1,0 +1,33 @@
+F 54:20869 "90.95 | واجهات بحاجة للتصنيف / صلاحية المنتجات" 892,48 390x891 fill=#f7f6f2 clip
+ F 54:20870 "Shared status bar" 24,7 342x34 clip
+  I 27:1233 "Notch" 0,0 342x30
+  F 27:1234 "Status Icons" 273,11 69x14 ICON=18vc56q
+  I 27:1238 "Indicator" 265,8 6x6
+  I 27:1239 "Time / Light" -2,7 32x21 ICON=wlbn6h
+ F 54:20878 "Button / back" 322,52 44x44 ACT[ON_CLICK>BACK] fill=#ffffff rad13
+  F ~ "Icon / back" 11,11 22x22 ICON=xyw01a
+ T ~ 24,52 283x48 fill=#292c30 ts/Black 27 RC N "صلاحية المنتجات"
+ F 54:20883 "Scrollable content" 24,116 342x741 clip
+  F 54:20884 "Content" 0,0 342x741
+   T ~ 0,0 342x28 fill=#292c30 ts/Medium 14 RC N "الحالة"
+   F 54:20886 "Action / قرب الانتهاء" 175,34 167x44 fill=#fcd24f rad14
+    T ~ 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "قرب الانتهاء"
+   F 54:20888 "Action / منتهية" 0,34 167x44 fill=#ffffff rad14
+    T ~ 8,0 151x44 fill=#292c30 ts/Medium 15 CC N "منتهية"
+   F 54:20890 "Search" 0,90 342x48 fill=#ffffff rad14
+    F ~ "Icon / search" 306,14 20x20 ICON=mdntx8
+    T ~ 14,0 280x48 fill=#77766f ts/Regular 13 RC N "ابحث عن منتج"
+   F 54:20896 "Row / حليب كامل الدسم" 0,150 342x72 ACT[ON_CLICK>NODE:NAVIGATE=54:20763] fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "حليب كامل الدسم"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "ينتهي 20 ديسمبر"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "8"
+   F 54:20900 "Row / لبن زبادي" 0,232 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "لبن زبادي"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "ينتهي 14 ديسمبر"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "5"
+   F 54:20904 "Row / عصير برتقال" 0,314 342x72 fill=#ffffff rad14
+    T ~ 118,6 210x28 fill=#292c30 ts/Medium 15 RC N "عصير برتقال"
+    T ~ 118,33 210x32 fill=#77766f ts/Regular 11 RC N "ينتهي 25 ديسمبر"
+    T ~ 12,0 102x72 fill=#292c30 ts/Medium 16 LC N "12"
+ F 54:20908 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

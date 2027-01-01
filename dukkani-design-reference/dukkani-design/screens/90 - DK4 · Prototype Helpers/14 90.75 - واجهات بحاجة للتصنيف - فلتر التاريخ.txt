@@ -1,0 +1,41 @@
+F 64:31937 "90.75 | واجهات بحاجة للتصنيف / فلتر التاريخ" 470,1894 390x891 clip
+ F 64:31938 "iPhone-status-bar(upper)" 24,7 342x34 HIDDEN
+ F 64:31946 "Invoices header" 24,52 342x54 HIDDEN
+ F 64:31952 "Invoice type tabs" 24,118 342x44 HIDDEN
+ F 64:31959 "Purchase invoice search" 24,174 342x48 HIDDEN
+ F 64:31968 "Invoice filters" 24,234 342x38 HIDDEN
+ F 64:31985 "Purchase summary" 24,284 342x74 HIDDEN
+ F 64:31996 "Scrollable purchases" 0,374 390x419 HIDDEN
+ F 64:32077 "Bottom navigation area" 0,801 390x64 HIDDEN
+ F 64:32104 "Android gesture area" 0,863 390x32 HIDDEN
+ F 64:32106 "Modal backdrop" 0,44 390x847 ACT[ON_CLICK>CLOSE] fill=#000000@35
+ F 64:32107 "Bottom sheet" 0,370 390x521 fill=#f7f6f2 rad24/24/0/0
+  R ~ "Drag handle" 174,11 42x4 fill=#c5c1b5 rad2
+  F 64:32109 "Close filter" 24,28 44x44 fill=#ffffff rad13
+   F ~ "Icon / close" 11,11 22x22 ICON=e361vh
+  T ~ 84,23 282x54 fill=#292c30 ts/Black 25 RC N "الفترة الزمنية"
+  F 64:32114 "Apply filter" 24,431 342x52 ACT[ON_CLICK>NODE:NAVIGATE=27:1231] fill=#fcd24f rad14
+   T ~ 8,0 326x52 fill=#292c30 ts/Medium 15 CC N "عرض النتائج"
+  F 64:32116 "Date preset / اليوم" 201,80 165x44 fill=#ffffff rad14
+   T ~ 8,0 149x44 fill=#292c30 ts/Medium 15 CC N "اليوم"
+  F 64:32118 "Date preset / أمس" 24,80 165x44 fill=#ffffff rad14
+   T ~ 8,0 149x44 fill=#292c30 ts/Medium 15 CC N "أمس"
+  F 64:32120 "Date preset / آخر 7 أيام" 201,135 165x44 fill=#ffffff rad14
+   T ~ 8,0 149x44 fill=#292c30 ts/Medium 15 CC N "آخر 7 أيام"
+  F 64:32122 "Date preset / هذا الشهر" 24,135 165x44 fill=#ffffff rad14
+   T ~ 8,0 149x44 fill=#292c30 ts/Medium 15 CC N "هذا الشهر"
+  F 64:32124 "Date preset / كل التواريخ" 201,190 165x44 fill=#ffffff rad14
+   T ~ 8,0 149x44 fill=#292c30 ts/Medium 15 CC N "كل التواريخ"
+  F 64:32126 "Date preset / فترة مخصصة" 24,190 165x44 fill=#fcd24f rad14
+   T ~ 8,0 149x44 fill=#292c30 ts/Medium 15 CC N "فترة مخصصة"
+  T ~ 201,244 165x28 fill=#292c30 ts/Medium 13 RC N "من تاريخ"
+  F 64:32129 "Date input / من تاريخ" 201,278 165x48 fill=#ffffff rad13
+   F 51:8607 "Icon / calendar" 12,14 20x20 ICON=8rgkzf
+   T ~ 40,0 113x48 fill=#292c30 ts/Medium 14 CC N "01/12/2026"
+  T ~ 24,244 165x28 fill=#292c30 ts/Medium 13 RC N "إلى تاريخ"
+  F 64:32136 "Date input / إلى تاريخ" 24,278 165x48 fill=#ffffff rad13
+   F ~ "Icon / calendar" 12,14 20x20 ICON=8rgkzf
+   T ~ 40,0 113x48 fill=#292c30 ts/Medium 14 CC N "11/12/2026"
+  T ~ 24,341 342x38 fill=#77766f ts/Regular 12 RC N "اختر الفترة التي تريد عرض فواتيرها."
+ F 64:32143 "Shared Android gesture area" 0,863 390x32 col gap0 pad0/0/0/0 CENTER/CENTER
+  R ~ "Android navigation handle" 141,14 108x4 szFF fill=#292c30 rad2

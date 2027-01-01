@@ -1,0 +1,10 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class ProductsTrashDemo {
+  static const rows = [
+    RowData('منتج تجريبي', subtitle: 'متبقية للاستعادة', value: '28 يوماً'),
+  ];
+}

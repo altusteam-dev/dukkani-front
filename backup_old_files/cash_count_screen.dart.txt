@@ -1,0 +1,53 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/cash_count_demo.dart';
+
+/// جرد الصندوق (09.30).
+class CashCountScreen extends StatelessWidget {
+  const CashCountScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'جرد الصندوق',
+    action: AppButton('مراجعة الفروق', to: '/inventory/cash-review'),
+    children: [
+      InfoNote(
+        'أدخل الأرصدة الفعلية لكل عملة ووسيلة بصورة مستقلة.',
+        minHeight: 64,
+      ),
+      const Gap(12),
+      SectionTitle('نقد الليرة', line: 34, bold: true),
+      const Gap(6),
+      RowList(CashCountDemo.rows),
+      const Gap(8),
+      AppField(
+        label: 'الرصيد الفعلي',
+        value: CashCountDemo.actualBalance,
+        number: true,
+      ),
+      const Gap(12),
+      SectionTitle('نقد الدولار', line: 34, bold: true),
+      const Gap(6),
+      RowList(CashCountDemo.rows2),
+      const Gap(8),
+      AppField(
+        label: 'الرصيد الفعلي',
+        value: CashCountDemo.actualBalance2,
+        number: true,
+      ),
+      const Gap(12),
+      SectionTitle('شام كاش', line: 34, bold: true),
+      const Gap(6),
+      RowList(CashCountDemo.rows3),
+      const Gap(8),
+      AppField(
+        label: 'رصيد المحفظة الفعلي',
+        value: CashCountDemo.walletBalance,
+        number: true,
+      ),
+      const Gap(12),
+      AppField(label: 'سعر التقييم', value: CashCountDemo.rate, number: true),
+    ],
+  );
+}

@@ -1,0 +1,34 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/setup_restore_review_demo.dart';
+
+/// مراجعة النسخة (90.13).
+class SetupRestoreReviewScreen extends StatelessWidget {
+  const SetupRestoreReviewScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'مراجعة النسخة',
+    titleSize: 26,
+    action: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        AppButton('تأكيد الاستعادة', to: '/setup/restoring'),
+        const Gap(6),
+        AppButton.card('اختيار ملف آخر', height: 52, to: '/setup/restore'),
+      ],
+    ),
+    children: [
+      InfoNote('تم التحقق من الملف.', minHeight: 64),
+      const Gap(12),
+      RowList(SetupRestoreReviewDemo.rows, height: 58, compact: true),
+      const Gap(8),
+      InfoNote(
+        'تستبدل الاستعادة البيانات الحالية بعد أخذ نسخة آمنة منها إن وجدت.',
+        tone: Tone.caution,
+        minHeight: 72,
+      ),
+    ],
+  );
+}

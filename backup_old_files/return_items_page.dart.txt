@@ -1,0 +1,56 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/return_items_demo.dart';
+
+/// Layout shared by the items step of sale and purchase returns.
+class ReturnItemsPage extends StatelessWidget {
+  const ReturnItemsPage(
+    this.data, {
+    super.key,
+    required this.card,
+    required this.nextTo,
+    this.notice,
+  });
+
+  final ReturnItemsData data;
+  final Widget card;
+  final String nextTo;
+  final String? notice;
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'تحديد المنتجات',
+    titleSize: 26,
+    gap: 4,
+    action: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        TotalRow('قيمة المرتجع', data.total),
+        const Gap(14),
+        AppButton('متابعة التسوية', to: nextTo),
+      ],
+    ),
+    children: [
+      const BodyText('الخطوة 2 من 3', size: 12, line: 24),
+      const Gap(8),
+      const StepBar(count: 3, current: 2),
+      const Gap(8),
+      const FieldLabel('حدّد الكمية القابلة للإرجاع.', line: 40),
+      const Gap(6),
+      ListRow(data.invoice, height: 72, strong: true),
+      const Gap(12),
+      const SectionTitle('المنتجات'),
+      const Gap(6),
+      const AppButton.card('إرجاع كل الكمية المتاحة', height: 44),
+      const Gap(12),
+      card,
+      const Gap(12),
+      ListRow(data.other, height: 72, strong: true),
+      if (notice != null) ...[
+        const Gap(12),
+        InfoNote(notice!, tone: Tone.caution, size: 12, minHeight: 52),
+      ],
+    ],
+  );
+}

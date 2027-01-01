@@ -1,0 +1,36 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/least_products_demo.dart';
+
+/// ترتيب المنتجات (08.12).
+class LeastProductsScreen extends StatelessWidget {
+  const LeastProductsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'ترتيب المنتجات',
+    action: AppButton('تصدير التقرير', to: '/reports/export'),
+    children: [
+      PeriodField('يوم العمل الحالي', to: '/reports/period'),
+      const Gap(12),
+      ChoiceGroup([
+        Choice('الأكثر مبيعاً', to: '/reports/best-products'),
+        Choice('الأقل مبيعاً'),
+      ], selected: 1),
+      const Gap(12),
+      AppField.picker(
+        label: 'أساس الترتيب',
+        options: FieldOptions.productOrders,
+        value: LeastProductsDemo.order,
+      ),
+      const Gap(12),
+      RowList(LeastProductsDemo.rows, height: 66),
+      const Gap(8),
+      InfoNote(
+        'تراعى المرتجعات والتصحيحات. المقارنة بالكمية تتطلب وحدات متوافقة.',
+        minHeight: 64,
+      ),
+    ],
+  );
+}

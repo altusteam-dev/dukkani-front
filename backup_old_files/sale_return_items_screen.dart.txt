@@ -1,0 +1,24 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../demo/return_items_demo.dart';
+import '../widgets/return_item_card.dart';
+import '../widgets/return_items_page.dart';
+
+/// تحديد البنود (06.08).
+class SaleReturnItemsScreen extends StatelessWidget {
+  const SaleReturnItemsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => ReturnItemsPage(
+    demoSaleReturnItems,
+    nextTo: '/returns/sale/settle',
+    notice: 'تلف الزبون غير مقبول؛ تلف ما قبل البيع يسجّل خسارة.',
+    card: ReturnItemCard(
+      name: demoSaleReturnItems.name,
+      detail: demoSaleReturnItems.detail,
+      quantity: demoSaleReturnItems.quantity,
+      quantityLabel: 'الكمية المرتجعة',
+      damagedLabel: 'تالف قبل البيع',
+    ),
+  );
+}

@@ -1,0 +1,8 @@
+/// Sample content only. Replace with real data later.
+library;
+
+abstract final class WithdrawDemo {
+  static const amount = '200';
+  static const reason = 'سحب شخصي';
+  static const date = '11/12/2026';
+}

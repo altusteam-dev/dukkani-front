@@ -1,0 +1,28 @@
+/// Sample content only. Replace with real data later.
+library;
+
+import '../../../core/widgets/kit.dart';
+
+abstract final class CashCountLogDemo {
+  static const rows = [
+    RowData(
+      'جرد #A-012',
+      subtitle: '11 ديسمبر · معتمد',
+      value: 'غير مطابق',
+      tone: Tone.caution,
+      to: '/inventory/cash-details',
+    ),
+    RowData(
+      'جرد #A-011',
+      subtitle: '10 ديسمبر · معتمد',
+      value: 'مطابق',
+      tone: Tone.positive,
+    ),
+    RowData(
+      'جرد #A-010',
+      subtitle: '9 ديسمبر · معتمد',
+      value: '−20 ل.س',
+      tone: Tone.critical,
+    ),
+  ];
+}

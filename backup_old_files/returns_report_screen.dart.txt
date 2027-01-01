@@ -1,0 +1,24 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/kit.dart';
+import '../demo/returns_report_demo.dart';
+
+/// تقرير المرتجعات (08.08).
+class ReturnsReportScreen extends StatelessWidget {
+  const ReturnsReportScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppPage(
+    title: 'تقرير المرتجعات',
+    action: AppButton('تصدير التقرير', to: '/reports/export'),
+    children: [
+      PeriodField('يوم العمل الحالي', to: '/reports/period'),
+      const Gap(12),
+      SummaryCard(ReturnsReportDemo.summary, icon: AppIcons.settings),
+      const Gap(12),
+      SectionTitle('تفاصيل التقرير', line: 34, bold: true),
+      const Gap(6),
+      RowList(ReturnsReportDemo.rows),
+    ],
+  );
+}
